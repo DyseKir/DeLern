@@ -6,6 +6,17 @@
 ══════════════════════════════════════════════════════════════ */
 window.CHANGELOG_DATA = [
   {
+    id: 56,
+    date: '2026-12-06',
+    title: 'Мои записи: новые карточки из тетради и постов',
+    items: [
+      'В «Мои записи» добавлено около 120 новых слов с переводом на русский и украинский и примером в каждом.',
+      'Новые карточки: 🪞 «Возвратные глаголы (sich)» — sich waschen, sich erholen, sich schämen, sich verabschieden и другие, плюс mich / dich / sich / uns / euch; 🔎 «Кто-то, ничего, где-то, никогда»; ⬆️ «Синонимы A2 → B1» (ständig = immer, bereits = schon, jedoch = aber …); 💥 «Слова с Fall» (Anfall, Beifall, Einfall …); 🔑 «Аренда, договор и счётчики» (Kündigungsfrist, Zählerstand, Schimmel …); 📒 «Из моей тетради»; 🥂 «Праздник, отель и реклама».',
+      'Глаголы кухни (schmoren, dünsten, abschmecken …), быта (abwaschen, saugen, lüften …), поездок (abreisen, weiterfahren, vorbeifahren …) и учёбы (die Klausur, durchfallen, auswendig lernen …) добавлены в уже существующие темы записей.',
+      'Слова, которые уже были на сайте, остались в своих карточках — прогресс по ним общий, каждое слово по-прежнему в одной карточке.',
+    ],
+  },
+  {
     id: 55,
     date: '2026-11-28',
     title: 'Ausbildung: план из 99 заданий',

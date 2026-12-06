@@ -542,3 +542,131 @@ dankbar|благодарный|вдячний|Ich bin dir sehr dankbar.|Я те�
 hoffnungsvoll|полный надежды|сповнений надії|Sie schaut hoffnungsvoll in die Zukunft.|Она с надеждой смотрит в будущее.
 erleichtert|испытывающий облегчение|з полегшенням|Nach der Prüfung war ich erleichtert.|После экзамена я был с облегчением (erleichtert).
 gierig|жадный|жадібний|Sei nicht so gierig!|Не будь таким жадным!
+@new sich waschen
+@new sich schneiden
+@new sich fühlen
+@new sich entscheiden
+@new sich vorstellen
+@new sich melden
+@new sich vorbereiten
+abreisen|уезжать, отправляться в путь|виїжджати, від'їжджати|Wir reisen morgen früh ab.|Мы уезжаем завтра рано утром (ab·reisen — приставка уходит в конец).
+weiterfahren|ехать дальше|їхати далі|Nach der Pause fahren wir weiter.|После перерыва мы едем дальше.
+zurückfahren|ехать обратно|їхати назад|Am Sonntag fahren wir nach Hause zurück.|В воскресенье мы едем обратно домой.
+durchfahren|проезжать без остановки; проезжать насквозь|проїжджати без зупинки; проїжджати наскрізь|Der Zug fährt bis München durch.|Поезд идёт до Мюнхена без остановок.
+vorbeifahren|проезжать мимо|проїжджати повз|Der Bus ist einfach vorbeigefahren.|Автобус просто проехал мимо (ist vorbeigefahren).
+schmoren|тушить|тушкувати|Das Fleisch schmort zwei Stunden im Topf.|Мясо тушится два часа в кастрюле.
+dünsten|готовить на пару, припускать|готувати на парі, припускати|Ich dünste das Gemüse fünf Minuten.|Я готовлю овощи на пару пять минут.
+abschmecken|пробовать и доводить до вкуса|куштувати й доводити до смаку|Schmecken Sie die Suppe mit Salz und Pfeffer ab.|Доведите суп по вкусу солью и перцем (ab·schmecken).
+hacken|мелко рубить|дрібно рубати, сікти|Hacken Sie die Zwiebel klein.|Мелко порубите лук.
+rühren|мешать, размешивать|мішати, розмішувати|Rühren Sie den Teig gut.|Хорошо размешайте тесто.
+abwaschen|мыть посуду|мити посуд|Nach dem Essen wasche ich ab.|После еды я мою посуду (ab·waschen).
+spülen|полоскать; мыть посуду|полоскати; мити посуд|Die Spülmaschine spült das Geschirr.|Посудомоечная машина моет посуду.
+saugen|пылесосить|пилососити|Am Samstag sauge ich die Wohnung.|В субботу я пылесошу квартиру.
+lüften|проветривать|провітрювати|Bitte lüften Sie jeden Tag zehn Minuten.|Пожалуйста, проветривайте каждый день по десять минут.
+aufschließen|открывать ключом|відмикати ключем|Ich schließe die Tür auf.|Я открываю дверь ключом (auf·schließen).
+die Klausur|письменный экзамен, контрольная|письмовий іспит, контрольна|Morgen schreiben wir eine Klausur.|Завтра мы пишем контрольную.
+die mündliche Prüfung|устный экзамен|усний іспит|Die mündliche Prüfung dauert 15 Minuten.|Устный экзамен длится 15 минут.
+durchfallen|провалить (экзамен)|провалити (іспит)|Er ist durch die Prüfung gefallen.|Он провалил экзамен (ist durchgefallen).
+abfragen|опрашивать, проверять знания|опитувати, перевіряти знання|Kannst du mich die Vokabeln abfragen?|Можешь проверить у меня слова?
+auswendig lernen|учить наизусть|вчити напам'ять|Ich lerne die Regeln auswendig.|Я учу правила наизусть.
+mich|себя — для ich (ich freue mich)|себе — для ich (ich freue mich)|Ich freue mich auf das Wochenende.|Я радуюсь выходным (ich → mich).
+dich|себя — для du (du freust dich)|себе — для du (du freust dich)|Freust du dich auf den Urlaub?|Ты радуешься отпуску? (du → dich)
+sich|себя — для er, sie, es, sie, Sie|себе — для er, sie, es, sie, Sie|Er wäscht sich jeden Morgen.|Он умывается каждое утро (er → sich).
+uns|себя — для wir (wir freuen uns)|себе — для wir (wir freuen uns)|Wir treffen uns um acht.|Мы встречаемся в восемь (wir → uns).
+euch|себя — для ihr (ihr freut euch)|себе — для ihr (ihr freut euch)|Beeilt euch, der Bus kommt!|Поторопитесь, автобус идёт! (ihr → euch)
+sich waschen|умываться, мыться|митися, вмиватися|Ich wasche mich mit kaltem Wasser.|Я умываюсь холодной водой.
+sich schneiden|порезаться|порізатися|Ich habe mich in den Finger geschnitten.|Я порезал палец (ich habe mich geschnitten).
+sich fühlen|чувствовать себя|почуватися|Ich fühle mich heute gut.|Я сегодня хорошо себя чувствую.
+sich entscheiden|решаться, принимать решение|вирішувати, ухвалювати рішення|Ich habe mich für den Kurs entschieden.|Я выбрал(а) этот курс (sich entscheiden für).
+sich vorstellen|представляться; представлять себе|представлятися; уявляти|Darf ich mich vorstellen? Ich heiße Anna.|Можно представиться? Меня зовут Анна. (Stell dir vor! — Представь себе!)
+sich melden|дать о себе знать, связаться|дати про себе знати, зв'язатися|Bitte melden Sie sich bis Freitag.|Пожалуйста, свяжитесь с нами до пятницы.
+sich vorbereiten|готовиться|готуватися|Ich bereite mich auf die Prüfung vor.|Я готовлюсь к экзамену (sich vorbereiten auf).
+sich abtrocknen|вытираться|витиратися|Nach dem Duschen trockne ich mich ab.|После душа я вытираюсь (ab·trocknen).
+sich eincremen|мазаться кремом|мазатися кремом|Im Sommer creme ich mich gut ein.|Летом я хорошо мажусь кремом.
+sich die Zähne putzen|чистить зубы|чистити зуби|Ich putze mir zweimal am Tag die Zähne.|Я чищу зубы два раза в день (здесь Dativ: mir).
+sich hinlegen|ложиться|лягати|Ich bin müde und lege mich hin.|Я устал(а) и ложусь.
+sich erholen|отдыхать, восстанавливать силы|відпочивати, відновлювати сили|Im Urlaub erhole ich mich am Meer.|В отпуске я восстанавливаю силы на море.
+sich entspannen|расслабляться|розслаблятися|Am Abend entspanne ich mich mit Musik.|Вечером я расслабляюсь под музыку.
+sich verbrennen|обжечься|обпектися|Vorsicht, du verbrennst dich!|Осторожно, обожжёшься!
+sich kratzen|чесаться|чухатися|Der Hund kratzt sich am Ohr.|Собака чешет ухо.
+sich schlecht fühlen|плохо себя чувствовать|погано почуватися|Ich fühle mich schlecht, ich gehe zum Arzt.|Я плохо себя чувствую, иду к врачу.
+sich schämen|стыдиться|соромитися|Er schämt sich für seinen Fehler.|Он стыдится своей ошибки (sich schämen für).
+sich wundern|удивляться|дивуватися|Ich wundere mich über das Wetter.|Я удивляюсь погоде (sich wundern über).
+sich sonnen|загорать|засмагати|Wir sonnen uns am Strand.|Мы загораем на пляже.
+sich beschäftigen|заниматься (чем-то)|займатися (чимось)|Ich beschäftige mich gern mit Technik.|Я люблю заниматься техникой (sich beschäftigen mit).
+sich verabschieden|прощаться|прощатися|Wir verabschieden uns von den Gästen.|Мы прощаемся с гостями (sich verabschieden von).
+sich amüsieren|веселиться, развлекаться|веселитися, розважатися|Die Kinder amüsieren sich im Park.|Дети веселятся в парке.
+jemals|когда-либо, когда-нибудь|коли-небудь|Warst du jemals in Berlin?|Ты когда-нибудь был(а) в Берлине?
+niemals|никогда (сильнее, чем nie)|ніколи|Ich gebe niemals auf.|Я никогда не сдаюсь (auf·geben).
+irgendwohin|куда-то, куда-нибудь|кудись|Lass uns irgendwohin fahren!|Давай куда-нибудь поедем!
+nirgendwohin|никуда|нікуди|Heute fahre ich nirgendwohin.|Сегодня я никуда не еду.
+ständig|постоянно (= immer)|постійно (= immer)|Das Telefon klingelt ständig.|Телефон постоянно звонит.
+erneut|снова, повторно (= wieder)|знову, повторно (= wieder)|Bitte versuchen Sie es erneut.|Пожалуйста, попробуйте снова.
+demnächst|скоро, в ближайшее время (= bald)|незабаром, найближчим часом (= bald)|Die Wohnung wird demnächst renoviert.|Квартиру скоро отремонтируют (wird renoviert — пассив).
+bereits|уже (= schon)|вже (= schon)|Ich habe die Rechnung bereits bezahlt.|Я уже оплатил(а) счёт.
+bedauerlicherweise|к сожалению (= leider)|на жаль (= leider)|Bedauerlicherweise ist der Termin schon vergeben.|К сожалению, это время уже занято.
+unverzüglich|немедленно, без промедления (= sofort)|негайно, без зволікань (= sofort)|Bitte melden Sie Schäden unverzüglich.|Пожалуйста, сообщайте о повреждениях немедленно.
+darüber hinaus|кроме того (= außerdem)|крім того (= außerdem)|Darüber hinaus spreche ich Russisch.|Кроме того, я говорю по-русски.
+möglicherweise|возможно (= vielleicht)|можливо (= vielleicht)|Möglicherweise kommt er später.|Возможно, он придёт позже.
+ebenfalls|также, тоже (= auch)|також, теж (= auch)|Danke, Ihnen ebenfalls!|Спасибо, вам также!
+präzise|точно, точный (= genau)|точно, точний (= genau)|Bitte messen Sie präzise.|Пожалуйста, измеряйте точно.
+beinahe|почти, чуть не (= fast)|майже, мало не (= fast)|Ich hätte beinahe den Bus verpasst.|Я чуть не опоздал(а) на автобус.
+gelegentlich|иногда, время от времени (= manchmal)|іноді, час від часу (= manchmal)|Ich trinke gelegentlich Kaffee.|Я иногда пью кофе.
+jedoch|однако (= aber)|однак (= aber)|Das Zimmer ist klein, jedoch sehr hell.|Комната маленькая, однако очень светлая.
+beispielsweise|например (= zum Beispiel)|наприклад (= zum Beispiel)|Ich mag Obst, beispielsweise Äpfel.|Я люблю фрукты, например яблоки.
+der Fall|случай; дело|випадок; справа|In diesem Fall rufen Sie bitte an.|В этом случае, пожалуйста, позвоните.
+der Anfall|приступ|напад (напр., епілептичний)|Er hatte einen Asthmaanfall.|У него был приступ астмы.
+der Befall|заражение, поражение (вредителями)|зараження, ураження (шкідниками)|Die Pflanze hat einen Befall mit Läusen.|У растения заражение тлёй.
+der Beifall|аплодисменты, одобрение|оплески, схвалення|Am Ende gab es viel Beifall.|В конце было много аплодисментов.
+der Einfall|идея, внезапная мысль|ідея, раптова думка|Das ist ein guter Einfall!|Это хорошая идея!
+die Hausverwaltung|управляющая компания (дома)|керуюча компанія, управління будинком|Rufen Sie bei der Hausverwaltung an.|Позвоните в управляющую компанию.
+die Kündigungsfrist|срок уведомления о расторжении договора|строк попередження про розірвання договору|Die Kündigungsfrist beträgt drei Monate.|Срок уведомления о расторжении — три месяца.
+die Wohnfläche|жилая площадь|житлова площа|Die Wohnfläche beträgt 65 Quadratmeter.|Жилая площадь — 65 квадратных метров.
+die Übergabe|передача, сдача (квартиры, ключей)|передача, здавання|Bei der Übergabe bekommen Sie die Schlüssel.|При передаче вы получаете ключи.
+der Wohnungsübergabetermin|дата и время передачи квартиры|призначений час передачі квартири|Der Wohnungsübergabetermin ist am 31. Mai.|Квартиру передают 31 мая.
+die Vorauszahlung|авансовый платёж, предоплата|авансовий платіж|Die Vorauszahlung für die Heizung beträgt 80 Euro.|Предоплата за отопление — 80 евро.
+der Zählerstand|показание счётчика|поточний показник лічильника|Bitte notieren Sie den Zählerstand.|Пожалуйста, запишите показание счётчика.
+die Ablesung|снятие показаний (счётчика)|зчитування показників|Die Ablesung ist nächste Woche.|Показания снимают на следующей неделе.
+der Ablesetermin|дата снятия показаний|дата зняття показників|Der Ablesetermin hängt im Treppenhaus.|Дата снятия показаний висит на лестнице.
+der Schimmel|плесень|цвіль|Im Bad ist Schimmel an der Wand.|В ванной на стене плесень.
+die Luftfeuchtigkeit|влажность воздуха|вологість повітря|Die Luftfeuchtigkeit im Zimmer ist zu hoch.|Влажность воздуха в комнате слишком высокая.
+der Werktag|рабочий день|робочий день|Die Lieferung dauert drei Werktage.|Доставка занимает три рабочих дня.
+fristgerecht|в срок, своевременно|вчасно, своєчасно|Ich kündige fristgerecht zum 31. Mai.|Я расторгаю договор в срок — к 31 мая.
+gesetzlich|законный, предусмотренный законом|законний, передбачений законом|Das ist gesetzlich geregelt.|Это регулируется законом.
+schriftlich|письменно|письмово|Die Kündigung muss schriftlich sein.|Расторжение договора должно быть письменным.
+im Voraus|заранее, наперёд|наперед|Die Miete zahlen Sie im Voraus.|Аренду вы платите наперёд.
+in Höhe von|в размере|у розмірі|Die Kaution in Höhe von 1000 Euro ist sofort fällig.|Залог в размере 1000 евро нужно оплатить сразу.
+geschlossen werden|заключаться (о договоре)|укладатися (договір)|Der Mietvertrag wird für zwei Jahre geschlossen.|Договор аренды заключается на два года.
+die Bedeutung|значение, смысл|значення, зміст|Was ist die Bedeutung von diesem Wort?|Какое значение у этого слова?
+die Leiter|стремянка, лестница|драбина|Ich brauche eine Leiter für die Lampe.|Мне нужна стремянка, чтобы повесить лампу. (der Leiter — руководитель!)
+die Verabredung|договорённость о встрече, встреча|домовленість про зустріч|Ich habe heute Abend eine Verabredung.|У меня сегодня вечером встреча.
+gleich um die Ecke|совсем рядом, за углом|зовсім поруч|Der Supermarkt ist gleich um die Ecke.|Супермаркет совсем рядом.
+auf dem Land|в сельской местности, за городом|у сільській місцевості, за містом|Meine Eltern wohnen auf dem Land.|Мои родители живут за городом.
+das reicht uns|нам этого хватает|нам цього вистачає|Zwei Zimmer? Das reicht uns.|Две комнаты? Нам этого хватит.
+stell dir vor!|представь себе! прикинь!|уяви! прикинь!|Stell dir vor, ich habe die Prüfung bestanden!|Представь, я сдал(а) экзамен!
+so ein Mist!|вот досада! вот чёрт!|от халепа!|So ein Mist, der Zug ist weg!|Вот досада, поезд ушёл!
+vertreten|замещать (кого-то)|заміняти когось|Frau Weber vertritt heute den Chef.|Госпожа Вебер сегодня замещает начальника.
+der Auftrag|заказ, поручение|замовлення, доручення|Wir haben einen neuen Auftrag bekommen.|Мы получили новый заказ.
+die Abwesenheit|отсутствие|відсутність|In meiner Abwesenheit hilft Ihnen Herr Kraus.|В моё отсутствие вам поможет господин Краус.
+die Anwesenheit|присутствие|присутність|Die Anwesenheit im Kurs ist Pflicht.|Присутствие на курсе обязательно.
+sorgfältig|тщательно, внимательно|ретельно, уважно|Lesen Sie den Vertrag sorgfältig.|Прочитайте договор внимательно.
+befüllen|наполнять, заполнять|заповнювати|Befüllen Sie den Wasserbehälter bis zur Markierung.|Наполните резервуар для воды до отметки.
+bilden|образовывать, составлять|утворювати, формувати|Bilden Sie einen Satz mit „weil“.|Составьте предложение с «weil».
+schmatzen|чавкать|плямкати|Bitte nicht beim Essen schmatzen!|Пожалуйста, не чавкай за едой!
+ausspucken|выплёвывать|випльовувати|Das Kind spuckt den Brei aus.|Ребёнок выплёвывает кашу (aus·spucken).
+die Entlassung|увольнение; выписка (из больницы)|звільнення; виписка (з лікарні)|Nach der Entlassung sucht er eine neue Arbeit.|После увольнения он ищет новую работу.
+die Erinnerung|воспоминание; напоминание|спогад, нагадування|Das ist eine schöne Erinnerung.|Это прекрасное воспоминание.
+die Sicherheitsvorschriften|правила техники безопасности|правила безпеки, інструкції з техніки безпеки|Beachten Sie die Sicherheitsvorschriften!|Соблюдайте правила техники безопасности!
+mitzählen|считать вместе; учитываться|рахувати разом; враховуватися|Zählt der Sonntag mit?|Воскресенье тоже считается? (mit·zählen)
+erfüllen|выполнять, исполнять (желания, ожидания)|виконувати, здійснювати (очікування)|Wir erfüllen alle Wünsche unserer Gäste.|Мы исполняем все пожелания наших гостей.
+das Buffet|шведский стол, буфет|шведський стіл, буфет|Das Frühstück gibt es am Buffet.|Завтрак — шведский стол.
+das Geflügel|птица (мясо)|птиця (м'ясо)|Ich esse gern Geflügel.|Я люблю мясо птицы.
+das Kalb|телёнок; телятина|теля; телятина|Das Schnitzel ist vom Kalb.|Шницель из телятины.
+hausgemacht|домашний (сделан самими)|домашній|Der Kuchen ist hausgemacht.|Пирог домашний.
+der Werbespruch|рекламный слоган|рекламна фраза|Der Werbespruch ist kurz und lustig.|Рекламный слоган короткий и смешной.
+fair|честный, справедливый|чесний|Das ist ein fairer Preis.|Это честная цена.
+das Highlight|самый яркий момент, изюминка|найяскравіший момент, родзинка|Das Highlight der Reise war der Ausflug in die Berge.|Самым ярким моментом поездки была экскурсия в горы.
+die Abreise|отъезд|виїзд, від'їзд|Am Tag der Abreise geben Sie den Schlüssel ab.|В день отъезда вы сдаёте ключ.
+der Anlass|повод, случай|нагода, привід|Zu welchem Anlass feiert ihr?|По какому поводу вы празднуете?
+anstoßen|чокаться (бокалами)|цокатися (келихами)|Lasst uns auf den Geburtstag anstoßen!|Давайте выпьем за день рождения! (an·stoßen auf)
+die Anmeldefrist|срок регистрации (последний день записи)|кінцевий термін реєстрації|Die Anmeldefrist endet am 15. März.|Срок регистрации заканчивается 15 марта.

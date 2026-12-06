@@ -58,7 +58,6 @@ n|die|Gebrauchsinformation
 n|die|Nebenwirkung
 n|die|Einnahme
 v||einnehmen
-v||sich verletzen
 v||untersuchen lassen
 v||auftragen
 v||zergehen
@@ -363,10 +362,6 @@ o||rechts
 o||links
 o||oben
 o||unten
-o||überall
-o||irgendwo
-o||nirgendwo
-o||nirgends
 o||vorne
 o||hinten
 o||obenan
@@ -411,12 +406,10 @@ o||schade
 o||ungefähr
 o||anders
 o||besonders
-o||gemeinsam
 o||dabei
 o||durch
 o||bei
 o||beide
-o||jemand
 o||wenig
 o||eigen
 
@@ -428,7 +421,6 @@ o||endlich
 o||plötzlich
 o||zurzeit
 o||gerade
-o||täglich
 o||tagsüber
 o||wochenlang
 o||tagelang
@@ -504,7 +496,6 @@ v||ausdrucken
 v||verstecken
 v||klopfen
 v||legen
-v||sich setzen
 v||merken
 v||teilen
 v||wiedersehen
@@ -590,6 +581,12 @@ o||am Fenster
 o||am Gang
 o||Nehmen Sie die nächste Straße links.
 o||vom 10. bis zum 24. August
+v||abreisen
+v||weiterfahren
+v||zurückfahren
+v||durchfahren
+v||vorbeifahren
+v||losfahren
 
 @essen|🛒|Essen & Einkaufen|Еда и покупки|Їжа і покупки
 n|die|Tüte
@@ -643,6 +640,15 @@ v||aufstellen
 v||abräumen
 a||hartgekocht
 a||weichgekocht
+v||kochen
+v||backen
+v||schmoren
+v||dünsten
+v||abschmecken
+v||hacken
+v||rühren
+v||waschen
+v||servieren
 
 @kleidung|👕|Kleidung|Одежда|Одяг
 n|das|Hemd
@@ -712,6 +718,15 @@ o||Das muss repariert werden.
 o||Das Licht geht nicht.
 o||Das Wasser läuft nicht ab.
 o||Das Fenster geht nicht zu.
+v||aufräumen
+v||putzen
+v||abwaschen
+v||spülen
+v||saugen
+v||lüften
+v||abschließen
+v||aufschließen
+v||einkaufen
 
 @bank|🏦|Bank & Geld|Банк и деньги|Банк і гроші
 n|das|Bankkonto
@@ -795,6 +810,17 @@ n|die|Turnhalle
 n|der|Numerus clausus
 v||sitzenbleiben
 v||sich einschreiben
+v||lernen
+v||üben
+v||wiederholen
+v||sich vorbereiten
+n|die|Prüfung
+n|die|Klausur
+n|die|mündliche Prüfung
+v||bestehen
+v||durchfallen
+v||abfragen
+v||auswendig lernen
 
 @auto|🚗|Auto & Fahrrad|Машина и велосипед|Машина і велосипед
 n|die|Reparatur
@@ -923,3 +949,172 @@ a||stolz
 a||hoffnungsvoll
 a||erleichtert
 a||gierig
+
+@reflexiv|🪞|Reflexive Verben (sich)|Возвратные глаголы (sich)|Зворотні дієслова (sich)
+o||mich
+o||dich
+o||sich
+o||uns
+o||euch
+v||sich waschen
+v||sich duschen
+v||sich kämmen
+v||sich schminken
+v||sich rasieren
+v||sich abtrocknen
+v||sich eincremen
+v||sich die Zähne putzen
+v||sich hinlegen
+v||sich ausruhen
+v||sich erholen
+v||sich entspannen
+v||sich verbrennen
+v||sich schneiden
+v||sich kratzen
+v||sich freuen
+v||sich ärgern
+v||sich fühlen
+v||sich schlecht fühlen
+v||sich bewegen
+v||sich beeilen
+v||sich erinnern
+v||sich entschuldigen
+v||sich entscheiden
+v||sich ernähren
+v||sich fürchten
+v||sich schämen
+v||sich wundern
+v||sich interessieren
+v||sich sonnen
+v||sich beschäftigen
+v||sich konzentrieren
+v||sich vorstellen
+v||sich verabschieden
+v||sich amüsieren
+v||sich melden
+v||sich verabreden
+v||sich setzen
+v||sich verletzen
+
+@indefinit|🔎|Jemand, nichts, irgendwo …|Кто-то, ничего, где-то, никогда|Хтось, нічого, десь, ніколи
+o||niemand
+o||etwas
+o||nichts
+o||jemals
+o||oft
+o||immer
+o||manchmal
+o||nie
+o||niemals
+o||irgendwohin
+o||nirgendwohin
+o||überall
+o||irgendwo
+o||nirgendwo
+o||nirgends
+o||jemand
+
+@synonyme|⬆️|Synonyme: A2 → B1|Синонимы: от A2 к B1|Синоніми: від A2 до B1
+o||ständig
+o||erneut
+o||demnächst
+o||bereits
+o||häufig
+o||bedauerlicherweise
+o||unverzüglich
+o||darüber hinaus
+o||möglicherweise
+o||ebenfalls
+o||präzise
+o||beinahe
+o||gelegentlich
+o||jedoch
+o||beispielsweise
+o||gemeinsam
+o||täglich
+
+@fall|💥|Wörter mit „Fall“|Слова с «Fall»|Слова з «Fall»
+n|der|Fall
+n|der|Durchfall
+n|der|Abfall
+n|der|Anfall
+n|der|Befall
+n|der|Beifall
+n|der|Einfall
+
+@miete|🔑|Miete, Vertrag & Zähler|Аренда, договор и счётчики|Оренда, договір і лічильники
+n|die|Hausverwaltung
+n|die|Kündigungsfrist
+n|die|Wohnfläche
+n|die|Übergabe
+n|der|Wohnungsübergabetermin
+n|die|Vorauszahlung
+n|der|Zählerstand
+n|die|Ablesung
+n|der|Ablesetermin
+n|der|Schimmel
+n|die|Luftfeuchtigkeit
+n|der|Werktag
+a||fristgerecht
+a||gesetzlich
+a||schriftlich
+o||im Voraus
+o||in Höhe von
+o||geschlossen werden
+
+@heft|📒|Aus meinem Heft|Из моей тетради|З мого зошита
+n|das|Pech
+a||peinlich
+n|die|Panne
+n|die|Bedeutung
+n|die|Leiter
+n|der|Leiter
+n|die|Verabredung
+o||gleich um die Ecke
+o||auf dem Land
+n|das|Viertel
+o||das reicht uns
+v||reichen
+o||stell dir vor!
+o||so ein Mist!
+v||vertreten
+n|der|Auftrag
+v||stecken
+v||entfernen
+n|der|Gegenstand
+n|die|Abwesenheit
+n|die|Anwesenheit
+o||sorgfältig
+v||befüllen
+n|die|Gewohnheit
+v||übernehmen
+v||bilden
+v||schmatzen
+v||ausspucken
+v||anbieten
+a||klug
+v||berichten
+n|die|Entlassung
+n|die|Erinnerung
+n|die|Sicherheitsvorschriften
+v||betreten
+v||zählen
+v||mitzählen
+v||erfüllen
+
+@feier|🥂|Feier, Hotel & Werbung|Праздник, отель и реклама|Свято, готель і реклама
+n|das|Buffet
+n|das|Geflügel
+n|das|Kalb
+a||hausgemacht
+n|die|Werbung
+n|der|Werbespruch
+a||fair
+n|das|Highlight
+n|die|Umgebung
+n|die|Bestätigung
+v||bestätigen
+n|die|Abreise
+n|der|Anlass
+v||anstoßen
+n|die|Anmeldefrist
