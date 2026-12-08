@@ -49,7 +49,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
   ru: 'Сегодня был мой первый рабочий день. Сначала я не услышал будильник, потому что очень устал. Потом я сел не на ту электричку и заметил это только через две станции. Я написал шефу СМС, потому что опаздываю. Он всё понял. В итоге я даже вовремя приехал!' } },
 
 { n: 102, ln: 2, book: 'A2.1', de: 'Zu Hause', ru: 'Дома', emoji: '🏠', topics: [
-  { id: 'sg3_02_wechsel', de: 'Wechselpräpositionen: Wo? + Dativ, Wohin? + Akkusativ', ru: 'Предлоги «Где? / Куда?»: Dativ или Akkusativ', rules: ['a1_gr_037', 'a1_gr_018'],
+  { id: 'sg3_02_wechsel', de: 'Wechselpräpositionen: Wo? + Dativ, Wohin? + Akkusativ', ru: 'Предлоги «Где? / Куда?»: Dativ или Akkusativ', rules: ['a1_gr_037', 'a1_gr_018', 'a2_gr_002'],
     explain: `9 предлогов: <b>in, an, auf, über, unter, vor, hinter, neben, zwischen</b>.<br><b>Wo?</b> (где — место, покой) → <b>Dativ</b>: Das Bild hängt an <b>der</b> Wand. Der Schlüssel liegt auf <b>dem</b> Tisch.<br><b>Wohin?</b> (куда — движение) → <b>Akkusativ</b>: Ich hänge das Bild an <b>die</b> Wand. Ich lege den Schlüssel auf <b>den</b> Tisch.<br>Слияния: in dem → <b>im</b>, an dem → <b>am</b>, in das → <b>ins</b>, an das → <b>ans</b>.`,
     table: [['', 'der', 'das', 'die', 'Plural'], ['Wo? (Dativ)', 'dem', 'dem', 'der', 'den …n'], ['Wohin? (Akk.)', 'den', 'das', 'die', 'die']],
     ex: [
@@ -66,7 +66,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
       't|Ключ лежит на столе.|Der Schlüssel liegt auf dem Tisch.',
       't|Я ставлю бутылку в холодильник.|Ich stelle die Flasche in den Kühlschrank.',
     ] },
-  { id: 'sg3_02_verben', de: 'stellen/stehen · legen/liegen · hängen', ru: 'Ставить/стоять, класть/лежать, вешать/висеть', rules: ['a1_gr_037'],
+  { id: 'sg3_02_verben', de: 'stellen/stehen · legen/liegen · hängen', ru: 'Ставить/стоять, класть/лежать, вешать/висеть', rules: ['a1_gr_037', 'a2_gr_002'],
     explain: `Пары глаголов: <b>действие (Wohin? + Akk.)</b> ↔ <b>состояние (Wo? + Dat.)</b>.<br><b>stellen</b> (ставить) → <b>stehen</b> (стоять) · <b>legen</b> (класть) → <b>liegen</b> (лежать) · <b>hängen</b> (вешать) → <b>hängen</b> (висеть) · <b>stecken</b> (вставлять) → <b>stecken</b> (торчать).<br>Perfekt: hat gestellt / hat gestanden, hat gelegt / hat gelegen, hat gehängt / hat gehangen.`,
     table: [['Wohin? + Akk.', 'Wo? + Dativ'], ['Ich stelle die Lampe auf den Tisch.', 'Die Lampe steht auf dem Tisch.'], ['Ich lege das Buch ins Regal.', 'Das Buch liegt im Regal.'], ['Ich hänge die Jacke an den Haken.', 'Die Jacke hängt am Haken.']],
     ex: [
@@ -169,7 +169,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
   ru: 'Если вы сделали ошибку, сразу скажите об этом. Если вам нужны канцтовары, позвоните секретарю. Совещание каждый понедельник в девять. Если вы заболели, сообщите, пожалуйста, до восьми. А если вам интересно повышение квалификации, приходите в секретариат.' } },
 
 { n: 105, ln: 5, book: 'A2.1', de: 'Sport und Fitness', ru: 'Спорт и фитнес', emoji: '⚽', topics: [
-  { id: 'sg3_05_refl', de: 'Reflexivpronomen', ru: 'Возвратные местоимения: mich, dich, sich…', rules: [],
+  { id: 'sg3_05_refl', de: 'Reflexivpronomen', ru: 'Возвратные местоимения: mich, dich, sich…', rules: ['a2_gr_001'],
     explain: `Возвратные глаголы (как русские на <b>-ся</b>): sich bewegen, sich fühlen, sich beeilen, sich ärgern…<br>ich bewege <b>mich</b>, du bewegst <b>dich</b>, er/sie bewegt <b>sich</b>, wir bewegen <b>uns</b>, ihr bewegt <b>euch</b>, sie/Sie bewegen <b>sich</b>.<br>В инверсии местоимение стоит после подлежащего: Morgen treffe ich <b>mich</b> mit Freunden. · Wie fühlst du <b>dich</b>?`,
     table: [['ich', 'du', 'er/sie/es', 'wir', 'ihr', 'sie/Sie'], ['mich', 'dich', 'sich', 'uns', 'euch', 'sich']],
     ex: [
@@ -186,7 +186,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
       't|Поторопись!|Beeil dich!',
       't|Мы встречаемся в субботу.|Wir treffen uns am Samstag.',
     ] },
-  { id: 'sg3_05_praep', de: 'Verben mit Präpositionen', ru: 'Глаголы с предлогами: sich interessieren für…', rules: [],
+  { id: 'sg3_05_praep', de: 'Verben mit Präpositionen', ru: 'Глаголы с предлогами: sich interessieren für…', rules: ['a2_gr_003'],
     explain: `Многие глаголы требуют <b>свой</b> предлог — учим вместе:<br>sich interessieren <b>für</b> + Akk. · sich ärgern <b>über</b> + Akk. · sich freuen <b>auf</b> (будущее) / <b>über</b> (уже есть) + Akk. · denken <b>an</b> + Akk. · sich erinnern <b>an</b> + Akk. · warten <b>auf</b> + Akk. · träumen <b>von</b> + Dat. · Angst haben <b>vor</b> + Dat. · sich kümmern <b>um</b> + Akk. · sich beschweren <b>über</b> + Akk. · sich verabreden <b>mit</b> + Dat.`,
     table: [['+ Akkusativ', '+ Dativ'], ['sich interessieren für', 'träumen von'], ['sich ärgern über', 'Angst haben vor'], ['denken an / sich erinnern an', 'sich verabreden mit'], ['warten auf / sich freuen auf', 'sprechen mit']],
     ex: [
@@ -203,7 +203,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
       't|Я интересуюсь историей.|Ich interessiere mich für Geschichte.',
       't|Я жду тебя.|Ich warte auf dich.',
     ] },
-  { id: 'sg3_05_wor', de: 'Fragewörter wo(r)- · Präpositionaladverbien da(r)-', ru: 'Wofür? Woran? — Dafür, daran', rules: [],
+  { id: 'sg3_05_wor', de: 'Fragewörter wo(r)- · Präpositionaladverbien da(r)-', ru: 'Wofür? Woran? — Dafür, daran', rules: ['a2_gr_003'],
     explain: `Вопрос о <b>вещи</b>: <b>wo(r) + предлог</b>: Wo<b>für</b> interessierst du dich? · Wo<b>r</b>an denkst du? · Wo<b>r</b>auf wartest du? (r — если предлог на гласную).<br>Ответ без повтора: <b>da(r) + предлог</b>: Ich interessiere mich <b>dafür</b>. · Ich denke oft <b>daran</b>.<br>О <b>человеке</b> — предлог + местоимение: <b>Auf wen</b> wartest du? – <b>Auf ihn</b>. · <b>An wen</b> denkst du? – <b>An dich</b>.`,
     table: [['Präposition', 'Frage (Sache)', 'Antwort', 'Person'], ['für', 'wofür?', 'dafür', 'für wen?'], ['an', 'woran?', 'daran', 'an wen?'], ['auf', 'worauf?', 'darauf', 'auf wen?'], ['über', 'worüber?', 'darüber', 'über wen?'], ['von', 'wovon?', 'davon', 'von wem?'], ['mit', 'womit?', 'damit', 'mit wem?']],
     ex: [

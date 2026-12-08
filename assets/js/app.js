@@ -935,7 +935,7 @@ const S = {
 
 function buildWordCache() {
   (window.VOCAB_DATA || []).forEach(cat =>
-    (cat.words || []).forEach(w => { S.wordCache[w.id] = w; }));
+    (cat.words || []).forEach(w => { if (!S.wordCache[w.id]) S.wordCache[w.id] = w; }));
 }
 
 /* ══════════════════════════════════════════════════════════════
@@ -2047,13 +2047,16 @@ function renderVocabScreen() {
       const note = th.note || ['Wörter aus dem Lehrbuch „Schritte international Neu“ (Lektion 1–14), nach Themen sortiert.',
         'Слова из учебника «Schritte international Neu» (уроки 1–14), разложены по темам.',
         'Слова з підручника «Schritte international Neu» (уроки 1–14), розкладені за темами.'];
-      let html = `<div class="tb-note">${th.emoji} ${lstr(...note)} ${lstr(
+      let html = `<div class="tb-note">${th.emoji} ${lstr(...note)} ${th.keepAll ? lstr(
+        `${tbS.total} Wörter. Jede Karte ist vollständig: Ein Wort kann auch in anderen Karten stehen, der Fortschritt ist gemeinsam.`,
+        `${tbS.total} слов. Каждая карточка полная: слово может быть и в других карточках, прогресс общий.`,
+        `${tbS.total} слів. Кожна картка повна: слово може бути і в інших картках, прогрес спільний.`) : lstr(
         `${tbS.total} Wörter. Jedes Wort steht nur in einer Karte (das Lehrbuch hat Vorrang).`,
         `${tbS.total} слов. Каждое слово лежит только в одной карточке (учебник в приоритете).`,
         `${tbS.total} слів. Кожне слово лежить лише в одній картці (підручник у пріоритеті).`)}</div>`;
       let cur = null;
       list.forEach(c => {
-        if (c.group !== cur) {
+        if (c.group !== cur && !th.keepAll) {   // в «Грамматике в карточках» одна карточка на тему — заголовок не нужен
           cur = c.group;
           html += `<h3 class="tb-lesson-h">${c.emoji} ${escapeHtml(lstr(...c.group_title))}</h3>`;
         }
@@ -2146,8 +2149,8 @@ function _similar(a, b) {
 const _diffCache = {};
 function wordBaseDifficulty(w) {
   if (_diffCache[w.id] != null) return _diffCache[w.id];
-  const word = String(w.word || '').replace(/^sichs+/, '').replace(/[.!?,…]/g, '').trim();
-  const parts = word.split(/s+/).filter(Boolean);
+  const word = String(w.word || '').replace(/^sich\s+/, '').replace(/[.!?,…]/g, '').trim();
+  const parts = word.split(/\s+/).filter(Boolean);
   const letters = parts.join('').length;
   let d = 1;
   d += Math.min(4, Math.max(0, (letters - 4) * 0.35));         // длина
@@ -2157,7 +2160,7 @@ function wordBaseDifficulty(w) {
   if (/[äöüß]/i.test(word)) d += 0.4;
   if (/tsch|sch|chs|pf|zw|qu|ng|ei|ie|eu|äu/i.test(word)) d += 0.3;
   if (w.forms) d += 1.5;                                        // неправильные формы
-  if (/^sichs/.test(w.word || '')) d += 0.5;
+  if (/^sich\s/.test(w.word || '')) d += 0.5;
   // похоже на русский перевод → легко (Taxi—такси, Hotel—отель)
   const tr = String(w.translation || '').toLowerCase().split(/[,/;(]/)[0].trim();
   const tx = (typeof deTranscribe === 'function' ? deTranscribe(word) : '').replace(/[^а-яё]/g, '');
@@ -2225,7 +2228,7 @@ function renderSessionPicker(cat) {
   $('session-pick-none').textContent = lstr('Keine','Ни одного','Жодного');
   renderSessionUdSelect(cat);
   $('session-pick-list').innerHTML = words.map(w => {
-    const tr = (lang==='uk' && window.TRANSLATIONS_UK && window.TRANSLATIONS_UK[w.id]) || w.translation;
+    const tr = cardTr(w);
     const art = w.article && w.article !== '-' ? `<span class="art-${w.article}">${w.article}</span> ` : '';
     const forms = w.forms ? ` <span class="ssm-pick-forms">· ${escapeHtml(w.forms.praes)} · ${escapeHtml(w.forms.perf)}</span>` : '';
     return `<label class="ssm-pick-item" data-search="${escapeHtml(normAnswer(w.word + ' ' + tr))}">
@@ -2306,17 +2309,18 @@ const ROLE_NAMES = {
   V: ['Prädikat (Verb)',              'глагол (Prädikat)',                  'дієслово (Prädikat)'],
   A: ['Akkusativobjekt (wen? was?)',  'кого? что? (Akkusativobjekt)',       'кого? що? (Akkusativobjekt)'],
   D: ['Dativobjekt (wem?)',           'кому? (Dativobjekt)',                'кому? (Dativobjekt)'],
-  E: ['Prädikativ (nach sein)',       'кто/какой? после sein (Prädikativ)', 'хто/який? після sein (Prädikativ)'],
+  E: ['Präpositionalobjekt / Prädikativ', 'с предлогом (auf den Bus) / после sein', 'з прийменником (auf den Bus) / після sein'],
   Z: ['Angabe (wann? wo? wie?)',      'когда? где? как? (Angabe)',          'коли? де? як? (Angabe)'],
 };
 function roleName(r) { return lstr(...ROLE_NAMES[r]); }
 function exRolesOn() { try { return localStorage.getItem('dl_ex_roles') !== '0'; } catch { return true; } }
-// text + "S0,3 V4,9" + [start,end] выучиваемого слова → HTML
-function exampleHTML(text, roles, hit) {
+// text + "S0,3 V4,9" + [[start,end,класс], …] — выделенные места (само слово, возвратное местоимение) → HTML
+function exampleHTML(text, roles, hits) {
   const spans = roles ? roles.split(' ').map(x => { const [a, b] = x.slice(1).split(','); return [+a, +b, x[0]]; }) : [];
+  hits = (hits || []).filter(Boolean);
   const cuts = new Set([0, text.length]);
   spans.forEach(([a, b]) => { cuts.add(a); cuts.add(b); });
-  if (hit) { cuts.add(hit[0]); cuts.add(hit[1]); }
+  hits.forEach(h => { cuts.add(h[0]); cuts.add(h[1]); });
   const pts = [...cuts].sort((x, y) => x - y);
   let html = '', open = null;
   for (let i = 0; i < pts.length - 1; i++) {
@@ -2326,10 +2330,20 @@ function exampleHTML(text, roles, hit) {
     if (open && open !== r) { html += '</span>'; open = null; }
     if (r && open !== r) { html += `<span class="ce-r ce-r-${r[2]}" title="${roleName(r[2])}">`; open = r; }
     const seg = escapeHtml(text.slice(a, b));
-    html += hit && a >= hit[0] && b <= hit[1] ? `<b class="ce-hit">${seg}</b>` : seg;
+    const h = hits.find(x => a >= x[0] && b <= x[1]);
+    html += h ? `<b class="ce-hit${h[2] ? ' ' + h[2] : ''}">${seg}</b>` : seg;
   }
   if (open) html += '</span>';
   return html;
+}
+/* перевод карточки (у копии слова в «цельной» грамматической карточке может быть свой) */
+function cardTr(w) { return (lang === 'uk' && (w.uk || (window.TRANSLATIONS_UK && window.TRANSLATIONS_UK[w.id]))) || w.translation; }
+/* значение в формах на карточке: mich/dich (Akk) и mir/dir (Dat) — цветом, «+ Akk.» / «+ Dat.» — тоже */
+const REFL_RE = { A: /\b(mich|dich|sich|uns|euch)\b/g, D: /\b(mir|dir|sich|uns|euch)\b/g };
+function gramValHTML(v, refl) {
+  let h = escapeHtml(v);
+  if (REFL_RE[refl]) h = h.replace(REFL_RE[refl], `<b class="gf-${refl}">$1</b>`);
+  return h.replace(/(\+\s?)(Akk\.|Akkusativ)/g, '$1<b class="gf-A">$2</b>').replace(/(\+\s?)(Dat\.|Dativ)/g, '$1<b class="gf-D">$2</b>');
 }
 function renderDifficultyBadge(card) {
   const el = $('card-difficulty');
@@ -2343,28 +2357,40 @@ function renderDifficultyBadge(card) {
 
 function renderCardExample(card) {
   const exEl = $('card-example');
-  const ex = window.EXAMPLES && window.EXAMPLES[card.id];
+  // у копии слова в «цельной» грамматической карточке — свой пример (и своя разметка)
+  const ex = card.ex || (window.EXAMPLES && window.EXAMPLES[card.id]);
+  const allRoles = card.ex ? card.exRoles : (window.EXAMPLE_ROLES && window.EXAMPLE_ROLES[card.id]);
   if (exEl) {
     exEl.classList.toggle('hidden', !ex);
     if (ex) {
       // подсвечиваем само слово (без артикля), если оно встречается в предложении как есть
-      // кандидаты: само слово, а у глаголов с формами — ещё Präsens и Partizip (geht, gegangen)
-      const cands = [card.word.replace(/^sich\s+/, '').split(/\s+/)[0]];
+      // кандидаты: слова записи (длинные — первыми), у глаголов с формами — ещё Präsens и Partizip (geht, gegangen),
+      // у возвратных — спрягаемая форма из строк «ich …» / «du …»
+      const STOP = /^(sich|etwas|jemandem|jemanden|der|die|das|den|dem|des|ein|eine|einen|einem|mir|dir|mich|dich|uns|euch|ich|du|er|sie|es|wir|ihr|hat|ist|habe|hast|haben|bin|bist|sind)$/i;
+      const toks = s => String(s || '').replace(/[.!?,;:()«»„“"…·]/g, ' ').split(/[\s/]+/).filter(t => t.length > 2 && !STOP.test(t));
+      const cands = toks(card.word).sort((a, b) => b.length - a.length);
       if (card.forms) {
         card.forms.praes.split(/[\s/]+/).forEach(x => x !== 'sich' && cands.push(x));
         card.forms.perf.split(/[\s/]+/).filter(x => !/^(hat|ist|sich)$/.test(x)).forEach(x => cands.push(x));
       }
+      if (card.refl) (card.gram || []).forEach(([, v]) => toks(v).forEach(t => cands.push(t)));
       let hit = null;
-      for (const c of cands.filter(c => c.length > 2)) {
-        const m = new RegExp(`(?<![\\p{L}])${c.replace(/[.*+?^${}()|[\]\\]/g, '\\function drawCard() {')}(?![\\p{L}])`, 'iu').exec(ex[0]);
+      for (const c of cands) {
+        const m = new RegExp(`(?<![\\p{L}])${c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}])`, 'iu').exec(ex[0]);
         if (m) { hit = [m.index, m.index + m[0].length]; break; }
       }
-      const roles = exRolesOn() && window.EXAMPLE_ROLES && window.EXAMPLE_ROLES[card.id];
+      // возвратное местоимение (mich — Akkusativ, mir — Dativ) — своим цветом
+      let rhit = null;
+      if (REFL_RE[card.refl]) {
+        const m = new RegExp(`(?<![\\p{L}])(${card.refl === 'A' ? 'mich|dich|sich|uns|euch' : 'mir|dir|sich|uns|euch'})(?![\\p{L}])`, 'u').exec(ex[0]);
+        if (m && !(hit && m.index < hit[1] && m.index + m[0].length > hit[0])) rhit = [m.index, m.index + m[0].length, 'ce-hit-' + card.refl];
+      }
+      const roles = exRolesOn() && allRoles;
       const used = roles ? [...new Set(roles.split(' ').map(s => s[0]))] : [];
       exEl.innerHTML = `
-        <div class="ce-de"><span>${exampleHTML(ex[0], roles, hit)}</span>
+        <div class="ce-de"><span>${exampleHTML(ex[0], roles, [hit, rhit])}</span>
           <span class="ce-btns">
-            ${window.EXAMPLE_ROLES && window.EXAMPLE_ROLES[card.id] ? `<button class="ce-speak ce-roles-btn ${exRolesOn() ? 'on' : ''}" id="ce-roles" title="${lstr('Satzglieder farbig','Члены предложения цветом','Члени речення кольором')}">🎨</button>` : ''}
+            ${allRoles ? `<button class="ce-speak ce-roles-btn ${exRolesOn() ? 'on' : ''}" id="ce-roles" title="${lstr('Satzglieder farbig','Члены предложения цветом','Члени речення кольором')}">🎨</button>` : ''}
             <button class="ce-speak" id="ce-speak" title="🔊">🔊</button>
           </span></div>
         <div class="ce-tr">${escapeHtml(ex[1])}</div>
@@ -2399,14 +2425,17 @@ function drawCard() {
   if ($('card-translit')) $('card-translit').textContent = `[${card.translit || deTranscribe(card.word)}]`;
   S.currentWord = card.word;
   setCardVisual($('card-emoji'), card, S.currentCatEmoji);
-  $('card-translation').textContent     = (lang==='uk' && window.TRANSLATIONS_UK && window.TRANSLATIONS_UK[card.id]) || card.translation;
+  $('card-translation').textContent     = cardTr(card);
   const formsEl = $('card-forms');
   if (formsEl) {
-    formsEl.classList.toggle('hidden', !card.forms);
-    if (card.forms) formsEl.innerHTML = `
-      <div><span class="cf-label">Infinitiv</span><b>${escapeHtml(card.word)}</b></div>
-      <div><span class="cf-label">Präsens (er/sie/es)</span><b>${escapeHtml(card.forms.praes)}</b></div>
-      <div><span class="cf-label">Perfekt</span><b>${escapeHtml(card.forms.perf)}</b></div>`;
+    // формы глагола + строки «грамматической» карточки (ich … mich, Perfekt, Wo? / Wohin?, предлог)
+    const rows = card.forms ? [['Infinitiv', card.word], ['Präsens (er/sie/es)', card.forms.praes], ['Perfekt', card.forms.perf]] : [];
+    (card.gram || []).forEach(r => rows.push(r));
+    formsEl.classList.toggle('hidden', !rows.length);
+    formsEl.classList.toggle('cf-2', rows.length === 2 || rows.length === 4);
+    formsEl.classList.toggle('cf-gram', !!card.gram);
+    if (rows.length) formsEl.innerHTML = rows.map(([l, v]) =>
+      `<div><span class="cf-label">${gramValHTML(l)}</span><b>${gramValHTML(v, card.refl)}</b></div>`).join('');
   }
   renderCardExample(card);   // пример предложения — только при заучивании (в тесте не показываем)
   // кнопка зацикленной озвучки — только у карточек с формами; если включена, продолжает на следующем глаголе
@@ -2753,7 +2782,7 @@ function drawTestCard() {
   const streak = Math.min(getWP(card.id).streak || 0, LEARNED_THRESHOLD);
   const dots   = '⭐'.repeat(streak) + '☆'.repeat(LEARNED_THRESHOLD - streak);
   setCardVisual($('tt-emoji'), card, S.currentCatEmoji);
-  $('tt-ru').textContent       = (lang==='uk' && window.TRANSLATIONS_UK && window.TRANSLATIONS_UK[card.id]) || card.translation;
+  $('tt-ru').textContent       = cardTr(card);
   $('tt-counter').textContent  = `${lstr('Gelernt','Выучено','Вивчено')}: ${S.testMastered} / ${S.testTotal}`;
   $('tt-score').textContent    = `${dots} ${streak}/${LEARNED_THRESHOLD}`;
   $('tt-feedback').textContent = '';
@@ -3714,7 +3743,8 @@ function openModal(rule) {
 
 function renderModal(rule) {
   const title = ruleField(rule, 'title');
-  const expl  = ruleField(rule, 'explanation');
+  // строки разделены переводами строк (white-space: pre-line); у таблиц лишний перевод строки до и после убираем
+  const expl  = ruleField(rule, 'explanation').replace(/\n(?=<table)/g, '').replace(/(<\/table>)\n/g, '$1');
   const tip   = ruleField(rule, 'tip');
   const exHtml = (rule.examples||[]).map(ex=>`
     <div class="ex-row">
@@ -5088,7 +5118,7 @@ function drawExamCard() {
   if (EX.idx >= EX.cards.length) { finishExam(); return; }
   const card = EX.cards[EX.idx];
   setCardVisual($('exam-emoji'), card, '📝');
-  $('exam-ru').textContent    = (lang==='uk' && window.TRANSLATIONS_UK && window.TRANSLATIONS_UK[card.id]) || card.translation;
+  $('exam-ru').textContent    = cardTr(card);
   $('exam-counter').textContent = `${EX.idx+1} / ${EX.cards.length}`;
   $('exam-score').textContent   = `✓ ${EX.correct}`;
   $('exam-feedback').textContent = '';

@@ -6,6 +6,20 @@
 ══════════════════════════════════════════════════════════════ */
 window.CHANGELOG_DATA = [
   {
+    id: 58,
+    date: '2026-12-08',
+    title: 'Грамматика в карточках: sich + Akkusativ / Dativ, liegen или legen, глаголы с предлогами',
+    items: [
+      'В «Карточках» новая тема 🧠 «Грамматика в карточках». В ней четыре полные карточки: «Глаголы с sich: mich, dich (Akkusativ)» — 79 слов, «Глаголы с sich: mir, dir (Dativ)» — 38, «liegen или legen? Где? или Куда?» и «Глаголы с предлогами (A2)». Собраны все глаголы с sich с твоих листов и из файла с глаголами A2: sich gewöhnen an, sich verlassen auf, sich wenden an, sich erkundigen nach, sich bedanken bei … für и другие.',
+      'На каждой карточке есть формы: ich freue mich · du freust dich · ich habe mich gefreut, предлог и падеж. mich/dich подсвечены зелёным (Akkusativ), mir/dir — жёлтым (Dativ). Так сразу видно разницу: «Ich wasche mich» и «Ich wasche mir die Hände».',
+      'В карточке liegen/legen есть пары «действие — положение»: legen — liegen, stellen — stehen, setzen — sitzen, hängen (вешать) — hängen (висеть), stecken. Там же Wo? / Wohin? и все предлоги. Для глаголов в тесте нужно вписать три формы: legen · legt · hat gelegt.',
+      'Если слово уже есть в другой карточке, прогресс по нему общий. Но в грамматических карточках у него свой пример и свои формы.',
+      'Три новых правила A2 (Грамматика → «Все правила» на уровне A2, или кнопка 📘 прямо на карточке): «Возвратные глаголы: mich или mir?», «liegen или legen?» и «Глаголы с предлогами». К ним 8 текстов с пропусками. Правила открываются и из уроков Schritte A2 и Aber Hallo A2.',
+      'Новая тема 📖 «Ещё слова из учебников»: 226 слов, которые встречаются в текстах, упражнениях и примерах Schritte и Aber Hallo, но которых не было на сайте. Например, lecker, das Konto, das Ende, die Nachricht, trotzdem, deshalb, übernachten, das Treppenhaus, die Heizkosten. Отдельная карточка — грамматические слова: Akkusativ, Plural, Nebensatz, Partizip, Präteritum.',
+      'Во всех правилах грамматики снова видны переносы строк: пункты «•» и заголовки больше не сливаются в один абзац. А порядок «лёгкие слова первыми» в уроках стал точнее.',
+    ],
+  },
+  {
     id: 57,
     date: '2026-12-06',
     title: 'Кроссворды по темам',

@@ -715,7 +715,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
       't|Мой брат старше меня.|Mein Bruder ist älter als ich.',
       't|Чай я пью охотнее всего.|Tee trinke ich am liebsten.||Am liebsten trinke ich Tee.',
     ] },
-  { id: 'ah2_33_refl', de: 'Reflexive Verben', ru: 'Возвратные глаголы: mich/mir', rules: [],
+  { id: 'ah2_33_refl', de: 'Reflexive Verben', ru: 'Возвратные глаголы: mich/mir', rules: ['a2_gr_001'],
     explain: `Некоторые глаголы <b>всегда возвратные</b>: sich beeilen, sich freuen, sich merken … Другие можно использовать и так, и так: Ich wasche das Obst. / Ich wasche <b>mich</b>.<br>
       <b>Akkusativ</b> (нет другого дополнения): ich <b>mich</b>, du <b>dich</b>, er/sie/es <b>sich</b>, wir <b>uns</b>, ihr <b>euch</b>, sie/Sie <b>sich</b>.<br>
       <b>Dativ</b> (если есть ещё дополнение в Akkusativ): ich wasche <b>mir</b> das Gesicht, du kaufst <b>dir</b> eine Hose.<br>
@@ -740,7 +740,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
     ] },
 ] },
 { n: 304, ln: 4, book: 'AH-A2', series: 'ah', de: 'Präpositionalobjekt, Pronominaladverbien, wenn/falls', ru: 'Глаголы с предлогами, darüber/worüber, условие', emoji: '🔗', topics: [
-  { id: 'ah2_41_prapobj', de: 'Verben mit Präpositionalobjekt', ru: 'Глаголы с предлогом: warten auf …', rules: [],
+  { id: 'ah2_41_prapobj', de: 'Verben mit Präpositionalobjekt', ru: 'Глаголы с предлогом: warten auf …', rules: ['a2_gr_003'],
     explain: `Многие глаголы требуют <b>определённый предлог</b> — его нужно учить вместе с глаголом: Die Leute warten <b>auf</b> den Bus.<br>
       achten/aufpassen <b>auf</b> (A), anfangen/beginnen <b>mit</b> (D), aufhören <b>mit</b> (D), denken <b>an</b> (A), nachdenken <b>über</b> (A), fliehen <b>vor</b> (D), lachen <b>über</b> (A), protestieren <b>gegen</b> (A), rechnen <b>mit</b> (D), sorgen <b>für</b> (A), teilnehmen <b>an</b> (D), warten <b>auf</b> (A); gehören/passen <b>zu</b> (D), riechen/schmecken <b>nach</b> (D).<br>
       bitten um, einladen zu, fragen nach, informieren über; antworten auf, danken für, gratulieren zu, helfen bei, raten zu.<br>
@@ -763,7 +763,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
       'g|Freust du dich ___ dein Geschenk? (Präposition)|über|Ты рад подарку?',
       't|Я жду автобус.|Ich warte auf den Bus.',
     ] },
-  { id: 'ah2_42_pronadv', de: 'Pronominaladverbien', ru: 'darüber / über ihn, worüber / über wen', rules: [],
+  { id: 'ah2_42_pronadv', de: 'Pronominaladverbien', ru: 'darüber / über ihn, worüber / über wen', rules: ['a2_gr_003'],
     explain: `Предложный объект-<b>вещь или событие</b> заменяют <b>da(r) + предлог</b>: Ärgerst du dich über die Verspätung? – Ja, ich ärgere mich <b>darüber</b>.<br>
       Если это <b>человек/животное</b> — предлог + местоимение: Ärgerst du dich über deinen Freund? – Ja, ich ärgere mich <b>über ihn</b>.<br>
       <b>r</b> вставляется перед гласной: da<b>r</b>an, da<b>r</b>auf, da<b>r</b>aus, da<b>r</b>über, da<b>r</b>um; иначе: dafür, damit, danach, davon, dazu.<br>
@@ -831,7 +831,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
       't|Не могли бы вы мне помочь?|Könnten Sie mir bitte helfen?||Könnten Sie mir helfen?',
       't|Я бы с удовольствием поехал в Италию.|Ich würde gern nach Italien fahren.',
     ] },
-  { id: 'ah2_52_wechsel', de: 'Präpositionen mit Dativ und Akkusativ', ru: 'Wechselpräpositionen: wo? — Dativ, wohin? — Akkusativ', rules: [],
+  { id: 'ah2_52_wechsel', de: 'Präpositionen mit Dativ und Akkusativ', ru: 'Wechselpräpositionen: wo? — Dativ, wohin? — Akkusativ', rules: ['a1_gr_037', 'a2_gr_002'],
     explain: `<b>an, auf, in, hinter, vor, über, unter, neben, zwischen</b>:<br>
       <b>Wo?</b> (место, положение) → <b>Dativ</b>: Herr Berg arbeitet <b>im</b> Büro. · auf <b>dem</b> Tisch.<br>
       <b>Wohin?</b> (движение, направление) → <b>Akkusativ</b>: Herr Berg geht <b>ins</b> Büro. · auf <b>den</b> Tisch.<br>
@@ -856,7 +856,7 @@ window.SG_LESSONS = (window.SG_LESSONS || []).concat([
       'c|Sie steht an ___ Kasse.|der|die,den,das|Она стоит у кассы (wo?).',
       't|Я иду в кино.|Ich gehe ins Kino.',
     ] },
-  { id: 'ah2_53_aehnl', de: 'Ähnliche Verben (Aktion – Position)', ru: 'stellen/stehen, legen/liegen, setzen/sitzen', rules: [],
+  { id: 'ah2_53_aehnl', de: 'Ähnliche Verben (Aktion – Position)', ru: 'stellen/stehen, legen/liegen, setzen/sitzen', rules: ['a2_gr_002'],
     explain: `<b>Действие (wohin? + Akk.)</b> — слабые глаголы: <b>setzen</b> (сажать), <b>stellen</b> (ставить), <b>legen</b> (класть), <b>hängen</b> (вешать), <b>stecken</b> (засовывать).<br>
       <b>Положение (wo? + Dat.)</b> — сильные: <b>sitzen</b>, <b>stehen</b>, <b>liegen</b>, <b>hängen</b>, <b>stecken</b>.<br>
       Ich <b>setze</b> den Hund in <b>den</b> Korb. → Der Hund <b>sitzt</b> im Korb.<br>

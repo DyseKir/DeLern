@@ -1,0 +1,192 @@
+# «Грамматика в карточках» (цельные темы с флагом full в nz_words.txt).
+# ключ|RU|UK|пример DE|перевод примера|поля по cols темы…   («тема:ключ» — строка только для этой темы;
+# «Подпись=значение» в поле — своя подпись вместо подписи колонки). Пример и формы показываются только в этой карточке.
+
+# ── Возвратные глаголы с mich, dich (Akkusativ): cols = ich, du, Perfekt, Präposition ──
+refl_akk:mich|себя — для ich (Akkusativ)|себе — для ich (Akkusativ)|Ich wasche mich jeden Morgen.|Я умываюсь каждое утро.
+refl_akk:dich|себя — для du (Akkusativ)|себе — для du (Akkusativ)|Beeil dich, wir müssen los!|Поторопись, нам пора!
+refl_akk:sich|себя — для er, sie, es, sie (они), Sie|себе — для er, sie, es, sie (вони), Sie|Max freut sich über das Geschenk.|Макс радуется подарку.
+refl_akk:uns|себя — для wir|себе — для wir|Wir treffen uns um acht vor dem Kino.|Мы встречаемся в восемь у кинотеатра.
+refl_akk:euch|себя — для ihr|себе — для ihr|Habt ihr euch im Urlaub gut erholt?|Вы хорошо отдохнули в отпуске?
+sich waschen|умываться, мыться|умиватися, митися|Ich wasche mich jeden Morgen mit kaltem Wasser.|Каждое утро я умываюсь холодной водой.|ich wasche mich|du wäschst dich|ich habe mich gewaschen|
+sich duschen|принимать душ|приймати душ|Nach dem Sport dusche ich mich sofort.|После спорта я сразу принимаю душ.|ich dusche mich|du duschst dich|ich habe mich geduscht|
+sich abtrocknen|вытираться|витиратися|Nach dem Duschen trockne ich mich gut ab.|После душа я хорошо вытираюсь.|ich trockne mich ab|du trocknest dich ab|ich habe mich abgetrocknet|
+sich eincremen|мазаться кремом|мазатися кремом|Am Strand creme ich mich gut ein.|На пляже я хорошо мажусь кремом.|ich creme mich ein|du cremst dich ein|ich habe mich eingecremt|
+sich kämmen|причёсываться|зачісуватися|Ich kämme mich vor dem Spiegel.|Я причёсываюсь перед зеркалом.|ich kämme mich|du kämmst dich|ich habe mich gekämmt|
+sich rasieren|бриться|голитися|Ich rasiere mich jeden Morgen.|Я бреюсь каждое утро.|ich rasiere mich|du rasierst dich|ich habe mich rasiert|
+sich schminken|краситься (делать макияж)|фарбуватися (робити макіяж)|Vor der Party schminke ich mich.|Перед вечеринкой я крашусь.|ich schminke mich|du schminkst dich|ich habe mich geschminkt|
+sich anziehen|одеваться|одягатися|Ich ziehe mich schnell an, dann gehen wir.|Я быстро оденусь, и пойдём.|ich ziehe mich an|du ziehst dich an|ich habe mich angezogen|
+sich ausziehen|раздеваться|роздягатися|Zieh dich aus und geh ins Bett!|Раздевайся и иди в кровать!|ich ziehe mich aus|du ziehst dich aus|ich habe mich ausgezogen|
+sich umziehen|переодеваться|переодягатися|Nach der Arbeit ziehe ich mich um.|После работы я переодеваюсь.|ich ziehe mich um|du ziehst dich um|ich habe mich umgezogen|
+sich verletzen|пораниться, травмироваться|поранитися, травмуватися|Ich habe mich beim Fußball verletzt.|Я травмировался на футболе.|ich verletze mich|du verletzt dich|ich habe mich verletzt|
+sich verbrennen|обжечься|обпектися|Vorsicht, heiß! Verbrenn dich nicht!|Осторожно, горячо! Не обожгись!|ich verbrenne mich|du verbrennst dich|ich habe mich verbrannt|
+sich schneiden|порезаться|порізатися|Ich habe mich mit dem Messer geschnitten.|Я порезался ножом.|ich schneide mich|du schneidest dich|ich habe mich geschnitten|
+sich kratzen|чесаться|чухатися|Kratz dich nicht, sonst wird es schlimmer!|Не чешись, а то станет хуже!|ich kratze mich|du kratzt dich|ich habe mich gekratzt|
+sich setzen|садиться|сідати|Ich setze mich ans Fenster.|Я сажусь у окна.|ich setze mich|du setzt dich|ich habe mich gesetzt|auf / an / in + Akk. (wohin?)
+sich hinsetzen|присесть, сесть|присісти, сісти|Setz dich hin, das Essen ist fertig!|Садись, еда готова!|ich setze mich hin|du setzt dich hin|ich habe mich hingesetzt|
+sich hinlegen|прилечь, лечь|прилягти, лягти|Ich bin müde und lege mich kurz hin.|Я устал и ненадолго прилягу.|ich lege mich hin|du legst dich hin|ich habe mich hingelegt|
+sich bewegen|двигаться|рухатися|Ich bewege mich zu wenig.|Я слишком мало двигаюсь.|ich bewege mich|du bewegst dich|ich habe mich bewegt|
+sich beeilen|торопиться|поспішати|Beeil dich, der Bus kommt!|Поторопись, автобус идёт!|ich beeile mich|du beeilst dich|ich habe mich beeilt|
+sich verlaufen|заблудиться (пешком)|заблукати (пішки)|Ich habe mich in der Altstadt verlaufen.|Я заблудился в старом городе.|ich verlaufe mich|du verläufst dich|ich habe mich verlaufen|
+sich verspäten|опаздывать|запізнюватися|Entschuldigung, ich habe mich verspätet.|Извините, я опоздал.|ich verspäte mich|du verspätest dich|ich habe mich verspätet|
+sich anschnallen|пристёгиваться|пристібатися|Im Auto schnalle ich mich immer an.|В машине я всегда пристёгиваюсь.|ich schnalle mich an|du schnallst dich an|ich habe mich angeschnallt|
+sich ausruhen|отдыхать (дать себе покой)|відпочивати (дати собі спокій)|Nach der Arbeit ruhe ich mich aus.|После работы я отдыхаю.|ich ruhe mich aus|du ruhst dich aus|ich habe mich ausgeruht|
+sich erholen|восстанавливать силы, отдохнуть|відновлювати сили, відпочити|Im Urlaub habe ich mich gut erholt.|В отпуске я хорошо отдохнул.|ich erhole mich|du erholst dich|ich habe mich erholt|
+sich entspannen|расслабляться|розслаблятися|Am Abend entspanne ich mich mit Musik.|Вечером я расслабляюсь под музыку.|ich entspanne mich|du entspannst dich|ich habe mich entspannt|
+sich sonnen|загорать|засмагати|Am Wochenende sonne ich mich im Garten.|На выходных я загораю в саду.|ich sonne mich|du sonnst dich|ich habe mich gesonnt|
+sich fühlen|чувствовать себя|почуватися|Ich fühle mich heute gut.|Я сегодня хорошо себя чувствую.|ich fühle mich|du fühlst dich|ich habe mich gefühlt|
+sich schlecht fühlen|плохо себя чувствовать|погано почуватися|Ich fühle mich schlecht, ich gehe zum Arzt.|Я плохо себя чувствую, иду к врачу.|ich fühle mich schlecht|du fühlst dich schlecht|ich habe mich schlecht gefühlt|
+sich wohlfühlen|чувствовать себя хорошо, уютно|почуватися добре, затишно|In meiner neuen Wohnung fühle ich mich wohl.|В моей новой квартире мне хорошо и уютно.|ich fühle mich wohl|du fühlst dich wohl|ich habe mich wohlgefühlt|
+sich erkälten|простудиться|застудитися|Ich habe mich erkältet und bleibe zu Hause.|Я простудился и остаюсь дома.|ich erkälte mich|du erkältest dich|ich habe mich erkältet|
+sich auskurieren|вылечиться, долечиться|вилікуватися, одужати|Ich bleibe zu Hause und kuriere mich aus.|Я остаюсь дома и долечиваюсь.|ich kuriere mich aus|du kurierst dich aus|ich habe mich auskuriert|
+sich krankmelden|взять больничный (сообщить о болезни)|взяти лікарняний (повідомити про хворобу)|Ich muss mich heute krankmelden.|Мне сегодня нужно взять больничный.|ich melde mich krank|du meldest dich krank|ich habe mich krankgemeldet|bei + Dat.
+sich ernähren|питаться|харчуватися|Ich ernähre mich gesund: viel Obst und Gemüse.|Я питаюсь здорово: много фруктов и овощей.|ich ernähre mich|du ernährst dich|ich habe mich ernährt|
+sich fit halten|поддерживать себя в форме|підтримувати себе у формі|Ich halte mich mit Schwimmen fit.|Я поддерживаю форму плаванием.|ich halte mich fit|du hältst dich fit|ich habe mich fit gehalten|
+sich konzentrieren|сосредоточиться|зосередитися|Ich kann mich heute nicht konzentrieren.|Я сегодня не могу сосредоточиться.|ich konzentriere mich|du konzentrierst dich|ich habe mich konzentriert|auf + Akk.
+sich freuen|радоваться (auf — предстоящему, über — тому, что уже есть)|радіти (auf — майбутньому, über — тому, що вже є)|Ich freue mich auf den Urlaub.|Я с нетерпением жду отпуска.|ich freue mich|du freust dich|ich habe mich gefreut|auf / über + Akk.
+sich ärgern|злиться|злитися|Ich ärgere mich über den Stau.|Я злюсь из-за пробки.|ich ärgere mich|du ärgerst dich|ich habe mich geärgert|über + Akk.
+sich aufregen|волноваться, возмущаться|хвилюватися, обурюватися|Reg dich nicht auf, alles wird gut!|Не волнуйся, всё будет хорошо!|ich rege mich auf|du regst dich auf|ich habe mich aufgeregt|über + Akk.
+sich wundern|удивляться|дивуватися|Ich wundere mich über den hohen Preis.|Я удивляюсь высокой цене.|ich wundere mich|du wunderst dich|ich habe mich gewundert|über + Akk.
+sich fürchten|бояться|боятися|Ich fürchte mich vor großen Hunden.|Я боюсь больших собак.|ich fürchte mich|du fürchtest dich|ich habe mich gefürchtet|vor + Dat.
+sich schämen|стыдиться|соромитися|Ich schäme mich für meinen Fehler.|Мне стыдно за мою ошибку.|ich schäme mich|du schämst dich|ich habe mich geschämt|für + Akk.
+sich langweilen|скучать|нудьгувати|Ich langweile mich, lass uns etwas spielen!|Мне скучно, давай во что-нибудь поиграем!|ich langweile mich|du langweilst dich|ich habe mich gelangweilt|
+sich amüsieren|веселиться, развлекаться|веселитися, розважатися|Ich habe mich auf der Party gut amüsiert.|Я хорошо повеселился на вечеринке.|ich amüsiere mich|du amüsierst dich|ich habe mich amüsiert|
+sich beruhigen|успокоиться|заспокоїтися|Beruhige dich, wir finden eine Lösung.|Успокойся, мы найдём решение.|ich beruhige mich|du beruhigst dich|ich habe mich beruhigt|
+sich verlieben|влюбиться|закохатися|Ich habe mich in meine Nachbarin verliebt.|Я влюбился в соседку.|ich verliebe mich|du verliebst dich|ich habe mich verliebt|in + Akk.
+sich sorgen|беспокоиться, переживать (о ком-то)|турбуватися, хвилюватися (про когось)|Ich sorge mich um meinen kranken Vater.|Я беспокоюсь о моём больном отце.|ich sorge mich|du sorgst dich|ich habe mich gesorgt|um + Akk.
+sich irren|ошибаться|помилятися|Ich glaube, du irrst dich.|Думаю, ты ошибаешься.|ich irre mich|du irrst dich|ich habe mich geirrt|
+sich interessieren|интересоваться|цікавитися|Ich interessiere mich für Fußball.|Я интересуюсь футболом.|ich interessiere mich|du interessierst dich|ich habe mich interessiert|für + Akk.
+sich beschäftigen|заниматься (чем-то)|займатися (чимось)|Ich beschäftige mich gern mit Technik.|Я люблю заниматься техникой.|ich beschäftige mich|du beschäftigst dich|ich habe mich beschäftigt|mit + Dat.
+sich engagieren|активно участвовать, выступать за|активно брати участь, виступати за|Ich engagiere mich für den Tierschutz.|Я активно выступаю за защиту животных.|ich engagiere mich|du engagierst dich|ich habe mich engagiert|für + Akk.
+sich vorbereiten|готовиться|готуватися|Ich bereite mich auf die Prüfung vor.|Я готовлюсь к экзамену.|ich bereite mich vor|du bereitest dich vor|ich habe mich vorbereitet|auf / für + Akk.
+sich kümmern|заботиться|піклуватися|Ich kümmere mich um meine kleine Schwester.|Я забочусь о младшей сестре.|ich kümmere mich|du kümmerst dich|ich habe mich gekümmert|um + Akk.
+sich gewöhnen|привыкать|звикати|Ich habe mich an das Wetter in Deutschland gewöhnt.|Я привык к погоде в Германии.|ich gewöhne mich|du gewöhnst dich|ich habe mich gewöhnt|an + Akk.
+sich erinnern|вспоминать, помнить|згадувати, пам'ятати|Erinnerst du dich an unseren ersten Urlaub?|Ты помнишь наш первый отпуск?|ich erinnere mich|du erinnerst dich|ich habe mich erinnert|an + Akk.
+sich entscheiden|решаться, выбирать|вирішувати, обирати|Ich habe mich für den Deutschkurs entschieden.|Я выбрал курс немецкого.|ich entscheide mich|du entscheidest dich|ich habe mich entschieden|für / gegen + Akk.
+sich verlassen|полагаться|покладатися|Du kannst dich auf mich verlassen.|Ты можешь на меня положиться.|ich verlasse mich|du verlässt dich|ich habe mich verlassen|auf + Akk.
+sich wenden|обращаться (к кому-то)|звертатися (до когось)|Mit Fragen wende ich mich an die Lehrerin.|С вопросами я обращаюсь к учительнице.|ich wende mich|du wendest dich|ich habe mich gewandt / gewendet|an + Akk.
+sich bewerben|подавать заявку (на работу, учёбу)|подавати заявку (на роботу, навчання)|Ich bewerbe mich um eine Stelle als Koch.|Я подаю заявку на место повара.|ich bewerbe mich|du bewirbst dich|ich habe mich beworben|um / für + Akk. · bei + Dat.
+sich informieren|узнавать, наводить справки|дізнаватися, довідуватися|Ich informiere mich im Internet über die Preise.|Я узнаю цены в интернете.|ich informiere mich|du informierst dich|ich habe mich informiert|über + Akk.
+sich erkundigen|справляться, наводить справки|довідуватися, розпитувати|Ich erkundige mich bei Eva nach dem Preis.|Я узнаю у Евы цену.|ich erkundige mich|du erkundigst dich|ich habe mich erkundigt|bei + Dat. · nach + Dat.
+sich anmelden|записываться, регистрироваться|записуватися, реєструватися|Ich melde mich für den Deutschkurs an.|Я записываюсь на курс немецкого.|ich melde mich an|du meldest dich an|ich habe mich angemeldet|bei + Dat. · für + Akk.
+sich einschreiben|записываться (в вуз, на курс)|записуватися (до вишу, на курс)|Ich schreibe mich an der Universität ein.|Я записываюсь в университет.|ich schreibe mich ein|du schreibst dich ein|ich habe mich eingeschrieben|
+sich einloggen|входить в систему|входити в систему|Ich logge mich mit meinem Passwort ein.|Я вхожу в систему со своим паролем.|ich logge mich ein|du loggst dich ein|ich habe mich eingeloggt|
+sich unterhalten|беседовать|розмовляти, бесідувати|Ich unterhalte mich gern mit meinen Nachbarn.|Я люблю беседовать с соседями.|ich unterhalte mich|du unterhältst dich|ich habe mich unterhalten|mit + Dat. · über + Akk.
+sich treffen|встречаться|зустрічатися|Ich treffe mich heute mit Lisa.|Я сегодня встречаюсь с Лизой.|ich treffe mich|du triffst dich|ich habe mich getroffen|mit + Dat.
+sich verabreden|договариваться о встрече|домовлятися про зустріч|Ich habe mich mit Lea fürs Kino verabredet.|Я договорился с Леей сходить в кино.|ich verabrede mich|du verabredest dich|ich habe mich verabredet|mit + Dat.
+sich streiten|ссориться, спорить|сваритися, сперечатися|Ich streite mich oft mit meinem Bruder.|Я часто ссорюсь с братом.|ich streite mich|du streitest dich|ich habe mich gestritten|mit + Dat. · über + Akk.
+sich trennen|расставаться|розлучатися, розходитися|Ich habe mich von meinem Freund getrennt.|Я рассталась со своим парнем.|ich trenne mich|du trennst dich|ich habe mich getrennt|von + Dat.
+sich vorstellen|представляться (называть себя)|представлятися (називати себе)|Darf ich mich vorstellen? Ich heiße Anna.|Можно представиться? Меня зовут Анна.|ich stelle mich vor|du stellst dich vor|ich habe mich vorgestellt|
+sich verabschieden|прощаться|прощатися|Ich verabschiede mich von meinen Kollegen.|Я прощаюсь с коллегами.|ich verabschiede mich|du verabschiedest dich|ich habe mich verabschiedet|von + Dat.
+sich entschuldigen|извиняться|вибачатися|Ich entschuldige mich bei dir für den Fehler.|Я извиняюсь перед тобой за ошибку.|ich entschuldige mich|du entschuldigst dich|ich habe mich entschuldigt|bei + Dat. · für + Akk.
+sich bedanken|благодарить|дякувати|Ich bedanke mich bei dir für die Hilfe.|Я благодарю тебя за помощь.|ich bedanke mich|du bedankst dich|ich habe mich bedankt|bei + Dat. · für + Akk.
+sich beschweren|жаловаться|скаржитися|Ich beschwere mich beim Chef über den Lärm.|Я жалуюсь начальнику на шум.|ich beschwere mich|du beschwerst dich|ich habe mich beschwert|bei + Dat. · über + Akk.
+sich melden|дать о себе знать, связаться|дати про себе знати, зв'язатися|Ich melde mich morgen bei dir.|Завтра я дам тебе знать (позвоню).|ich melde mich|du meldest dich|ich habe mich gemeldet|bei + Dat.
+
+# ── Возвратные глаголы с mir, dir (Dativ): в предложении есть ещё «что?» (Akkusativ) ──
+refl_dat:mir|себе — для ich (Dativ)|собі — для ich (Dativ)|Ich mache mir einen Kaffee.|Я делаю себе кофе.
+refl_dat:dir|себе — для du (Dativ)|собі — для du (Dativ)|Wasch dir bitte die Hände!|Помой, пожалуйста, руки!
+refl_dat:sich|себе — для er, sie, es, sie (они), Sie (как в Akkusativ)|собі — для er, sie, es, sie (вони), Sie (як в Akkusativ)|Anna putzt sich die Zähne.|Анна чистит зубы.
+refl_dat:uns|себе — для wir (как в Akkusativ)|собі — для wir (як в Akkusativ)|Wir kochen uns eine Suppe.|Мы варим себе суп.
+refl_dat:euch|себе — для ihr (как в Akkusativ)|собі — для ihr (як в Akkusativ)|Habt ihr euch die Fotos schon angesehen?|Вы уже посмотрели фотографии?
+sich die Zähne putzen|чистить зубы|чистити зуби|Ich putze mir zweimal am Tag die Zähne.|Я чищу зубы два раза в день.|ich putze mir die Zähne|du putzt dir die Zähne|ich habe mir die Zähne geputzt|
+sich die Hände waschen|мыть руки|мити руки|Vor dem Essen wasche ich mir die Hände.|Перед едой я мою руки.|ich wasche mir die Hände|du wäschst dir die Hände|ich habe mir die Hände gewaschen|
+sich die Haare waschen|мыть голову|мити голову|Ich wasche mir jeden zweiten Tag die Haare.|Я мою голову через день.|ich wasche mir die Haare|du wäschst dir die Haare|ich habe mir die Haare gewaschen|
+sich die Haare kämmen|расчёсывать волосы|розчісувати волосся|Kämm dir bitte die Haare, wir gehen gleich!|Причешись, пожалуйста, мы сейчас выходим!|ich kämme mir die Haare|du kämmst dir die Haare|ich habe mir die Haare gekämmt|
+sich die Haare schneiden lassen|подстричься (в парикмахерской)|підстригтися (у перукарні)|Morgen lasse ich mir die Haare schneiden.|Завтра я подстригусь.|ich lasse mir die Haare schneiden|du lässt dir die Haare schneiden|ich habe mir die Haare schneiden lassen|
+sich die Nase putzen|сморкаться|сякатися|Hier ist ein Taschentuch, putz dir die Nase!|Вот платок, высморкайся!|ich putze mir die Nase|du putzt dir die Nase|ich habe mir die Nase geputzt|
+sich das Gesicht eincremen|мазать лицо кремом|мазати обличчя кремом|Im Winter creme ich mir das Gesicht ein.|Зимой я мажу лицо кремом.|ich creme mir das Gesicht ein|du cremst dir das Gesicht ein|ich habe mir das Gesicht eingecremt|
+sich etwas anziehen|надевать (на себя что-то)|одягати (на себе щось)|Zieh dir eine Jacke an, es ist kalt!|Надень куртку, холодно!|ich ziehe mir eine Jacke an|du ziehst dir eine Jacke an|ich habe mir eine Jacke angezogen|
+sich etwas ausziehen|снимать (с себя что-то)|знімати (з себе щось)|Zieh dir bitte die Schuhe aus!|Сними, пожалуйста, обувь!|ich ziehe mir die Schuhe aus|du ziehst dir die Schuhe aus|ich habe mir die Schuhe ausgezogen|
+sich wehtun|ушибиться, сделать себе больно|забитися, зробити собі боляче|Hast du dir wehgetan?|Ты ушибся?|ich tue mir weh|du tust dir weh|ich habe mir wehgetan|
+sich den Arm brechen|сломать (себе) руку|зламати (собі) руку|Ich habe mir beim Skifahren den Arm gebrochen.|Я сломал руку, катаясь на лыжах.|ich breche mir den Arm|du brichst dir den Arm|ich habe mir den Arm gebrochen|
+sich den Fuß verletzen|повредить (себе) ногу|пошкодити (собі) ногу|Ich habe mir beim Joggen den Fuß verletzt.|Я повредил ногу на пробежке.|ich verletze mir den Fuß|du verletzt dir den Fuß|ich habe mir den Fuß verletzt|
+sich die Hand verbrennen|обжечь (себе) руку|обпекти (собі) руку|Ich habe mir am Herd die Hand verbrannt.|Я обжёг руку о плиту.|ich verbrenne mir die Hand|du verbrennst dir die Hand|ich habe mir die Hand verbrannt|
+sich etwas vorstellen|представлять себе (что-то)|уявляти собі (щось)|Ich kann mir ein Leben ohne Handy nicht vorstellen.|Я не могу представить себе жизнь без телефона.|ich stelle mir das vor|du stellst dir das vor|ich habe mir das vorgestellt|
+sich etwas merken|запоминать (что-то)|запам'ятовувати (щось)|Ich kann mir keine Namen merken.|Я не могу запомнить имена.|ich merke mir das|du merkst dir das|ich habe mir das gemerkt|
+sich etwas überlegen|обдумать, подумать над (чем-то)|обміркувати (щось)|Ich überlege mir das noch bis morgen.|Я ещё подумаю над этим до завтра.|ich überlege mir das|du überlegst dir das|ich habe mir das überlegt|
+sich etwas denken|думать себе, догадываться|думати собі, здогадуватися|Das habe ich mir schon gedacht!|Я так и думал!|ich denke mir das|du denkst dir das|ich habe mir das gedacht|
+sich etwas wünschen|хотеть (в подарок), мечтать о (чём-то)|бажати собі, хотіти в подарунок|Was wünschst du dir zum Geburtstag?|Что ты хочешь на день рождения?|ich wünsche mir ein Fahrrad|du wünschst dir ein Fahrrad|ich habe mir ein Fahrrad gewünscht|
+sich etwas kaufen|купить себе (что-то)|купити собі (щось)|Ich kaufe mir eine neue Jacke.|Я покупаю себе новую куртку.|ich kaufe mir eine Jacke|du kaufst dir eine Jacke|ich habe mir eine Jacke gekauft|
+sich etwas bestellen|заказать себе (что-то)|замовити собі (щось)|Ich bestelle mir eine Pizza.|Я закажу себе пиццу.|ich bestelle mir eine Pizza|du bestellst dir eine Pizza|ich habe mir eine Pizza bestellt|
+sich etwas kochen|приготовить себе (что-то)|приготувати собі (щось)|Ich koche mir schnell eine Suppe.|Я быстро сварю себе суп.|ich koche mir eine Suppe|du kochst dir eine Suppe|ich habe mir eine Suppe gekocht|
+sich etwas holen|взять себе, сходить за (чем-то)|взяти собі, сходити по (щось)|Ich hole mir schnell einen Kaffee.|Я быстро возьму себе кофе.|ich hole mir einen Kaffee|du holst dir einen Kaffee|ich habe mir einen Kaffee geholt|
+sich etwas nehmen|взять себе (что-то)|взяти собі (щось)|Nimm dir noch ein Stück Kuchen!|Возьми ещё кусок пирога!|ich nehme mir ein Stück Kuchen|du nimmst dir ein Stück Kuchen|ich habe mir ein Stück Kuchen genommen|
+sich etwas leisten|позволить себе (по деньгам)|дозволити собі (за грошима)|Ein neues Auto kann ich mir nicht leisten.|Новую машину я не могу себе позволить.|ich leiste mir einen Urlaub|du leistest dir einen Urlaub|ich habe mir einen Urlaub geleistet|
+sich etwas ansehen|посмотреть, осмотреть (что-то)|подивитися, оглянути (щось)|Hast du dir den Film schon angesehen?|Ты уже посмотрел этот фильм?|ich sehe mir den Film an|du siehst dir den Film an|ich habe mir den Film angesehen|
+sich etwas anschauen|посмотреть, разглядеть (что-то)|подивитися, роздивитися (щось)|Schau dir mal dieses Foto an!|Посмотри-ка на эту фотографию!|ich schaue mir das Foto an|du schaust dir das Foto an|ich habe mir das Foto angeschaut|
+sich etwas anhören|послушать (что-то)|послухати (щось)|Hör dir mal dieses Lied an!|Послушай-ка эту песню!|ich höre mir das Lied an|du hörst dir das Lied an|ich habe mir das Lied angehört|
+sich etwas ausleihen|взять на время (в библиотеке, у друга)|позичити, взяти на якийсь час|Ich leihe mir in der Bibliothek ein Buch aus.|Я беру книгу в библиотеке.|ich leihe mir ein Buch aus|du leihst dir ein Buch aus|ich habe mir ein Buch ausgeliehen|
+sich etwas aussuchen|выбрать себе (что-то)|вибрати собі (щось)|Such dir ein Geschenk aus!|Выбери себе подарок!|ich suche mir etwas aus|du suchst dir etwas aus|ich habe mir etwas ausgesucht|
+sich etwas notieren|записать себе (что-то)|записати собі (щось)|Ich notiere mir die Telefonnummer.|Я записываю себе номер телефона.|ich notiere mir die Nummer|du notierst dir die Nummer|ich habe mir die Nummer notiert|
+sich Sorgen machen|переживать, беспокоиться|хвилюватися, турбуватися|Mach dir keine Sorgen, ich schaffe das!|Не переживай, я справлюсь!|ich mache mir Sorgen|du machst dir Sorgen|ich habe mir Sorgen gemacht|um + Akk.
+sich Mühe geben|стараться|старатися|Ich gebe mir viel Mühe mit der Aussprache.|Я очень стараюсь с произношением.|ich gebe mir Mühe|du gibst dir Mühe|ich habe mir Mühe gegeben|
+sich Zeit nehmen|не торопиться, найти время|не поспішати, знайти час|Nimm dir Zeit, wir haben keine Eile.|Не торопись, мы не спешим.|ich nehme mir Zeit|du nimmst dir Zeit|ich habe mir Zeit genommen|für + Akk.
+
+# ── liegen oder legen? Wo? oder Wohin?: cols = Frage, Präsens, Perfekt (Präsens + Perfekt → тест форм) ──
+Wohin|куда? (после предлога — Akkusativ)|куди? (після прийменника — Akkusativ)|Wohin legst du das Buch? – Auf den Tisch.|Куда ты кладёшь книгу? — На стол.|Richtung, Aktion → + Akk.||
+Wo|где? (после предлога — Dativ)|де? (після прийменника — Dativ)|Wo liegt das Buch? – Auf dem Tisch.|Где лежит книга? — На столе.|Ort, Position → + Dat.||
+legen|класть (что-то куда-то, обычно плашмя)|класти (щось кудись, зазвичай плазом)|Ich lege das Handy auf den Tisch.|Я кладу телефон на стол.|Wohin? + Akk.|legt|hat gelegt
+liegen|лежать (где-то)|лежати (десь)|Das Handy liegt auf dem Tisch.|Телефон лежит на столе.|Wo? + Dat.|liegt|hat gelegen
+stellen|ставить (что-то куда-то, стоймя)|ставити (щось кудись, вертикально)|Ich stelle die Flasche in den Kühlschrank.|Я ставлю бутылку в холодильник.|Wohin? + Akk.|stellt|hat gestellt
+stehen|стоять (где-то)|стояти (десь)|Die Flasche steht im Kühlschrank.|Бутылка стоит в холодильнике.|Wo? + Dat.|steht|hat gestanden
+setzen|сажать (кого-то куда-то)|садовити (когось кудись)|Die Mutter setzt das Baby auf den Stuhl.|Мама сажает малыша на стул.|Wohin? + Akk.|setzt|hat gesetzt
+sitzen|сидеть (где-то)|сидіти (десь)|Das Baby sitzt auf dem Stuhl.|Малыш сидит на стуле.|Wo? + Dat.|sitzt|hat gesessen
+hängen#1|вешать (что-то куда-то)|вішати (щось кудись)|Ich hänge das Bild an die Wand.|Я вешаю картину на стену.|Wohin? + Akk.|hängt|hat gehängt
+hängen#2|висеть (где-то)|висіти (десь)|Das Bild hängt an der Wand.|Картина висит на стене.|Wo? + Dat.|hängt|hat gehangen
+stecken#1|засовывать, вставлять (что-то куда-то)|засовувати, вставляти (щось кудись)|Ich stecke den Schlüssel ins Schloss.|Я вставляю ключ в замок.|Wohin? + Akk.|steckt|hat gesteckt
+stecken#2|торчать, находиться (внутри чего-то)|стирчати, бути (всередині чогось)|Der Schlüssel steckt im Schloss.|Ключ торчит в замке.|Wo? + Dat.|steckt|hat gesteckt
+sich legen|ложиться (куда-то)|лягати (кудись)|Ich lege mich ins Bett.|Я ложусь в кровать.|Wohin? + Akk.|legt sich|hat sich gelegt
+lage_verben:sich setzen|садиться (куда-то)|сідати (кудись)|Ich setze mich aufs Sofa.|Я сажусь на диван.|Wohin? + Akk.|setzt sich|hat sich gesetzt
+sich stellen|вставать (куда-то), становиться|ставати (кудись)|Stell dich bitte ans Ende der Schlange!|Встань, пожалуйста, в конец очереди!|Wohin? + Akk.|stellt sich|hat sich gestellt
+in|в (куда? — + Akk., где? — + Dat.)|в (куди? — + Akk., де? — + Dat.)|Ich stelle die Milch in den Kühlschrank. – Jetzt steht sie im Kühlschrank.|Я ставлю молоко в холодильник. — Теперь оно стоит в холодильнике.|Wohin? + Akk.=in den Kühlschrank|Wo? + Dat.=im Kühlschrank|
+an|у, на (вплотную, сбоку: стена, окно, море)|біля, на (впритул, збоку: стіна, вікно, море)|Ich hänge das Foto an die Wand. – Jetzt hängt es an der Wand.|Я вешаю фото на стену. — Теперь оно висит на стене.|Wohin? + Akk.=an die Wand|Wo? + Dat.=an der Wand|
+auf|на (сверху, на поверхности)|на (зверху, на поверхні)|Ich lege das Buch auf den Tisch. – Jetzt liegt es auf dem Tisch.|Я кладу книгу на стол. — Теперь она лежит на столе.|Wohin? + Akk.=auf den Tisch|Wo? + Dat.=auf dem Tisch|
+über|над|над|Ich hänge die Lampe über den Tisch. – Jetzt hängt sie über dem Tisch.|Я вешаю лампу над столом. — Теперь она висит над столом.|Wohin? + Akk.=über den Tisch|Wo? + Dat.=über dem Tisch|
+unter|под|під|Die Katze läuft unter das Bett. – Jetzt liegt sie unter dem Bett.|Кошка бежит под кровать. — Теперь она лежит под кроватью.|Wohin? + Akk.=unter das Bett|Wo? + Dat.=unter dem Bett|
+vor|перед|перед|Ich stelle das Fahrrad vor das Haus. – Jetzt steht es vor dem Haus.|Я ставлю велосипед перед домом. — Теперь он стоит перед домом.|Wohin? + Akk.=vor das Haus|Wo? + Dat.=vor dem Haus|
+hinter|за, позади|за, позаду|Ich stelle den Koffer hinter die Tür. – Jetzt steht er hinter der Tür.|Я ставлю чемодан за дверь. — Теперь он стоит за дверью.|Wohin? + Akk.=hinter die Tür|Wo? + Dat.=hinter der Tür|
+neben|рядом с|поруч з|Ich setze mich neben meinen Bruder. – Jetzt sitze ich neben meinem Bruder.|Я сажусь рядом с братом. — Теперь я сижу рядом с братом.|Wohin? + Akk.=neben meinen Bruder|Wo? + Dat.=neben meinem Bruder|
+zwischen|между|між|Ich stelle die Lampe zwischen die Sessel. – Jetzt steht sie zwischen den Sesseln.|Я ставлю лампу между креслами. — Теперь она стоит между креслами.|Wohin? + Akk.=zwischen die Sessel|Wo? + Dat.=zwischen den Sesseln|
+ins|в (куда?) = in das|в (куди?) = in das|Wir gehen heute Abend ins Kino.|Сегодня вечером мы идём в кино.|Wohin? + Akk.=in das → ins||
+im|в (где?) = in dem|в (де?) = in dem|Wir sind heute Abend im Kino.|Сегодня вечером мы в кино.|Wo? + Dat.=in dem → im||
+ans|к, на (куда?) = an das|до, на (куди?) = an das|Im Sommer fahren wir ans Meer.|Летом мы едем на море.|Wohin? + Akk.=an das → ans||
+am|у, на (где?) = an dem|біля, на (де?) = an dem|Im Sommer sind wir am Meer.|Летом мы на море.|Wo? + Dat.=an dem → am||
+aufs|на (куда?) = auf das|на (куди?) = auf das|Die Katze springt aufs Sofa.|Кошка прыгает на диван.|Wohin? + Akk.=auf das → aufs||
+
+# ── Глаголы с предлогами (A2): cols = Präposition, Frage ──
+warten auf|ждать (кого-то, что-то)|чекати (на когось, щось)|Ich warte auf den Bus.|Я жду автобус.|auf + Akk.|Worauf? · Auf wen?
+achten auf|обращать внимание на|звертати увагу на|Achte bitte auf den Verkehr!|Обращай, пожалуйста, внимание на движение!|auf + Akk.|Worauf? · Auf wen?
+aufpassen auf|присматривать за, следить за|доглядати, пильнувати|Heute passe ich auf meinen kleinen Bruder auf.|Сегодня я присматриваю за младшим братом.|auf + Akk.|Auf wen? · Worauf?
+antworten auf|отвечать на (вопрос, письмо)|відповідати на (питання, лист)|Bitte antworten Sie auf meine E-Mail.|Пожалуйста, ответьте на моё письмо.|auf + Akk.|Worauf?
+denken an|думать о|думати про|Ich denke oft an meine Familie.|Я часто думаю о своей семье.|an + Akk.|Woran? · An wen?
+glauben an|верить в|вірити в|Ich glaube an dich!|Я верю в тебя!|an + Akk.|Woran? · An wen?
+teilnehmen an|участвовать в|брати участь у|Ich nehme an einem Deutschkurs teil.|Я участвую в курсе немецкого.|an + Dat.|Woran?
+arbeiten an|работать над|працювати над|Ich arbeite an einem neuen Projekt.|Я работаю над новым проектом.|an + Dat.|Woran?
+anfangen mit|начинать (с чего-то)|починати (з чогось)|Wir fangen mit der ersten Übung an.|Мы начинаем с первого упражнения.|mit + Dat.|Womit?
+beginnen mit|начинать (с чего-то)|починати (з чогось)|Der Kurs beginnt mit einem Test.|Курс начинается с теста.|mit + Dat.|Womit?
+aufhören mit|прекращать, бросать (что-то)|припиняти, кидати (щось)|Mein Vater hört mit dem Rauchen auf.|Мой отец бросает курить.|mit + Dat.|Womit?
+rechnen mit|рассчитывать на, ожидать|розраховувати на, очікувати|Wir rechnen morgen mit Regen.|Завтра мы ожидаем дождя.|mit + Dat.|Womit? · Mit wem?
+sprechen über|говорить о (с кем — mit + Dat.)|говорити про (з ким — mit + Dat.)|Ich spreche mit Eva über den Film.|Я говорю с Евой о фильме.|über + Akk. · mit + Dat.|Worüber? · Mit wem?
+nachdenken über|размышлять, думать над|розмірковувати, думати над|Ich denke über dein Angebot nach.|Я подумаю над твоим предложением.|über + Akk.|Worüber?
+lachen über|смеяться над|сміятися з|Wir lachen über den Witz.|Мы смеёмся над шуткой.|über + Akk.|Worüber? · Über wen?
+diskutieren über|обсуждать (с кем — mit + Dat.)|обговорювати (з ким — mit + Dat.)|Im Kurs diskutieren wir über das Thema Arbeit.|На курсе мы обсуждаем тему работы.|über + Akk. · mit + Dat.|Worüber? · Mit wem?
+erzählen von|рассказывать о|розповідати про|Sie erzählt von ihrem Urlaub.|Она рассказывает о своём отпуске.|von + Dat. · über + Akk.|Wovon? · Von wem?
+träumen von|мечтать о|мріяти про|Ich träume von einem Haus am Meer.|Я мечтаю о доме у моря.|von + Dat.|Wovon? · Von wem?
+Angst haben vor|бояться (кого-то, чего-то)|боятися (когось, чогось)|Mein Sohn hat Angst vor Hunden.|Мой сын боится собак.|vor + Dat.|Wovor? · Vor wem?
+fliehen vor|убегать, спасаться от|тікати, рятуватися від|Viele Menschen fliehen vor dem Krieg.|Многие люди бегут от войны.|vor + Dat.|Wovor? · Vor wem?
+flüchten vor|спасаться бегством от|рятуватися втечею від|Die Tiere flüchten vor dem Feuer.|Животные спасаются от огня.|vor + Dat.|Wovor?
+protestieren gegen|протестовать против|протестувати проти|Viele Leute protestieren gegen das neue Gesetz.|Многие протестуют против нового закона.|gegen + Akk.|Wogegen? · Gegen wen?
+sorgen für|заботиться о, обеспечивать|дбати про, забезпечувати|Die Eltern sorgen für ihre Kinder.|Родители заботятся о своих детях.|für + Akk.|Für wen? · Wofür?
+danken für|благодарить за|дякувати за|Ich danke dir für deine Hilfe.|Спасибо тебе за помощь.|für + Akk.|Wofür?
+bitten um|просить о (чём-то)|просити про (щось)|Ich bitte dich um einen Gefallen.|Я прошу тебя об одолжении.|um + Akk.|Worum?
+fragen nach|спрашивать о, про|питати про|Der Tourist fragt nach dem Weg.|Турист спрашивает дорогу.|nach + Dat.|Wonach? · Nach wem?
+informieren über|информировать о|інформувати про|Wir informieren Sie über die neuen Kurse.|Мы информируем вас о новых курсах.|über + Akk.|Worüber?
+einladen zu|приглашать на (праздник, ужин)|запрошувати на (свято, вечерю)|Ich lade dich zu meiner Geburtstagsparty ein.|Я приглашаю тебя на свой день рождения.|zu + Dat.|Wozu?
+gratulieren zu|поздравлять с|вітати з|Ich gratuliere dir zum Geburtstag!|Поздравляю тебя с днём рождения!|zu + Dat.|Wozu?
+helfen bei|помогать с, в (чём-то)|допомагати з (чимось)|Kannst du mir beim Umzug helfen?|Ты можешь помочь мне с переездом?|bei + Dat.|Wobei?
+raten zu|советовать (что-то)|радити (щось)|Der Arzt rät mir zu mehr Bewegung.|Врач советует мне больше двигаться.|zu + Dat.|Wozu?
+gehören zu|относиться к, входить в|належати до, входити до|Das Ladekabel gehört zum Handy.|Зарядный кабель входит в комплект телефона.|zu + Dat.|Wozu?
+passen zu|подходить к|пасувати до|Die Krawatte passt gut zum Hemd.|Галстук хорошо подходит к рубашке.|zu + Dat.|Wozu? · Zu wem?
+riechen nach|пахнуть (чем-то)|пахнути (чимось)|Hier riecht es nach frischem Kaffee.|Здесь пахнет свежим кофе.|nach + Dat.|Wonach?
+schmecken nach|иметь вкус (чего-то)|мати смак (чогось)|Das Eis schmeckt nach Zitrone.|Мороженое со вкусом лимона.|nach + Dat.|Wonach?

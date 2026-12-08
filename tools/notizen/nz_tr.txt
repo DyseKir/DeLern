@@ -549,6 +549,14 @@ gierig|жадный|жадібний|Sei nicht so gierig!|Не будь таки
 @new sich vorstellen
 @new sich melden
 @new sich vorbereiten
+@new sich verlassen
+@new sich informieren
+@new sich trennen
+@new sich wehtun
+@new sich stellen
+@new hängen#1
+@new stecken#1
+@alias sich fit halten=tb3_182
 abreisen|уезжать, отправляться в путь|виїжджати, від'їжджати|Wir reisen morgen früh ab.|Мы уезжаем завтра рано утром (ab·reisen — приставка уходит в конец).
 weiterfahren|ехать дальше|їхати далі|Nach der Pause fahren wir weiter.|После перерыва мы едем дальше.
 zurückfahren|ехать обратно|їхати назад|Am Sonntag fahren wir nach Hause zurück.|В воскресенье мы едем обратно домой.
@@ -670,3 +678,229 @@ die Abreise|отъезд|виїзд, від'їзд|Am Tag der Abreise geben Sie 
 der Anlass|повод, случай|нагода, привід|Zu welchem Anlass feiert ihr?|По какому поводу вы празднуете?
 anstoßen|чокаться (бокалами)|цокатися (келихами)|Lasst uns auf den Geburtstag anstoßen!|Давайте выпьем за день рождения! (an·stoßen auf)
 die Anmeldefrist|срок регистрации (последний день записи)|кінцевий термін реєстрації|Die Anmeldefrist endet am 15. März.|Срок регистрации заканчивается 15 марта.
+die Currywurst|карривурст (жареная колбаска с соусом карри)|карівурст (смажена ковбаска з соусом карі)|Ich esse eine Currywurst mit Pommes.|Я ем карривурст с картошкой фри.
+die Pommes|картошка фри|картопля фрі|Schmecken dir die Pommes? – Ja, sehr gut!|Тебе нравится картошка фри? — Да, очень!
+der Spinat|шпинат|шпинат|Wo finde ich Spinat?|Где мне найти шпинат?
+der Lauch|лук-порей|цибуля-порей|Ich möchte ein Kilo Lauch, bitte.|Килограмм лука-порея, пожалуйста.
+die Kiwi|киви|ківі|Heute im Angebot: vier Kiwis für 80 Cent!|Сегодня по акции: четыре киви за 80 центов!
+die Nuss|орех|горіх|Als Nachspeise gibt es Joghurt mit Honig und Nüssen.|На десерт — йогурт с мёдом и орехами.
+das Grillwürstchen|колбаска для гриля|ковбаска для гриля|Für die Grillparty kaufen wir Grillwürstchen.|Для вечеринки с грилем мы покупаем колбаски.
+die Maultasche|маульташе (швабские «пельмени»)|маульташе (швабські «пельмені»)|Hier ist mein Rezept für Maultaschen.|Вот мой рецепт маульташе.
+der Apfelsaft|яблочный сок|яблучний сік|Der Apfelsaft ist lecker.|Яблочный сок вкусный.
+der Orangensaft|апельсиновый сок|апельсиновий сік|Zum Frühstück trinke ich Orangensaft.|На завтрак я пью апельсиновый сок.
+der Zitronentee|чай с лимоном|чай з лимоном|Bei einer Erkältung trinke ich viel Zitronentee.|При простуде я пью много чая с лимоном.
+der Eiskaffee|айскафе (холодный кофе с мороженым)|айскафе (холодна кава з морозивом)|Ein Eiskaffee und ein Stück Kuchen, bitte!|Айскафе и кусок пирога, пожалуйста!
+der Weißwein|белое вино|біле вино|Zum Fisch trinken wir Weißwein.|К рыбе мы пьём белое вино.
+die Frischmilch|свежее молоко|свіже молоко|Frischmilch muss in den Kühlschrank.|Свежее молоко нужно хранить в холодильнике.
+die Gemüsesuppe|овощной суп|овочевий суп|Ich koche eine Gemüsesuppe.|Я варю овощной суп.
+der Kartoffelsalat|картофельный салат|картопляний салат|Der Kartoffelsalat ist fertig.|Картофельный салат готов.
+der Tomatensalat|салат из помидоров|салат із помідорів|Als Vorspeise nehme ich einen Tomatensalat.|На закуску я возьму салат из помидоров.
+der Rinderbraten|говяжье жаркое|яловича печеня|Ich nehme einen Rinderbraten mit Kartoffeln.|Я возьму говяжье жаркое с картошкой.
+das Fleischgericht|мясное блюдо|м'ясна страва|Heute gibt es ein Fleischgericht und ein Gemüsegericht.|Сегодня есть мясное и овощное блюдо.
+das Gemüsegericht|овощное блюдо|овочева страва|Fast die Hälfte nimmt das Gemüsegericht.|Почти половина берёт овощное блюдо.
+der Apfelkuchen|яблочный пирог|яблучний пиріг|Zum Nachtisch gibt es Apfelkuchen.|На десерт — яблочный пирог.
+der Schokoladenkuchen|шоколадный торт|шоколадний торт|Ich möchte ein Stück Schokoladenkuchen.|Я хочу кусок шоколадного торта.
+die Hochzeitstorte|свадебный торт|весільний торт|Die Hochzeitstorte ist superlecker!|Свадебный торт супервкусный!
+das Marmeladenbrot|хлеб с вареньем|хліб із варенням|Zum Frühstück esse ich ein Marmeladenbrot.|На завтрак я ем хлеб с вареньем.
+der Obstladen|фруктовая лавка|фруктова крамниця|Im Obstladen kosten drei Birnen 1,40 Euro.|Во фруктовой лавке три груши стоят 1,40 евро.
+die Plastiktüte|пластиковый пакет|пластиковий пакет|Brauchen Sie eine Plastiktüte?|Вам нужен пакет?
+der Küchenschrank|кухонный шкаф|кухонна шафа|Die Teller sind im Küchenschrank.|Тарелки в кухонном шкафу.
+lecker|вкусный|смачний|Die Suppe ist sehr lecker!|Суп очень вкусный!
+das Treppenhaus|лестничная клетка, подъезд|сходова клітка, під'їзд|Das Treppenhaus ist ziemlich schmutzig.|На лестничной клетке довольно грязно.
+das Mietshaus|многоквартирный дом (с арендными квартирами)|багатоквартирний будинок (з орендними квартирами)|Wir wohnen in einem Mietshaus mit zehn Wohnungen.|Мы живём в многоквартирном доме на десять квартир.
+die Dachwohnung|мансардная квартира|мансардна квартира|In der Dachwohnung wohnt ein Student.|В мансардной квартире живёт студент.
+der Hausbewohner|жилец дома|мешканець будинку|Alle Hausbewohner bekommen einen neuen Schlüssel.|Все жильцы дома получают новый ключ.
+die Heizkosten|расходы на отопление|витрати на опалення|Die Heizkosten sind in diesem Jahr gestiegen.|Расходы на отопление в этом году выросли.
+die Modernisierung|модернизация, обновление (дома)|модернізація, оновлення (будинку)|Die Modernisierung im Haus ist abgeschlossen.|Модернизация дома завершена.
+die Renovierung|ремонт (косметический)|ремонт (косметичний)|Lisa hilft uns bei der Renovierung.|Лиза помогает нам с ремонтом.
+der Wohnraum|жилая комната; жилая площадь|житлова кімната; житлова площа|Der Wohnraum ist groß: 36 Quadratmeter.|Жилая комната большая: 36 квадратных метров.
+die Wohnungstür|входная дверь квартиры|вхідні двері квартири|Hast du die Wohnungstür abgeschlossen?|Ты запер дверь квартиры?
+die Garderobe|вешалка (в прихожей), гардероб|вішалка (у передпокої), гардероб|Der Mantel hängt an der Garderobe.|Пальто висит на вешалке.
+der Haken|крючок|гачок|Ich hänge die Jacke an den Haken.|Я вешаю куртку на крючок.
+die Kiste|ящик|ящик|Die Bücher sind noch in der Kiste.|Книги ещё в ящике.
+das Werkzeug|инструмент(ы)|інструмент(и)|Ich hole schnell mein Werkzeug.|Я быстро возьму свои инструменты.
+das Kinderbett|детская кроватка|дитяче ліжечко|Das Kinderbett ist 60 mal 120 Zentimeter groß.|Детская кроватка размером 60 на 120 сантиметров.
+das Elektrogerät|электроприбор|електроприлад|Kühlschrank und Fernseher sind Elektrogeräte.|Холодильник и телевизор — это электроприборы.
+die Blumenvase|ваза для цветов|ваза для квітів|Stell die Rosen in die Blumenvase!|Поставь розы в вазу!
+der Sonnenschirm|зонт от солнца|парасолька від сонця|Auf dem Balkon steht ein Sonnenschirm.|На балконе стоит зонт от солнца.
+die Wäsche|бельё (для стирки)|білизна (для прання)|Am Montag wasche ich die Wäsche.|По понедельникам я стираю бельё.
+der Plastikmüll|пластиковый мусор|пластикове сміття|Der Plastikmüll kommt in die gelbe Tonne.|Пластиковый мусор выбрасывают в жёлтый бак.
+reinigen|чистить|чистити|Reinigen Sie die Kaffeemaschine mit Essig.|Почистите кофеварку уксусом.
+sortieren|сортировать, раскладывать|сортувати, розкладати|Vor dem Frühstück sortiert sie die Kleider.|Перед завтраком она разбирает одежду.
+bügeln|гладить (утюгом)|прасувати|Ich bügle meine Hemden am Sonntag.|Я глажу рубашки по воскресеньям.
+packen|упаковывать, собирать (чемодан)|пакувати, збирати (валізу)|Hast du deinen Koffer schon gepackt?|Ты уже собрал чемодан?
+runterfallen|падать (вниз)|падати (донизу)|Oh, mein Messer ist runtergefallen.|Ой, у меня упал нож.
+der Deutschkurs|курс немецкого|курс німецької|Lara geht zum Deutschkurs.|Лара идёт на курс немецкого.
+der Kursteilnehmer|участник курса|учасник курсу|Was müssen neue Kursteilnehmer wissen?|Что должны знать новые участники курса?
+der Vorbereitungskurs|подготовительный курс|підготовчий курс|Ich mache einen Vorbereitungskurs für den Einbürgerungstest.|Я прохожу подготовительный курс к тесту на гражданство.
+der Einbürgerungstest|тест на получение гражданства|тест на отримання громадянства|Für den Einbürgerungstest lerne ich viel über Deutschland.|Для теста на гражданство я многое учу о Германии.
+der Lehrgang|курс обучения|курс навчання|Der Lehrgang dauert sechs Monate.|Курс обучения длится шесть месяцев.
+der Computerkurs|компьютерные курсы|комп'ютерні курси|Petra macht einen Computerkurs.|Петра ходит на компьютерные курсы.
+der Tanzkurs|курс танцев|курс танців|Wir machen zusammen einen Tanzkurs.|Мы вместе ходим на курс танцев.
+die Mittagspause|обеденный перерыв|обідня перерва|In der Mittagspause gehe ich in die Kantine.|В обеденный перерыв я хожу в столовую.
+der Abteilungsleiter|начальник отдела|керівник відділу|Der Abteilungsleiter hat noch Fragen.|У начальника отдела ещё есть вопросы.
+die Betriebsversammlung|собрание коллектива (на предприятии)|збори колективу (на підприємстві)|Die Betriebsversammlung findet in der Kantine statt.|Собрание коллектива проходит в столовой.
+das Büromaterial|канцтовары|канцтовари|Wenn du Büromaterial brauchst, ruf die Sekretärin an.|Если тебе нужны канцтовары, позвони секретарю.
+die Büroarbeit|офисная работа|офісна робота|Am Nachmittag mache ich die Büroarbeit.|После обеда я занимаюсь офисной работой.
+das Sekretariat|секретариат, приёмная|секретаріат, приймальня|Bitte melden Sie sich im Sekretariat.|Пожалуйста, обратитесь в секретариат.
+die Frühschicht|ранняя смена|рання зміна|Ich habe Frühschicht und muss um halb sechs los.|У меня ранняя смена, и мне нужно выходить в полшестого.
+die Vollzeitkraft|сотрудник на полный рабочий день|працівник на повний робочий день|Wir suchen eine Vollzeitkraft im Service.|Мы ищем сотрудника на полный день в сервис.
+die Pflegefachkraft|специалист по уходу (медсестра, медбрат)|фахівець з догляду (медсестра, медбрат)|Das Altenheim sucht Pflegefachkräfte.|Дом престарелых ищет специалистов по уходу.
+die Zeitarbeitsfirma|агентство временного трудоустройства|агентство тимчасового працевлаштування|Viele finden über eine Zeitarbeitsfirma einen Job.|Многие находят работу через агентство временного трудоустройства.
+die Bundesagentur für Arbeit|Федеральное агентство по труду (Arbeitsagentur)|Федеральне агентство з праці (Arbeitsagentur)|Die Bundesagentur für Arbeit bezahlt den Kurs.|Федеральное агентство по труду оплачивает курс.
+die Jobsuche|поиск работы|пошук роботи|Bei der Jobsuche helfen Stellenanzeigen im Internet.|В поиске работы помогают объявления о вакансиях в интернете.
+der Traumjob|работа мечты|робота мрії|Das ist nicht mein Traumjob.|Это не работа моей мечты.
+der Traumberuf|профессия мечты|професія мрії|Mein Traumberuf ist Bäcker.|Пекарь — профессия моей мечты.
+der Dolmetscher|устный переводчик|усний перекладач|Beim Arzt hilft mir ein Dolmetscher.|У врача мне помогает переводчик.
+der Copyshop|копицентр|копіцентр|Der Copyshop ist gleich da vorne.|Копицентр прямо там, впереди.
+die Konferenz|конференция, совещание|конференція, нарада|Paul fährt morgen zur Konferenz.|Пауль завтра едет на конференцию.
+der Professor|профессор|професор|Kennst du den Professor?|Ты знаешь этого профессора?
+der Reporter|репортёр|репортер|Ich bin Reporter von Beruf.|По профессии я репортёр.
+die Pflicht|обязанность|обов'язок|Arbeitnehmer haben Rechte und Pflichten.|У работников есть права и обязанности.
+das Recht|право|право|Jeder hat das Recht auf Urlaub.|Каждый имеет право на отпуск.
+die Meldebehörde|отдел регистрации по месту жительства|орган реєстрації за місцем проживання|Nach dem Umzug melden Sie sich bei der Meldebehörde an.|После переезда зарегистрируйтесь в отделе регистрации.
+das Besuchervisum|гостевая виза|гостьова віза|Für die Reise braucht sie ein Besuchervisum.|Для поездки ей нужна гостевая виза.
+die Einreiseerlaubnis|разрешение на въезд|дозвіл на в'їзд|Sie hat eine Einreiseerlaubnis.|У неё есть разрешение на въезд.
+die Verpflichtungserklärung|гарантийное письмо (обязательство принимающей стороны)|гарантійний лист (зобов'язання сторони, що запрошує)|Für das Visum braucht sie eine Verpflichtungserklärung.|Для визы ей нужно гарантийное письмо.
+die Theorieprüfung|теоретический экзамен (на права)|теоретичний іспит (на права)|Morgen habe ich die Theorieprüfung für den Führerschein.|Завтра у меня теоретический экзамен на права.
+die Abschlussprüfung|выпускной экзамен|випускний іспит|Das Abitur ist die Abschlussprüfung am Gymnasium.|Абитур — выпускной экзамен в гимназии.
+das Lieblingsfach|любимый предмет|улюблений предмет|Mein Lieblingsfach ist Mathe.|Мой любимый предмет — математика.
+die Schulzeit|школьные годы|шкільні роки|Meine Schulzeit war schön.|Мои школьные годы были прекрасными.
+das Schuljahr|учебный год|навчальний рік|Dieses Schuljahr habe ich gute Noten.|В этом учебном году у меня хорошие оценки.
+das Schulsystem|школьная система|шкільна система|Jedes Bundesland hat ein eigenes Schulsystem.|У каждой федеральной земли своя школьная система.
+das Bundesland|федеральная земля|федеральна земля|Deutschland hat 16 Bundesländer.|В Германии 16 федеральных земель.
+der Klassenlehrer|классный руководитель|класний керівник|Dein Klassenlehrer hat angerufen.|Звонил твой классный руководитель.
+das Zwischenzeugnis|табель за полугодие|табель за півріччя|Im Februar bekommen die Schüler das Zwischenzeugnis.|В феврале ученики получают табель за полугодие.
+die Informatik|информатика|інформатика|Lisa hat Informatik studiert.|Лиза изучала информатику.
+die Pharmazie|фармация (специальность)|фармація (спеціальність)|Ich möchte Pharmazie studieren.|Я хочу изучать фармацию.
+die Politik|политика|політика|Interessierst du dich für Politik?|Ты интересуешься политикой?
+der Roman|роман|роман|Ich lese gerade einen spannenden Roman.|Я сейчас читаю захватывающий роман.
+der Autor|автор|автор|Kennst du den Autor des Romans?|Ты знаешь автора этого романа?
+der Titel|название; заголовок|назва; заголовок|Kennst du den Titel des Buches?|Ты знаешь название книги?
+die Abschiedsfeier|прощальная вечеринка|прощальна вечірка|Lara und Tim organisieren eine Abschiedsfeier.|Лара и Тим устраивают прощальную вечеринку.
+das Sommerfest|летний праздник|літнє свято|Am Samstag ist Sommerfest im Kindergarten.|В субботу летний праздник в детском саду.
+das Feuerwerk|фейерверк|феєрверк|An Silvester gibt es ein Feuerwerk.|В Новый год бывает фейерверк.
+der Gastgeber|хозяин (принимающий гостей)|господар (який приймає гостей)|Wir bringen dem Gastgeber Blumen mit.|Мы приносим хозяину цветы.
+der Gutschein|подарочный сертификат, купон|подарунковий сертифікат, купон|Ich schenke ihr einen Gutschein.|Я дарю ей подарочный сертификат.
+der Blumenstrauß|букет цветов|букет квітів|Paul kauft einen Blumenstrauß für Lisa.|Пауль покупает букет для Лизы.
+die Rose|роза|троянда|Er kauft rote Rosen für seine Freundin.|Он покупает красные розы для своей девушки.
+die Handcreme|крем для рук|крем для рук|Ich schenke meiner Mutter eine Handcreme.|Я дарю маме крем для рук.
+der Teddy|плюшевый мишка|плюшевий ведмедик|Ich kaufe meinem Baby einen Teddy.|Я покупаю малышу плюшевого мишку.
+der Flohmarkt|блошиный рынок, барахолка|блошиний ринок, барахолка|Am Samstag war ich auf dem Flohmarkt.|В субботу я был на блошином рынке.
+die Radtour|велопрогулка, велопоход|велопрогулянка, велопохід|Am Wochenende machen wir eine Radtour.|На выходных мы едем на велопрогулку.
+die Disco|дискотека|дискотека|Früher durften wir nicht in die Disco gehen.|Раньше нам нельзя было ходить на дискотеку.
+die Geige|скрипка|скрипка|Meine Tochter spielt Geige.|Моя дочь играет на скрипке.
+der Lieblingsfilm|любимый фильм|улюблений фільм|Was ist dein Lieblingsfilm?|Какой твой любимый фильм?
+der Sportverein|спортивный клуб|спортивний клуб|Er ruft bei einem Sportverein an.|Он звонит в спортивный клуб.
+der Mitgliedsbeitrag|членский взнос|членський внесок|Der Mitgliedsbeitrag kostet sechs Euro im Monat.|Членский взнос — шесть евро в месяц.
+das Radfahren|езда на велосипеде|їзда на велосипеді|In Deutschland ist Radfahren sehr beliebt.|В Германии езда на велосипеде очень популярна.
+die Freizeitaktivität|занятие в свободное время|заняття у вільний час|Welche Freizeitaktivitäten magst du?|Какие занятия в свободное время тебе нравятся?
+das Familienmitglied|член семьи|член сім'ї|Welches Familienmitglied ist für dich besonders wichtig?|Какой член семьи для тебя особенно важен?
+die Nachricht|сообщение|повідомлення|Hast du meine Nachricht bekommen?|Ты получил моё сообщение?
+die Mail|электронное письмо|електронний лист|Ich schreibe dir später eine Mail.|Я напишу тебе позже письмо.
+die Handynummer|номер мобильного|номер мобільного|Gibst du mir deine Handynummer?|Дашь мне свой номер мобильного?
+der Terminkalender|ежедневник, календарь встреч|щоденник, календар зустрічей|Mein Terminkalender ist diese Woche voll.|Мой ежедневник на этой неделе заполнен.
+das Programm|программа|програма|Mit dem neuen Programm arbeite ich gern.|С новой программой я работаю с удовольствием.
+die Chance|шанс|шанс|Das ist eine gute Chance für dich!|Это хороший шанс для тебя!
+die Ahnung|понятие, представление|уявлення|Ich habe keine Ahnung, wo er ist.|Понятия не имею, где он.
+die Hauptsache|главное|головне|Hauptsache, wir sind zusammen!|Главное — мы вместе!
+das Ende|конец|кінець|Am Ende des Monats habe ich kein Geld mehr.|В конце месяца у меня уже нет денег.
+die Reihe|ряд; очередь (кто следующий)|ряд; черга (хто наступний)|Setz dich in die erste Reihe!|Садись в первый ряд!
+die Burg|крепость, замок|фортеця, замок|Im Sommer besichtigen wir eine alte Burg.|Летом мы осматриваем старую крепость.
+die Küste|побережье|узбережжя|Wir machen Urlaub an der Küste.|Мы отдыхаем на побережье.
+der Sturm|буря, шторм|буря, шторм|In der Nacht gab es einen starken Sturm.|Ночью была сильная буря.
+das Unwetter|непогода, ненастье|негода|Morgen soll es ein Unwetter geben.|Завтра обещают непогоду.
+die Goldmedaille|золотая медаль|золота медаль|Sie träumt von einer Goldmedaille.|Она мечтает о золотой медали.
+der Fahrgast|пассажир|пасажир|Die Fahrgäste steigen ein.|Пассажиры садятся.
+die Station|остановка, станция|зупинка, станція|Fahren Sie bis zur Station „Schwimmbad“.|Поезжайте до остановки «Бассейн».
+der Marktplatz|рыночная площадь|ринкова площа|Fahren Sie mit der U-Bahn bis zum Marktplatz.|Поезжайте на метро до рыночной площади.
+das Busticket|билет на автобус|квиток на автобус|Wo kann ich ein Busticket kaufen?|Где можно купить билет на автобус?
+der Autoschlüssel|ключ от машины|ключ від машини|Wo ist mein Autoschlüssel?|Где мой ключ от машины?
+der Wagen|машина, автомобиль; вагон|машина, автомобіль; вагон|Unser Wagen steht in der Garage.|Наша машина стоит в гараже.
+der Autofahrer|водитель (машины)|водій (машини)|Viele Autofahrer fahren zu schnell.|Многие водители ездят слишком быстро.
+die Radarkontrolle|контроль скорости (радар)|контроль швидкості (радар)|Achtung, hier gibt es oft Radarkontrollen!|Внимание, здесь часто проверяют скорость!
+das Rad|велосипед (разг.); колесо|велосипед (розм.); колесо|Ich fahre jeden Tag mit dem Rad zur Arbeit.|Я каждый день езжу на работу на велосипеде.
+die Großstadt|большой город|велике місто|Ich wohne gern in einer Großstadt.|Мне нравится жить в большом городе.
+das Gebäude|здание|будівля|Das Gebäude ist sehr alt.|Здание очень старое.
+die Nähe|близость; in der Nähe — поблизости|близькість; in der Nähe — поблизу|Ich wohne ganz in der Nähe.|Я живу совсем рядом.
+die Maschine|машина, механизм; самолёт (разг.)|машина, механізм; літак (розм.)|Die Maschine landet um acht Uhr.|Самолёт приземляется в восемь.
+das Konto|счёт (в банке)|рахунок (у банку)|Ich möchte ein Konto eröffnen.|Я хочу открыть счёт.
+der Bankangestellte|сотрудник банка|працівник банку|Ich frage den Bankangestellten nach den Kosten.|Я спрашиваю сотрудника банка о стоимости.
+das Bargeld|наличные (деньги)|готівка|Hier wird nur Bargeld akzeptiert.|Здесь принимают только наличные.
+die Brieftasche|бумажник|гаманець|Weißt du, wo meine Brieftasche ist?|Ты не знаешь, где мой бумажник?
+der Kauf|покупка|купівля|Vielen Dank für Ihren Kauf!|Спасибо за покупку!
+der Dieb|вор|злодій|Der Dieb hat die Kamera gestohlen.|Вор украл фотоаппарат.
+deshalb|поэтому|тому|Es regnet, deshalb bleiben wir zu Hause.|Идёт дождь, поэтому мы остаёмся дома.
+trotzdem|всё равно, несмотря на это|все одно, попри це|Es regnet, trotzdem gehen wir spazieren.|Идёт дождь, но мы всё равно идём гулять.
+damals|тогда, в то время|тоді, у той час|Damals wohnten wir in einem kleinen Dorf.|Тогда мы жили в маленькой деревне.
+vorbei|мимо; прошло, закончилось|повз; минуло, скінчилося|Gehen Sie am Rathaus vorbei.|Пройдите мимо ратуши.
+herum|вокруг (um … herum)|навколо (um … herum)|Wir laufen um den See herum.|Мы идём вокруг озера.
+bis zu|до (какого-то места)|до (якогось місця)|Gehen Sie bis zur Kreuzung.|Идите до перекрёстка.
+allein|один, в одиночку|сам, на самоті|Herr Greco wohnt nicht allein.|Господин Греко живёт не один.
+kaum|едва, почти не|ледве, майже не|Ich habe kaum Zeit.|У меня почти нет времени.
+daran|об этом, на это (an + das)|про це (an + das)|Erinnerst du dich an die Party? – Nein, daran erinnere ich mich nicht.|Ты помнишь вечеринку? — Нет, не помню.
+darauf|на это, этого (auf + das)|на це (auf + das)|Freust du dich auf die Ferien? – Ja, ich freue mich sehr darauf.|Ты ждёшь каникул? — Да, очень жду.
+davon|об этом, от этого (von + das)|про це, від цього (von + das)|Träumst du vom Urlaub? – Ja, ich träume oft davon.|Ты мечтаешь об отпуске? — Да, часто.
+damit|этим, с этим (mit + das)|цим, з цим (mit + das)|Hast du mit dieser Chance gerechnet? – Ja, damit habe ich gerechnet.|Ты рассчитывал на этот шанс? — Да, рассчитывал.
+Bescheid sagen|сообщить, дать знать|повідомити, дати знати|Sag mir bitte Bescheid, wenn du kommst.|Дай мне, пожалуйста, знать, когда придёшь.
+zur Verfügung stehen|быть в распоряжении, быть готовым помочь|бути в розпорядженні, бути готовим допомогти|Für Fragen stehe ich gern zur Verfügung.|Если будут вопросы, я охотно помогу.
+berühmt|знаменитый|відомий|Sie ist eine berühmte Schauspielerin.|Она знаменитая актриса.
+einzig|единственный|єдиний|Sie war die einzige Studentin aus der Türkei.|Она была единственной студенткой из Турции.
+feierlich|торжественный|урочистий|Die Stimmung war ganz feierlich.|Атмосфера была очень торжественной.
+folgend|следующий (перечисленный дальше)|наступний (перелічений далі)|Die Anmeldung gilt für folgende Personen.|Регистрация действует для следующих лиц.
+sogenannt|так называемый|так званий|Ein Trend ist das sogenannte Nordic Walking.|Одна из модных тенденций — так называемая скандинавская ходьба.
+speziell|специальный|спеціальний|Wir bieten spezielle Deutschkurse an.|Мы предлагаем специальные курсы немецкого.
+spannend|захватывающий, интересный|захопливий, цікавий|Der Film war sehr spannend.|Фильм был очень захватывающим.
+übertrieben|преувеличенный, чрезмерный|перебільшений, надмірний|Das finde ich etwas übertrieben.|По-моему, это немного чересчур.
+dunkelbraun|тёмно-коричневый|темно-коричневий|Der Tisch ist dunkelbraun.|Стол тёмно-коричневый.
+telefonisch|по телефону|телефоном, телефонний|Sie können uns auch telefonisch erreichen.|Вы можете связаться с нами и по телефону.
+effektiv|эффективный|ефективний|Joggen ist einfach und effektiv.|Бег — это просто и эффективно.
+unwohl|нехорошо, не по себе|недобре, ніяково|Max fühlt sich unwohl und geht zum Arzt.|Максу нехорошо, и он идёт к врачу.
+letzte|последний|останній|Das ist mein letzter Tag im Kurs.|Это мой последний день на курсе.
+ausschlafen|выспаться|виспатися|Am Wochenende würde ich gern ausschlafen.|На выходных я бы с удовольствием выспался.
+übernachten|ночевать|ночувати|Wir übernachten bei Freunden.|Мы ночуем у друзей.
+ausführen|выполнять (перевод, заказ)|виконувати (переказ, замовлення)|Die Überweisung wird morgen ausgeführt.|Перевод будет выполнен завтра.
+beraten|консультировать|консультувати|Die Verkäuferin berät mich gut.|Продавщица хорошо меня консультирует.
+drucken|печатать (на принтере)|друкувати (на принтері)|Ich muss das Formular noch drucken.|Мне ещё нужно распечатать бланк.
+stempeln|компостировать, ставить печать|компостувати, ставити печатку|Zum Schluss müssen Sie die Fahrkarte stempeln.|В конце нужно прокомпостировать билет.
+sparen|экономить, копить|економити, заощаджувати|Mit dem Rad spart man viel Geld.|На велосипеде можно сэкономить много денег.
+zusammenstoßen|столкнуться|зіткнутися|Ich bin vor dem Büro mit meinem Chef zusammengestoßen.|Я столкнулся со своим начальником перед офисом.
+zurückgeben|возвращать, отдавать обратно|повертати, віддавати назад|Kannst du mir mein Buch zurückgeben?|Можешь вернуть мне мою книгу?
+erledigen|выполнить, сделать (дела)|виконати, зробити (справи)|Ich muss heute noch viel erledigen.|Мне сегодня ещё многое нужно сделать.
+kriegen|получать (разг.)|отримувати (розм.)|Ich trinke viel Tee, damit ich keine Erkältung kriege.|Я пью много чая, чтобы не простудиться.
+zerreißen|разорвать|розірвати|Du darfst den Zettel nicht zerreißen.|Тебе нельзя рвать записку.
+wegrennen|убежать|втекти|Der Dieb ist mit der Tasche weggerannt.|Вор убежал с сумкой.
+die Grammatik|грамматика|граматика|Ich will viel Grammatik üben.|Я хочу много заниматься грамматикой.
+der Nominativ|именительный падеж (кто? что?)|називний відмінок (хто? що?)|Der Nominativ antwortet auf die Frage „Wer?“.|Nominativ отвечает на вопрос «Кто?».
+der Akkusativ|винительный падеж (кого? что?)|знахідний відмінок (кого? що?)|Nach „für“ steht immer der Akkusativ.|После «für» всегда стоит Akkusativ.
+der Dativ|дательный падеж (кому?)|давальний відмінок (кому?)|Nach „mit“ steht immer der Dativ.|После «mit» всегда стоит Dativ.
+der Genitiv|родительный падеж (чей?)|родовий відмінок (чий?)|„Das Auto meines Vaters“ – das ist Genitiv.|«Машина моего отца» — это Genitiv.
+der Singular|единственное число|однина|„Das Kind“ ist Singular.|«Das Kind» — единственное число.
+der Plural|множественное число|множина|Der Plural von „Kind“ ist „Kinder“.|Множественное число от «Kind» — «Kinder».
+der Infinitiv|инфинитив (начальная форма глагола)|інфінітив (початкова форма дієслова)|„Gehen“ ist der Infinitiv.|«Gehen» — это инфинитив.
+das Partizip|причастие (Partizip II: gemacht, gegangen)|дієприкметник (Partizip II: gemacht, gegangen)|Das Partizip von „machen“ ist „gemacht“.|Partizip от «machen» — «gemacht».
+das Präteritum|простое прошедшее время (war, hatte, ging)|простий минулий час (war, hatte, ging)|„Ich war“ ist Präteritum.|«Ich war» — это Präteritum.
+das Perfekt|разговорное прошедшее время (habe gemacht)|розмовний минулий час (habe gemacht)|„Ich habe gegessen“ ist Perfekt.|«Ich habe gegessen» — это Perfekt.
+der Komparativ|сравнительная степень (größer)|вищий ступінь порівняння (größer)|„Größer“ ist der Komparativ von „groß“.|«Größer» — сравнительная степень от «groß».
+der Superlativ|превосходная степень (am größten)|найвищий ступінь порівняння (am größten)|„Am größten“ ist der Superlativ von „groß“.|«Am größten» — превосходная степень от «groß».
+der Satz|предложение|речення|Ich verstehe den Satz nicht.|Я не понимаю это предложение.
+der Hauptsatz|главное предложение|головне речення|Im Hauptsatz steht das Verb auf Position 2.|В главном предложении глагол стоит на втором месте.
+der Nebensatz|придаточное предложение|підрядне речення|Im Nebensatz steht das Verb am Ende.|В придаточном предложении глагол стоит в конце.
+die Konjunktion|союз (und, aber, weil …)|сполучник (und, aber, weil …)|„Weil“ ist eine Konjunktion.|«Weil» — это союз.
+die Präposition|предлог|прийменник|„Mit“ ist eine Präposition mit Dativ.|«Mit» — предлог с Dativ.
+das Nomen|существительное|іменник|Nomen schreibt man im Deutschen groß.|Существительные в немецком пишутся с большой буквы.
+das Verb|глагол|дієслово|Das Verb steht im Hauptsatz auf Position 2.|В главном предложении глагол стоит на втором месте.
+das Adjektiv|прилагательное|прикметник|„Schön“ ist ein Adjektiv.|«Schön» — это прилагательное.
+das Subjekt|подлежащее|підмет|Das Subjekt antwortet auf die Frage „Wer?“ oder „Was?“.|Подлежащее отвечает на вопрос «Кто?» или «Что?».
+das Prädikat|сказуемое|присудок|Das Prädikat ist das Verb im Satz.|Сказуемое — это глагол в предложении.
+das Hilfsverb|вспомогательный глагол (haben, sein, werden)|допоміжне дієслово (haben, sein, werden)|Im Perfekt brauchst du ein Hilfsverb: haben oder sein.|В Perfekt нужен вспомогательный глагол: haben или sein.
+der Umlaut|умлаут (ä, ö, ü)|умлаут (ä, ö, ü)|Im Plural bekommt „Zahn“ einen Umlaut: Zähne.|Во множественном числе «Zahn» получает умлаут: Zähne.
+der Aussagesatz|повествовательное предложение|розповідне речення|Im Aussagesatz steht das Verb auf Position 2.|В повествовательном предложении глагол стоит на втором месте.
+die W-Frage|вопрос с вопросительным словом (wer, was, wo …)|питання з питальним словом (wer, was, wo …)|„Wo wohnst du?“ ist eine W-Frage.|«Wo wohnst du?» — это вопрос с вопросительным словом.
+die Ja/Nein-Frage|вопрос «да или нет»|питання «так чи ні»|„Kommst du heute?“ ist eine Ja/Nein-Frage.|«Kommst du heute?» — вопрос, на который отвечают «да» или «нет».
+das Fragewort|вопросительное слово|питальне слово|„Wann“ ist ein Fragewort.|«Wann» — вопросительное слово.
+das Kompositum|сложное слово|складне слово|„Haustür“ ist ein Kompositum aus „Haus“ und „Tür“.|«Haustür» — сложное слово из «Haus» и «Tür».
+das Grundwort|основное (последнее) слово в сложном слове|основне (останнє) слово у складному слові|Das Grundwort bestimmt den Artikel: die Haustür.|Основное слово определяет артикль: die Haustür.
+unbestimmt|неопределённый (артикль ein, eine)|неозначений (артикль ein, eine)|„Ein“ ist der unbestimmte Artikel.|«Ein» — неопределённый артикль.
+trennbar|отделяемый (о приставке)|відокремлюваний (про префікс)|„Aufstehen“ ist ein trennbares Verb.|«Aufstehen» — глагол с отделяемой приставкой.
+reflexiv|возвратный|зворотний|„Sich freuen“ ist ein reflexives Verb.|«Sich freuen» — возвратный глагол.

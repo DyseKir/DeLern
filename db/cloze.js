@@ -75,5 +75,123 @@ window.CLOZE_DATA = [
     ],
   },
 
+  // ── A2: возвратные глаголы — mich или mir? (правило a2_gr_001) ──
+  {
+    id: "cl_refl_01", level: "A2", ruleId: "a2_gr_001",
+    title_de: "Mein Morgen", title_ru: "Моё утро (mich или mir?)",
+    text: "Jeden Morgen stehe ich um sieben Uhr auf. Zuerst dusche ich {{1}}, dann putze ich {{2}} die Zähne. Ich ziehe {{3}} schnell an und kämme {{4}} die Haare. Meine Schwester schminkt {{5}} im Bad. Wir beeilen {{6}}, denn der Bus kommt um halb acht.",
+    translation_ru: "Каждое утро я встаю в семь. Сначала я принимаю душ (mich — другого «что?» нет), потом чищу зубы (mir — «что?» = die Zähne). Я быстро одеваюсь (mich) и расчёсываю волосы (mir — die Haare). Моя сестра красится в ванной (sich). Мы торопимся (uns), потому что автобус приходит в половине восьмого.",
+    blanks: [
+      { n: 1, base: "sich (ich)", answer: "mich" },
+      { n: 2, base: "sich (ich)", answer: "mir" },
+      { n: 3, base: "sich (ich)", answer: "mich" },
+      { n: 4, base: "sich (ich)", answer: "mir" },
+      { n: 5, base: "sich (sie)", answer: "sich" },
+      { n: 6, base: "sich (wir)", answer: "uns" },
+    ],
+  },
+  {
+    id: "cl_refl_02", level: "A2", ruleId: "a2_gr_001",
+    title_de: "Nach dem Wochenende", title_ru: "После выходных",
+    text: "Hast du {{1}} am Wochenende gut erholt? – Ja, ich habe {{2}} viel ausgeruht. Am Samstag habe ich {{3}} mit Anna getroffen. Wir haben {{4}} einen Film angesehen. Danach habe ich {{5}} eine neue Jacke gekauft. Und du? Hast du {{6}} erkältet? – Ja, leider. Ich fühle {{7}} gar nicht gut.",
+    translation_ru: "Ты хорошо отдохнул на выходных? — Да, я много отдыхал. В субботу я встретился с Анной. Мы посмотрели фильм (uns). Потом я купил себе новую куртку (mir — «что?» = eine Jacke). А ты? Ты простудился? — Да, к сожалению. Я совсем плохо себя чувствую.",
+    blanks: [
+      { n: 1, base: "sich (du)",  answer: "dich" },
+      { n: 2, base: "sich (ich)", answer: "mich" },
+      { n: 3, base: "sich (ich)", answer: "mich" },
+      { n: 4, base: "sich (wir)", answer: "uns" },
+      { n: 5, base: "sich (ich)", answer: "mir" },
+      { n: 6, base: "sich (du)",  answer: "dich" },
+      { n: 7, base: "sich (ich)", answer: "mich" },
+    ],
+  },
+  {
+    id: "cl_refl_03", level: "A2", ruleId: "a2_gr_001",
+    title_de: "Der Geburtstag", title_ru: "День рождения (mir / dir)",
+    text: "Was wünschst du {{1}} zum Geburtstag? – Ich wünsche {{2}} ein Fahrrad, aber ein neues kann ich {{3}} nicht leisten. – Stell {{4}} vor: Das habe ich {{5}} schon gedacht! Merk {{6}} das Datum: Samstag, 18 Uhr. Ich freue {{7}} schon auf die Party!",
+    translation_ru: "Что ты хочешь на день рождения? — Я хочу велосипед, но новый я не могу себе позволить. — Представь себе: я так и думал! Запомни дату: суббота, 18 часов. Я уже жду вечеринку! (последнее — mich: другого «что?» нет)",
+    blanks: [
+      { n: 1, base: "sich (du)",  answer: "dir" },
+      { n: 2, base: "sich (ich)", answer: "mir" },
+      { n: 3, base: "sich (ich)", answer: "mir" },
+      { n: 4, base: "sich (du)",  answer: "dir" },
+      { n: 5, base: "sich (ich)", answer: "mir" },
+      { n: 6, base: "sich (du)",  answer: "dir" },
+      { n: 7, base: "sich (ich)", answer: "mich" },
+    ],
+  },
+  // ── A2: liegen oder legen? (правило a2_gr_002) ──
+  {
+    id: "cl_lage_01", level: "A2", ruleId: "a2_gr_002",
+    title_de: "Die neue Wohnung", title_ru: "Новая квартира (stellen или stehen?)",
+    text: "Wir sind umgezogen! Ich {{1}} die Bücher ins Regal. Die Lampe {{2}} wir über den Tisch. Jetzt {{3}} sie schön über dem Tisch. Der Teppich {{4}} schon im Wohnzimmer. Mein Sohn {{5}} sich aufs Sofa und {{6}} dort den ganzen Abend.",
+    translation_ru: "Мы переехали! Я ставлю книги на полку (куда? — stellen). Лампу мы вешаем над столом (куда?). Теперь она красиво висит над столом (где?). Ковёр уже лежит в гостиной (где?). Мой сын садится на диван (куда?) и сидит там весь вечер (где?).",
+    blanks: [
+      { n: 1, base: "stellen / stehen", answer: "stelle" },
+      { n: 2, base: "hängen (вешать)",  answer: "hängen" },
+      { n: 3, base: "hängen (висеть)",  answer: "hängt" },
+      { n: 4, base: "legen / liegen",   answer: "liegt" },
+      { n: 5, base: "setzen / sitzen",  answer: "setzt" },
+      { n: 6, base: "setzen / sitzen",  answer: "sitzt" },
+    ],
+  },
+  {
+    id: "cl_lage_02", level: "A2", ruleId: "a2_gr_002",
+    title_de: "Wo ist mein Schlüssel?", title_ru: "Где мой ключ? (Wo? или Wohin?)",
+    text: "Wo ist mein Schlüssel? Gestern habe ich ihn auf {{1}} Tisch gelegt. – Auf {{2}} Tisch liegt nur deine Brille. – Vielleicht steckt er noch in {{3}} Tür? – Nein. Ach, hier! Er steckt in {{4}} Jackentasche. Und die Jacke hängt an {{5}} Garderobe. Ab jetzt hänge ich ihn immer an {{6}} Haken.",
+    translation_ru: "Где мой ключ? Вчера я положил его на стол (куда? — den). — На столе (где? — dem) лежат только твои очки. — Может, он ещё торчит в двери (где? — der)? — Нет. А, вот! Он в кармане моей куртки (где? — meiner). А куртка висит на вешалке (где? — der). Теперь я всегда вешаю его на крючок (куда? — den).",
+    blanks: [
+      { n: 1, base: "der Tisch",        answer: "den" },
+      { n: 2, base: "der Tisch",        answer: "dem" },
+      { n: 3, base: "die Tür",          answer: "der" },
+      { n: 4, base: "meine Jackentasche", answer: "meiner" },
+      { n: 5, base: "die Garderobe",    answer: "der" },
+      { n: 6, base: "der Haken",        answer: "den" },
+    ],
+  },
+  {
+    id: "cl_lage_03", level: "A2", ruleId: "a2_gr_002",
+    title_de: "Was ist passiert? (Perfekt)", title_ru: "Что случилось? (Perfekt: gelegt или gelegen?)",
+    text: "Gestern hat die Vase noch auf dem Tisch {{1}}. Wer hat sie auf den Boden {{2}}? Das Bild hat lange an der Wand {{3}}, jetzt {{4}} es auf dem Boden. Die Katze hat auf dem Sofa {{5}} und hat sich dann ins Körbchen {{6}}.",
+    translation_ru: "Вчера ваза ещё стояла на столе (stehen → gestanden). Кто поставил её на пол (stellen → gestellt)? Картина долго висела на стене (hängen → gehangen), теперь она лежит на полу (liegen). Кошка сидела на диване (sitzen → gesessen), а потом улеглась в корзинку (sich legen → gelegt).",
+    blanks: [
+      { n: 1, base: "stehen / stellen", answer: "gestanden" },
+      { n: 2, base: "stellen / stehen", answer: "gestellt" },
+      { n: 3, base: "hängen (висеть)",  answer: "gehangen" },
+      { n: 4, base: "liegen / legen",   answer: "liegt" },
+      { n: 5, base: "sitzen / setzen",  answer: "gesessen" },
+      { n: 6, base: "legen / liegen",   answer: "gelegt" },
+    ],
+  },
+  // ── A2: глаголы с предлогами (правило a2_gr_003) ──
+  {
+    id: "cl_praep_01", level: "A2", ruleId: "a2_gr_003",
+    title_de: "Im Deutschkurs", title_ru: "На курсе немецкого (какой предлог?)",
+    text: "Ich nehme {{1}} einem Deutschkurs teil. Heute sprechen wir {{2}} das Thema Arbeit. Ich denke oft {{3}} meine Prüfung im Mai. Meine Lehrerin hilft mir {{4}} den Hausaufgaben. Ich bedanke mich {{5}} ihr {{6}} die Hilfe. Und ich warte schon {{7}} die Ferien!",
+    translation_ru: "Я участвую в курсе немецкого (teilnehmen an + Dat.). Сегодня мы говорим о теме работы (sprechen über). Я часто думаю о своём экзамене в мае (denken an). Учительница помогает мне с домашними заданиями (helfen bei). Я благодарю её за помощь (sich bedanken bei … für). И я уже жду каникул (warten auf)!",
+    blanks: [
+      { n: 1, base: "Präposition", answer: "an" },
+      { n: 2, base: "Präposition", answer: "über" },
+      { n: 3, base: "Präposition", answer: "an" },
+      { n: 4, base: "Präposition", answer: "bei" },
+      { n: 5, base: "Präposition", answer: "bei" },
+      { n: 6, base: "Präposition", answer: "für" },
+      { n: 7, base: "Präposition", answer: "auf" },
+    ],
+  },
+  {
+    id: "cl_praep_02", level: "A2", ruleId: "a2_gr_003",
+    title_de: "Worauf? Auf wen? Darauf!", title_ru: "Worauf? Auf wen? Darauf!",
+    text: "{{1}} wartest du? – Auf den Bus. – Und {{2}} wartest du hier? – Auf meine Freundin. – Träumst du vom Urlaub? – Ja, ich träume oft {{3}}. – {{4}} hast du Angst? – Vor großen Hunden. – Denkst du an deine Familie? – Ja, ich denke jeden Tag {{5}}.",
+    translation_ru: "Чего ты ждёшь? (о вещи — worauf) — Автобуса. — А кого ты здесь ждёшь? (о человеке — auf wen) — Свою подругу. — Ты мечтаешь об отпуске? — Да, часто мечтаю об этом (davon). — Чего ты боишься? (wovor) — Больших собак. — Ты думаешь о семье? — Да, думаю о них каждый день (an sie — о людях).",
+    blanks: [
+      { n: 1, base: "Frage (Sache)",  answer: "Worauf" },
+      { n: 2, base: "Frage (Person)", answer: "auf wen" },
+      { n: 3, base: "da(r) + von",    answer: "davon" },
+      { n: 4, base: "Frage (Sache)",  answer: "Wovor" },
+      { n: 5, base: "an + sie",       answer: "an sie" },
+    ],
+  },
+
   // СЮДА ДОБАВЛЯЙ НОВЫЕ ТЕКСТЫ (для Dativ, Nominativ и т.д. — просто укажи другой ruleId):
 ];

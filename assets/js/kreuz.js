@@ -26,7 +26,7 @@ function kwEntries(cats) {
     if (!/^[A-Za-zÄÖÜäöüß]{3,12}$/.test(word)) return;
     const ans = kwUp(word);
     if (seen.has(ans)) return;
-    const clue = String((lang === 'uk' && UK[w.id]) || w.translation || '').trim();
+    const clue = String((lang === 'uk' && (w.uk || UK[w.id])) || w.translation || '').trim();
     if (!clue) return;
     seen.add(ans);
     out.push({ id: w.id, word, art: w.article && w.article !== '-' ? w.article : '', ans, clue });

@@ -1879,6 +1879,321 @@ Deutschland, Russland, Italien, Spanien, Frankreich, Polen, Afghanistan, Uganda,
   },
 
   // ════════════════════════════════════════
+  //  A2 — ГРАММАТИКА В КАРТОЧКАХ (к ним привязаны карточки «Грамматика в карточках»)
+  //  Akkusativ — зелёный, Dativ — жёлтый: как mich/mir и «кого? / кому?» на карточках
+  // ════════════════════════════════════════
+  {
+    id: "a2_gr_001", level: "A2",
+    title_de: "Reflexive Verben: mich oder mir?",
+    title_ru: "Возвратные глаголы: mich или mir?",
+    title_uk: "Зворотні дієслова: mich чи mir?",
+    explanation_de: `Reflexive Verben haben ein Reflexivpronomen: <em>Ich wasche <b>mich</b>.</em> Es gibt zwei Formen — Akkusativ (mich, dich) und Dativ (mir, dir). Nur bei <b>ich</b> und <b>du</b> sieht man den Unterschied.
+<strong>Gibt es im Satz noch ein Akkusativobjekt</strong> (Körperteil, Kleidung, eine Sache, <em>das</em>)?
+• Nein → <span style="color:#4ade80"><b>mich / dich</b></span>: <em>Ich wasche mich. Ich ziehe mich an.</em>
+• Ja → <span style="color:#fbbf24"><b>mir / dir</b></span>: <em>Ich wasche mir <u>die Hände</u>. Ich ziehe mir <u>eine Jacke</u> an.</em>
+Immer reflexiv: sich beeilen, sich freuen, sich erholen, sich erkälten, sich bedanken … Immer mit Dativ: sich etwas vorstellen, merken, wünschen, leisten, sich Sorgen machen …
+Perfekt immer mit <b>haben</b>: <em>Ich habe mich gefreut.</em> Position: nach dem konjugierten Verb (<em>Ich freue mich.</em>), bei Pronomen-Subjekt nach dem Subjekt (<em>Morgen treffe ich mich mit Anna.</em>).`,
+    explanation_ru: `<b>sich</b> — это немецкое «-ся / себя»: действие возвращается к тому, кто его делает. <em>Ich wasche <b>mich</b>.</em> — я мою <u>себя</u> = умываюсь.
+
+<strong>━━━ Две формы: Akkusativ и Dativ ━━━</strong>
+<table style="border-collapse:collapse;width:100%;text-align:center;font-size:15px;margin:6px 0">
+<tr><td style="padding:6px;border:1px solid #2a2f4a"></td><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">Akkusativ — «себя»</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">Dativ — «себе»</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">ich</td><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">mich</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">mir</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">du</td><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">dich</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">dir</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">er / sie / es</td><td style="padding:6px;border:1px solid #2a2f4a">sich</td><td style="padding:6px;border:1px solid #2a2f4a">sich</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">wir</td><td style="padding:6px;border:1px solid #2a2f4a">uns</td><td style="padding:6px;border:1px solid #2a2f4a">uns</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">ihr</td><td style="padding:6px;border:1px solid #2a2f4a">euch</td><td style="padding:6px;border:1px solid #2a2f4a">euch</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">sie / Sie</td><td style="padding:6px;border:1px solid #2a2f4a">sich</td><td style="padding:6px;border:1px solid #2a2f4a">sich</td></tr>
+</table>
+👉 Разница видна только у <b>ich</b> и <b>du</b>: mich / mir, dich / dir. У остальных — одно и то же слово.
+
+<strong>━━━ Как выбрать: один вопрос ━━━</strong>
+Есть ли в предложении <b>ещё одно «что?»</b> (Akkusativ: часть тела, одежда, вещь, <em>das</em>)?
+• <b>Нет</b> → <span style="color:#4ade80"><b>mich / dich</b></span>: <em>Ich wasche <b>mich</b>.</em> · <em>Ich ziehe <b>mich</b> an.</em>
+• <b>Да</b> → <span style="color:#fbbf24"><b>mir / dir</b></span>: <em>Ich wasche <b>mir</b> <u>die Hände</u>.</em> · <em>Ich ziehe <b>mir</b> <u>eine Jacke</u> an.</em>
+Логика как в русском: «что?» уже занято (руки, куртка), поэтому «мою <u>себя</u>» превращается в «мою <u>себе</u> руки».
+
+<strong>━━━ Три группы глаголов ━━━</strong>
+<b>1. Всегда с sich</b> — без него не бывает: sich beeilen, sich freuen, sich erholen, sich erkälten, sich bedanken, sich verabschieden, sich schämen, sich verlieben, sich beschweren, sich kümmern.
+<b>2. С sich и без</b> — действие на себя или на другого: <em>Ich wasche <u>das Auto</u>. → Ich wasche <b>mich</b>.</em> · <em>Du ärgerst <u>mich</u>. → Ich ärgere <b>mich</b>.</em> · Так же anziehen, setzen, legen, treffen, vorstellen.
+<b>3. Всегда mir / dir</b> — рядом всегда есть «что?»: sich etwas vorstellen, sich etwas merken, sich etwas wünschen, sich etwas kaufen, sich etwas leisten, sich Sorgen machen, sich Mühe geben, sich Zeit nehmen.
+⚠️ Один глагол — два смысла: <em>Ich stelle <b>mich</b> vor.</em> — я представляюсь. <em>Ich stelle <b>mir</b> das vor.</em> — я представляю себе это.
+
+<strong>━━━ Где стоит sich ━━━</strong>
+• Обычно сразу после спрягаемого глагола: <em>Ich freue <b>mich</b>.</em>
+• Если подлежащее — местоимение, sich идёт после него: <em>Morgen treffe ich <b>mich</b> mit Anna.</em> · <em>Wie fühlst du <b>dich</b>?</em>
+• Если подлежащее — существительное, можно и перед ним: <em>Heute freut <b>sich</b> Max.</em> = <em>Heute freut Max <b>sich</b>.</em>
+• В придаточном — после подлежащего: <em>…, weil ich <b>mich</b> erkältet habe.</em>
+• Perfekt — всегда с <b>haben</b>: <em>Ich <b>habe</b> mich gefreut.</em>
+• Imperativ: <em>Beeil <b>dich</b>! · Beeilt <b>euch</b>! · Beeilen Sie <b>sich</b>!</em>
+
+<strong>━━━ Предлог учим вместе с глаголом ━━━</strong>
+sich freuen <b>auf</b> (предстоящее) / <b>über</b> (то, что уже есть) · sich ärgern <b>über</b> · sich interessieren <b>für</b> · sich erinnern <b>an</b> · sich gewöhnen <b>an</b> · sich kümmern <b>um</b> · sich fürchten <b>vor</b> + Dat. · sich bedanken <b>bei</b> + Dat. <b>für</b> + Akk. · sich verabreden <b>mit</b> + Dat.
+
+<strong>━━━ Ловушки для русскоязычных ━━━</strong>
+• Не всё, что с «-ся», возвратное по-немецки: учиться — <b>lernen</b>, смеяться — <b>lachen</b>, нравиться — <b>gefallen</b>, начинаться — <b>beginnen</b>, надеяться — <b>hoffen</b>.
+• И наоборот: вспоминать — <b>sich erinnern</b>, отдыхать — <b>sich erholen</b>, решать — <b>sich entscheiden</b>, торопиться — <b>sich beeilen</b>.
+• ❌ Ich freue <s>sich</s>. → ✅ Ich freue <b>mich</b>.
+• ❌ Ich wasche <s>mich</s> die Hände. → ✅ Ich wasche <b>mir</b> die Hände.
+• ❌ Ich <s>bin</s> mich erkältet. → ✅ Ich <b>habe</b> mich erkältet.`,
+    explanation_uk: `<b>sich</b> — це німецьке «-ся / себе»: дія повертається до того, хто її виконує. <em>Ich wasche <b>mich</b>.</em> — я мию <u>себе</u> = умиваюся.
+
+<strong>━━━ Дві форми: Akkusativ і Dativ ━━━</strong>
+<table style="border-collapse:collapse;width:100%;text-align:center;font-size:15px;margin:6px 0">
+<tr><td style="padding:6px;border:1px solid #2a2f4a"></td><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">Akkusativ — «себе»</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">Dativ — «собі»</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">ich</td><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">mich</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">mir</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">du</td><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">dich</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">dir</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">er / sie / es</td><td style="padding:6px;border:1px solid #2a2f4a">sich</td><td style="padding:6px;border:1px solid #2a2f4a">sich</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">wir</td><td style="padding:6px;border:1px solid #2a2f4a">uns</td><td style="padding:6px;border:1px solid #2a2f4a">uns</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">ihr</td><td style="padding:6px;border:1px solid #2a2f4a">euch</td><td style="padding:6px;border:1px solid #2a2f4a">euch</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">sie / Sie</td><td style="padding:6px;border:1px solid #2a2f4a">sich</td><td style="padding:6px;border:1px solid #2a2f4a">sich</td></tr>
+</table>
+👉 Різницю видно лише в <b>ich</b> і <b>du</b>: mich / mir, dich / dir. В інших — те саме слово.
+
+<strong>━━━ Як обрати: одне питання ━━━</strong>
+Чи є в реченні <b>ще одне «що?»</b> (Akkusativ: частина тіла, одяг, річ, <em>das</em>)?
+• <b>Ні</b> → <span style="color:#4ade80"><b>mich / dich</b></span>: <em>Ich wasche <b>mich</b>.</em> · <em>Ich ziehe <b>mich</b> an.</em>
+• <b>Так</b> → <span style="color:#fbbf24"><b>mir / dir</b></span>: <em>Ich wasche <b>mir</b> <u>die Hände</u>.</em> · <em>Ich ziehe <b>mir</b> <u>eine Jacke</u> an.</em>
+Логіка як в українській: «що?» вже зайняте (руки, куртка), тож «мию <u>себе</u>» стає «мию <u>собі</u> руки».
+
+<strong>━━━ Три групи дієслів ━━━</strong>
+<b>1. Завжди з sich</b> — без нього не буває: sich beeilen, sich freuen, sich erholen, sich erkälten, sich bedanken, sich verabschieden, sich schämen, sich verlieben, sich beschweren, sich kümmern.
+<b>2. З sich і без</b> — дія на себе або на іншого: <em>Ich wasche <u>das Auto</u>. → Ich wasche <b>mich</b>.</em> · <em>Du ärgerst <u>mich</u>. → Ich ärgere <b>mich</b>.</em> · Так само anziehen, setzen, legen, treffen, vorstellen.
+<b>3. Завжди mir / dir</b> — поруч завжди є «що?»: sich etwas vorstellen, sich etwas merken, sich etwas wünschen, sich etwas kaufen, sich etwas leisten, sich Sorgen machen, sich Mühe geben, sich Zeit nehmen.
+⚠️ Одне дієслово — два значення: <em>Ich stelle <b>mich</b> vor.</em> — я представляюся. <em>Ich stelle <b>mir</b> das vor.</em> — я уявляю собі це.
+
+<strong>━━━ Де стоїть sich ━━━</strong>
+• Зазвичай одразу після відмінюваного дієслова: <em>Ich freue <b>mich</b>.</em>
+• Якщо підмет — займенник, sich іде після нього: <em>Morgen treffe ich <b>mich</b> mit Anna.</em> · <em>Wie fühlst du <b>dich</b>?</em>
+• Якщо підмет — іменник, можна і перед ним: <em>Heute freut <b>sich</b> Max.</em> = <em>Heute freut Max <b>sich</b>.</em>
+• У підрядному — після підмета: <em>…, weil ich <b>mich</b> erkältet habe.</em>
+• Perfekt — завжди з <b>haben</b>: <em>Ich <b>habe</b> mich gefreut.</em>
+• Imperativ: <em>Beeil <b>dich</b>! · Beeilt <b>euch</b>! · Beeilen Sie <b>sich</b>!</em>
+
+<strong>━━━ Прийменник учимо разом із дієсловом ━━━</strong>
+sich freuen <b>auf</b> (майбутнє) / <b>über</b> (те, що вже є) · sich ärgern <b>über</b> · sich interessieren <b>für</b> · sich erinnern <b>an</b> · sich gewöhnen <b>an</b> · sich kümmern <b>um</b> · sich fürchten <b>vor</b> + Dat. · sich bedanken <b>bei</b> + Dat. <b>für</b> + Akk. · sich verabreden <b>mit</b> + Dat.
+
+<strong>━━━ Пастки ━━━</strong>
+• Не все, що з «-ся», зворотне німецькою: вчитися — <b>lernen</b>, сміятися — <b>lachen</b>, подобатися — <b>gefallen</b>, починатися — <b>beginnen</b>, сподіватися — <b>hoffen</b>.
+• І навпаки: згадувати — <b>sich erinnern</b>, вирішувати — <b>sich entscheiden</b>, поспішати — <b>sich beeilen</b>.
+• ❌ Ich freue <s>sich</s>. → ✅ Ich freue <b>mich</b>.
+• ❌ Ich wasche <s>mich</s> die Hände. → ✅ Ich wasche <b>mir</b> die Hände.
+• ❌ Ich <s>bin</s> mich erkältet. → ✅ Ich <b>habe</b> mich erkältet.`,
+    examples: [
+      { de: "Ich wasche mich.",               ru: "Akkusativ: другого «что?» нет — умываюсь." },
+      { de: "Ich wasche mir die Hände.",      ru: "Dativ: «что?» = die Hände — мою (себе) руки." },
+      { de: "Ich ziehe mich an.",             ru: "Akkusativ — одеваюсь." },
+      { de: "Ich ziehe mir eine Jacke an.",   ru: "Dativ: «что?» = eine Jacke — надеваю куртку." },
+      { de: "Ich stelle mich vor.",           ru: "Akkusativ — представляюсь." },
+      { de: "Ich stelle mir das vor.",        ru: "Dativ: «что?» = das — представляю себе это." },
+      { de: "Ich habe mich erkältet.",        ru: "Perfekt всегда с haben." },
+    ],
+    tip_de: "Suche im Satz ein zweites Akkusativobjekt. Keins → mich/dich. Eins (die Hände, eine Jacke, das) → mir/dir. Bei er/sie/es/wir/ihr/Sie gibt es keinen Unterschied.",
+    tip_ru: "Ищи в предложении второе «что?». Нет его — mich/dich. Есть (руки, куртка, das) — mir/dir. У er, sie, es, wir, ihr, Sie разницы нет. Карточки: «Грамматика в карточках» → «Глаголы с sich».",
+    tip_uk: "Шукай у реченні друге «що?». Немає — mich/dich. Є (руки, куртка, das) — mir/dir. В er, sie, es, wir, ihr, Sie різниці немає. Картки: «Граматика в картках» → «Дієслова з sich».",
+  },
+  {
+    id: "a2_gr_002", level: "A2",
+    title_de: "liegen oder legen? stehen oder stellen? – Position oder Aktion",
+    title_ru: "liegen или legen? stehen или stellen? — где лежит и куда кладу",
+    title_uk: "liegen чи legen? stehen чи stellen? — де лежить і куди кладу",
+    explanation_de: `Es gibt Verbpaare: <b>Aktion</b> (jemand bewegt etwas) und <b>Position</b> (etwas ist an einem Ort).
+• Aktion — Frage <b>Wohin?</b> → Wechselpräposition + <span style="color:#4ade80"><b>Akkusativ</b></span>: legen, stellen, setzen, hängen (hängte, hat gehängt), stecken.
+• Position — Frage <b>Wo?</b> → Wechselpräposition + <span style="color:#fbbf24"><b>Dativ</b></span>: liegen, stehen, sitzen, hängen (hing, hat gehangen), stecken.
+<em>Ich lege das Handy auf den Tisch. → Das Handy liegt auf dem Tisch.</em>
+Aktionsverben sind regelmäßig (hat gelegt, hat gestellt, hat gesetzt), Positionsverben unregelmäßig (hat gelegen, hat gestanden, hat gesessen).
+liegen/legen — flach; stehen/stellen — aufrecht; sitzen/setzen — Personen, Tiere. Reflexiv: sich legen, sich setzen, sich stellen + Akkusativ.`,
+    explanation_ru: `Одна из самых частых ошибок — и при этом в русском <b>точно такие же пары</b>: класть — лежать, ставить — стоять, сажать — сидеть, вешать — висеть.
+
+<strong>━━━ Два вида глаголов ━━━</strong>
+<table style="border-collapse:collapse;width:100%;text-align:center;font-size:15px;margin:6px 0">
+<tr><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">🟢 ДЕЙСТВИЕ: кто-то перемещает предмет<br>Wohin? (куда?) → Akkusativ</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">🟡 ПОЛОЖЕНИЕ: предмет просто находится<br>Wo? (где?) → Dativ</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>legen</b> — класть</td><td style="padding:6px;border:1px solid #2a2f4a"><b>liegen</b> — лежать</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>stellen</b> — ставить</td><td style="padding:6px;border:1px solid #2a2f4a"><b>stehen</b> — стоять</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>setzen</b> — сажать</td><td style="padding:6px;border:1px solid #2a2f4a"><b>sitzen</b> — сидеть</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>hängen</b> — вешать</td><td style="padding:6px;border:1px solid #2a2f4a"><b>hängen</b> — висеть</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>stecken</b> — засовывать</td><td style="padding:6px;border:1px solid #2a2f4a"><b>stecken</b> — торчать, быть внутри</td></tr>
+</table>
+
+<strong>━━━ Как выбрать — 3 шага ━━━</strong>
+<b>1.</b> Кто-то <u>двигает</u> предмет? У глагола есть «что?» (<em>Ich lege <u>das Buch</u>…</em>) → действие: <b>legen / stellen / setzen</b>.
+<b>2.</b> Предмет просто <u>находится</u> на месте? (<em>Das Buch liegt…</em>) → положение: <b>liegen / stehen / sitzen</b>.
+<b>3.</b> После предлога: действие → <span style="color:#4ade80"><b>Akkusativ</b></span> (auf <b>den</b> Tisch), положение → <span style="color:#fbbf24"><b>Dativ</b></span> (auf <b>dem</b> Tisch).
+
+🟢 <em>Ich <b>lege</b> das Handy auf <b>den</b> Tisch.</em> — куда кладу? → Akk.
+🟡 <em>Das Handy <b>liegt</b> auf <b>dem</b> Tisch.</em> — где лежит? → Dat.
+🟢 <em>Ich <b>stelle</b> die Flasche in <b>den</b> Kühlschrank.</em> 🟡 <em>Die Flasche <b>steht</b> i<b>m</b> Kühlschrank.</em>
+🟢 <em>Ich <b>setze</b> das Baby auf <b>den</b> Stuhl.</em> 🟡 <em>Das Baby <b>sitzt</b> auf <b>dem</b> Stuhl.</em>
+🟢 <em>Ich <b>hänge</b> das Bild an <b>die</b> Wand.</em> 🟡 <em>Das Bild <b>hängt</b> an <b>der</b> Wand.</em>
+
+<strong>━━━ legen, stellen или setzen? ━━━</strong>
+• <b>legen / liegen</b> — плашмя, горизонтально: книга, телефон, ключи, человек в кровати. И города: <em>Köln <b>liegt</b> am Rhein.</em>
+• <b>stellen / stehen</b> — стоймя, на основании: бутылка, ваза, стакан, мебель, машина: <em>Das Auto <b>steht</b> vor dem Haus.</em>
+• <b>setzen / sitzen</b> — сидя: люди, животные. И очки: <em>Ich setze die Brille auf.</em>
+• <b>hängen</b> — висит: картина, куртка, лампа. <b>stecken</b> — внутри чего-то: ключ в замке, деньги в кармане.
+
+<strong>━━━ Формы: действие — правильные, положение — неправильные ━━━</strong>
+<table style="border-collapse:collapse;width:100%;text-align:center;font-size:15px;margin:6px 0">
+<tr><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">Действие</td><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">Perfekt</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">Положение</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">Perfekt</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">legen</td><td style="padding:6px;border:1px solid #2a2f4a">hat geleg<b>t</b></td><td style="padding:6px;border:1px solid #2a2f4a">liegen</td><td style="padding:6px;border:1px solid #2a2f4a">hat geleg<b>en</b></td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">stellen</td><td style="padding:6px;border:1px solid #2a2f4a">hat gestell<b>t</b></td><td style="padding:6px;border:1px solid #2a2f4a">stehen</td><td style="padding:6px;border:1px solid #2a2f4a">hat gestand<b>en</b></td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">setzen</td><td style="padding:6px;border:1px solid #2a2f4a">hat gesetz<b>t</b></td><td style="padding:6px;border:1px solid #2a2f4a">sitzen</td><td style="padding:6px;border:1px solid #2a2f4a">hat gesess<b>en</b></td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">hängen</td><td style="padding:6px;border:1px solid #2a2f4a">hat gehäng<b>t</b></td><td style="padding:6px;border:1px solid #2a2f4a">hängen</td><td style="padding:6px;border:1px solid #2a2f4a">hat gehang<b>en</b></td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">stecken</td><td style="padding:6px;border:1px solid #2a2f4a">hat gesteckt</td><td style="padding:6px;border:1px solid #2a2f4a">stecken</td><td style="padding:6px;border:1px solid #2a2f4a">hat gesteckt</td></tr>
+</table>
+Präteritum: legte — lag, stellte — stand, setzte — saß, hängte — hing.
+💡 На юге Германии, в Австрии и Швейцарии говорят <em>ist gelegen / ist gestanden / ist gesessen</em> — в учебнике и на экзамене бери <b>hat</b>.
+
+<strong>━━━ Перемещаешь себя: sich legen, sich setzen, sich stellen ━━━</strong>
+Глагол действия + sich + Akkusativ, а потом — глагол положения + Dativ:
+<em>Ich <b>lege mich</b> ins Bett.</em> → <em>Ich <b>liege</b> im Bett.</em>
+<em>Ich <b>setze mich</b> aufs Sofa.</em> → <em>Ich <b>sitze</b> auf dem Sofa.</em>
+<em>Ich <b>stelle mich</b> an die Kasse.</em> → <em>Ich <b>stehe</b> an der Kasse.</em>
+
+<strong>━━━ Частые ошибки ━━━</strong>
+❌ Ich <s>liege</s> das Buch auf den Tisch. → ✅ Ich <b>lege</b> das Buch auf den Tisch.
+❌ Das Buch <s>legt</s> auf dem Tisch. → ✅ Das Buch <b>liegt</b> auf dem Tisch.
+❌ Ich habe das Buch auf den Tisch <s>gelegen</s>. → ✅ … <b>gelegt</b>.
+❌ Die Vase <s>liegt</s> auf dem Tisch (если она стоит). → ✅ Die Vase <b>steht</b> auf dem Tisch.
+
+<strong>Сокращения:</strong> in + das = <b>ins</b>, an + das = <b>ans</b>, auf + das = <b>aufs</b> (куда?) · in + dem = <b>im</b>, an + dem = <b>am</b> (где?).`,
+    explanation_uk: `Одна з найчастіших помилок — і при цьому в українській <b>точно такі самі пари</b>: класти — лежати, ставити — стояти, садовити — сидіти, вішати — висіти.
+
+<strong>━━━ Два види дієслів ━━━</strong>
+<table style="border-collapse:collapse;width:100%;text-align:center;font-size:15px;margin:6px 0">
+<tr><td style="padding:6px;border:1px solid #2a2f4a;color:#4ade80;font-weight:800">🟢 ДІЯ: хтось переміщує предмет<br>Wohin? (куди?) → Akkusativ</td><td style="padding:6px;border:1px solid #2a2f4a;color:#fbbf24;font-weight:800">🟡 ПОЛОЖЕННЯ: предмет просто є<br>Wo? (де?) → Dativ</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>legen</b> — класти</td><td style="padding:6px;border:1px solid #2a2f4a"><b>liegen</b> — лежати</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>stellen</b> — ставити</td><td style="padding:6px;border:1px solid #2a2f4a"><b>stehen</b> — стояти</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>setzen</b> — садовити</td><td style="padding:6px;border:1px solid #2a2f4a"><b>sitzen</b> — сидіти</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>hängen</b> — вішати</td><td style="padding:6px;border:1px solid #2a2f4a"><b>hängen</b> — висіти</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>stecken</b> — засовувати</td><td style="padding:6px;border:1px solid #2a2f4a"><b>stecken</b> — стирчати, бути всередині</td></tr>
+</table>
+
+<strong>━━━ Як обрати — 3 кроки ━━━</strong>
+<b>1.</b> Хтось <u>рухає</u> предмет? У дієслова є «що?» (<em>Ich lege <u>das Buch</u>…</em>) → дія: <b>legen / stellen / setzen</b>.
+<b>2.</b> Предмет просто <u>перебуває</u> на місці? (<em>Das Buch liegt…</em>) → положення: <b>liegen / stehen / sitzen</b>.
+<b>3.</b> Після прийменника: дія → <span style="color:#4ade80"><b>Akkusativ</b></span> (auf <b>den</b> Tisch), положення → <span style="color:#fbbf24"><b>Dativ</b></span> (auf <b>dem</b> Tisch).
+
+🟢 <em>Ich <b>lege</b> das Handy auf <b>den</b> Tisch.</em> — куди кладу? → Akk.
+🟡 <em>Das Handy <b>liegt</b> auf <b>dem</b> Tisch.</em> — де лежить? → Dat.
+🟢 <em>Ich <b>stelle</b> die Flasche in <b>den</b> Kühlschrank.</em> 🟡 <em>Die Flasche <b>steht</b> i<b>m</b> Kühlschrank.</em>
+🟢 <em>Ich <b>hänge</b> das Bild an <b>die</b> Wand.</em> 🟡 <em>Das Bild <b>hängt</b> an <b>der</b> Wand.</em>
+
+<strong>━━━ legen, stellen чи setzen? ━━━</strong>
+• <b>legen / liegen</b> — пласко, горизонтально: книжка, телефон, ключі, людина в ліжку. І міста: <em>Köln <b>liegt</b> am Rhein.</em>
+• <b>stellen / stehen</b> — вертикально, на основі: пляшка, ваза, склянка, меблі, машина: <em>Das Auto <b>steht</b> vor dem Haus.</em>
+• <b>setzen / sitzen</b> — сидячи: люди, тварини. І окуляри: <em>Ich setze die Brille auf.</em>
+• <b>hängen</b> — висить: картина, куртка, лампа. <b>stecken</b> — всередині чогось: ключ у замку, гроші в кишені.
+
+<strong>━━━ Форми: дія — правильні, положення — неправильні ━━━</strong>
+legen — hat geleg<b>t</b> · liegen — hat geleg<b>en</b>
+stellen — hat gestell<b>t</b> · stehen — hat gestand<b>en</b>
+setzen — hat gesetz<b>t</b> · sitzen — hat gesess<b>en</b>
+hängen — hat gehäng<b>t</b> · hängen — hat gehang<b>en</b>
+Präteritum: legte — lag, stellte — stand, setzte — saß, hängte — hing.
+
+<strong>━━━ Переміщуєш себе: sich legen, sich setzen, sich stellen ━━━</strong>
+<em>Ich <b>lege mich</b> ins Bett.</em> → <em>Ich <b>liege</b> im Bett.</em>
+<em>Ich <b>setze mich</b> aufs Sofa.</em> → <em>Ich <b>sitze</b> auf dem Sofa.</em>
+
+<strong>━━━ Часті помилки ━━━</strong>
+❌ Ich <s>liege</s> das Buch auf den Tisch. → ✅ Ich <b>lege</b> das Buch auf den Tisch.
+❌ Das Buch <s>legt</s> auf dem Tisch. → ✅ Das Buch <b>liegt</b> auf dem Tisch.
+❌ Ich habe das Buch auf den Tisch <s>gelegen</s>. → ✅ … <b>gelegt</b>.
+
+<strong>Скорочення:</strong> in + das = <b>ins</b>, an + das = <b>ans</b>, auf + das = <b>aufs</b> (куди?) · in + dem = <b>im</b>, an + dem = <b>am</b> (де?).`,
+    examples: [
+      { de: "Ich lege das Handy auf den Tisch.",        ru: "legen — куда? → Akkusativ (den)." },
+      { de: "Das Handy liegt auf dem Tisch.",           ru: "liegen — где? → Dativ (dem)." },
+      { de: "Ich stelle die Vase ans Fenster.",         ru: "stellen — куда? → Akkusativ (ans = an das)." },
+      { de: "Die Vase steht am Fenster.",               ru: "stehen — где? → Dativ (am = an dem)." },
+      { de: "Ich habe die Jacke an den Haken gehängt.", ru: "вешать: hat gehängt." },
+      { de: "Die Jacke hat am Haken gehangen.",         ru: "висеть: hat gehangen." },
+    ],
+    tip_de: "Bewegst du etwas → legen/stellen/setzen/hängen + Wohin? + Akkusativ, Perfekt auf -t (gelegt). Ist etwas einfach da → liegen/stehen/sitzen/hängen + Wo? + Dativ, Perfekt auf -en (gelegen).",
+    tip_ru: "Двигаешь предмет → legen / stellen / setzen / hängen + Wohin? + Akkusativ, Perfekt на -t (gelegt). Предмет просто на месте → liegen / stehen / sitzen / hängen + Wo? + Dativ, Perfekt на -en (gelegen). Как класть/лежать, ставить/стоять.",
+    tip_uk: "Рухаєш предмет → legen / stellen / setzen / hängen + Wohin? + Akkusativ, Perfekt на -t (gelegt). Предмет просто на місці → liegen / stehen / sitzen / hängen + Wo? + Dativ, Perfekt на -en (gelegen). Як класти/лежати, ставити/стояти.",
+  },
+  {
+    id: "a2_gr_003", level: "A2",
+    title_de: "Verben mit Präpositionen (warten auf, denken an …)",
+    title_ru: "Глаголы с предлогами: warten auf, denken an…",
+    title_uk: "Дієслова з прийменниками: warten auf, denken an…",
+    explanation_de: `Viele Verben haben eine feste Präposition mit festem Kasus — man lernt sie zusammen: <b>warten auf</b> + Akk., <b>denken an</b> + Akk., <b>träumen von</b> + Dat., <b>Angst haben vor</b> + Dat.
+• mit, von, zu, bei, nach, aus → immer <span style="color:#fbbf24"><b>Dativ</b></span>; für, um, gegen → immer <span style="color:#4ade80"><b>Akkusativ</b></span>; an, auf, über, vor, in → Kasus mit dem Verb lernen (auf/über meist Akk., vor meist Dat.).
+• Frage nach einer Sache: <b>wo(r) + Präposition</b> (Worauf wartest du?), nach einer Person: <b>Präposition + wen/wem</b> (Auf wen wartest du?).
+• Antwort ohne Wiederholung: <b>da(r) + Präposition</b> (Ich warte darauf.), bei Personen: Präposition + Pronomen (Ich warte auf sie.).`,
+    explanation_ru: `Многие глаголы требуют <b>свой предлог</b> — и часто не такой, как в русском: ждать <u>чего-то</u> — <b>warten auf</b>, думать <u>о</u> — <b>denken an</b>, бояться <u>чего-то</u> — <b>Angst haben vor</b>. Поэтому глагол учим сразу с предлогом и падежом — как одно слово.
+
+<strong>━━━ Какой падеж после предлога ━━━</strong>
+• <b>mit, von, zu, bei, nach, aus</b> — всегда <span style="color:#fbbf24"><b>Dativ</b></span>: rechnen mit, träumen von, gratulieren zu, helfen bei, fragen nach.
+• <b>für, um, gegen</b> — всегда <span style="color:#4ade80"><b>Akkusativ</b></span>: danken für, bitten um, protestieren gegen.
+• <b>an, auf, über, vor, in</b> — бывает и так и так, падеж учим вместе с глаголом. Подсказка: <b>auf</b> и <b>über</b> почти всегда с <span style="color:#4ade80"><b>Akkusativ</b></span> (warten auf, sprechen über), <b>vor</b> — с <span style="color:#fbbf24"><b>Dativ</b></span> (Angst haben vor), <b>an</b> — по-разному: denken <b>an + Akk.</b>, но teilnehmen <b>an + Dat.</b>
+
+<strong>━━━ Вопрос: о вещи или о человеке? ━━━</strong>
+<table style="border-collapse:collapse;width:100%;text-align:left;font-size:15px;margin:6px 0">
+<tr><td style="padding:6px;border:1px solid #2a2f4a;font-weight:800">о вещи: wo(r) + предлог</td><td style="padding:6px;border:1px solid #2a2f4a;font-weight:800">о человеке: предлог + wen / wem</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>Worauf</b> wartest du? – Auf den Bus.</td><td style="padding:6px;border:1px solid #2a2f4a"><b>Auf wen</b> wartest du? – Auf Anna.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>Woran</b> denkst du? – An den Urlaub.</td><td style="padding:6px;border:1px solid #2a2f4a"><b>An wen</b> denkst du? – An meine Mutter.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>Wovon</b> träumst du? – Von einem Haus.</td><td style="padding:6px;border:1px solid #2a2f4a"><b>Von wem</b> träumst du? – Von dir.</td></tr>
+</table>
+<b>r</b> вставляем, если предлог начинается с гласной: wo<b>r</b>auf, wo<b>r</b>an, wo<b>r</b>über — но wofür, womit, wovon.
+
+<strong>━━━ Ответ без повтора: da(r) + предлог ━━━</strong>
+<em>Wartest du auf den Bus? – Ja, ich warte <b>darauf</b>.</em> · <em>Denkst du an die Prüfung? – Ja, ich denke oft <b>daran</b>.</em>
+О человеке — предлог + местоимение: <em>Wartest du auf Anna? – Ja, ich warte <b>auf sie</b>.</em>
+
+<strong>━━━ Возвратные глаголы тоже с предлогами ━━━</strong>
+sich freuen auf / über · sich interessieren für · sich erinnern an · sich kümmern um · sich gewöhnen an · sich bedanken bei … für — они в карточке «Глаголы с sich: mich, dich».
+
+<strong>━━━ Ловушки для русскоязычных ━━━</strong>
+• ждать <u>автобус</u> → warten <b>auf</b> den Bus (без предлога нельзя)
+• думать <u>о</u> тебе → denken <b>an</b> dich (не «über»)
+• спрашивать <u>дорогу</u> → fragen <b>nach</b> dem Weg
+• поздравлять <u>с</u> днём рождения → gratulieren <b>zum</b> Geburtstag
+• участвовать <u>в</u> курсе → <b>an</b> einem Kurs teilnehmen
+• бояться <u>собак</u> → Angst <b>vor</b> Hunden haben`,
+    explanation_uk: `Багато дієслів вимагають <b>свій прийменник</b> — і часто не такий, як в українській: чекати <u>на</u> щось — <b>warten auf</b>, думати <u>про</u> — <b>denken an</b>, боятися <u>чогось</u> — <b>Angst haben vor</b>. Тому дієслово вчимо одразу з прийменником і відмінком — як одне слово.
+
+<strong>━━━ Який відмінок після прийменника ━━━</strong>
+• <b>mit, von, zu, bei, nach, aus</b> — завжди <span style="color:#fbbf24"><b>Dativ</b></span>: rechnen mit, träumen von, gratulieren zu, helfen bei, fragen nach.
+• <b>für, um, gegen</b> — завжди <span style="color:#4ade80"><b>Akkusativ</b></span>: danken für, bitten um, protestieren gegen.
+• <b>an, auf, über, vor, in</b> — буває по-різному, відмінок учимо разом із дієсловом. Підказка: <b>auf</b> і <b>über</b> майже завжди з <span style="color:#4ade80"><b>Akkusativ</b></span>, <b>vor</b> — з <span style="color:#fbbf24"><b>Dativ</b></span>, <b>an</b> — по-різному: denken <b>an + Akk.</b>, але teilnehmen <b>an + Dat.</b>
+
+<strong>━━━ Питання: про річ чи про людину? ━━━</strong>
+<table style="border-collapse:collapse;width:100%;text-align:left;font-size:15px;margin:6px 0">
+<tr><td style="padding:6px;border:1px solid #2a2f4a;font-weight:800">про річ: wo(r) + прийменник</td><td style="padding:6px;border:1px solid #2a2f4a;font-weight:800">про людину: прийменник + wen / wem</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>Worauf</b> wartest du? – Auf den Bus.</td><td style="padding:6px;border:1px solid #2a2f4a"><b>Auf wen</b> wartest du? – Auf Anna.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>Woran</b> denkst du? – An den Urlaub.</td><td style="padding:6px;border:1px solid #2a2f4a"><b>An wen</b> denkst du? – An meine Mutter.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a"><b>Wovon</b> träumst du? – Von einem Haus.</td><td style="padding:6px;border:1px solid #2a2f4a"><b>Von wem</b> träumst du? – Von dir.</td></tr>
+</table>
+<b>r</b> вставляємо, якщо прийменник починається з голосної: wo<b>r</b>auf, wo<b>r</b>an, wo<b>r</b>über — але wofür, womit, wovon.
+
+<strong>━━━ Відповідь без повтору: da(r) + прийменник ━━━</strong>
+<em>Wartest du auf den Bus? – Ja, ich warte <b>darauf</b>.</em> · <em>Denkst du an die Prüfung? – Ja, ich denke oft <b>daran</b>.</em>
+Про людину — прийменник + займенник: <em>Wartest du auf Anna? – Ja, ich warte <b>auf sie</b>.</em>
+
+<strong>━━━ Пастки ━━━</strong>
+• чекати <u>на</u> автобус → warten <b>auf</b> den Bus
+• думати <u>про</u> тебе → denken <b>an</b> dich (не «über»)
+• питати <u>дорогу</u> → fragen <b>nach</b> dem Weg
+• вітати <u>з</u> днем народження → gratulieren <b>zum</b> Geburtstag
+• брати участь <u>у</u> курсі → <b>an</b> einem Kurs teilnehmen
+• боятися <u>собак</u> → Angst <b>vor</b> Hunden haben`,
+    examples: [
+      { de: "Ich warte auf den Bus.",                     ru: "warten auf + Akkusativ." },
+      { de: "Worauf wartest du? – Ich warte darauf.",     ru: "о вещи: worauf? — darauf." },
+      { de: "Auf wen wartest du? – Auf meine Freundin.",  ru: "о человеке: auf wen?" },
+      { de: "Ich denke oft an meine Familie.",            ru: "denken an + Akkusativ." },
+      { de: "Ich nehme an einem Deutschkurs teil.",       ru: "teilnehmen an + Dativ." },
+      { de: "Ich habe Angst vor Hunden.",                 ru: "Angst haben vor + Dativ." },
+    ],
+    tip_de: "Lerne das Verb immer mit Präposition und Kasus: warten auf + Akk., träumen von + Dat. Sache → wo(r)+Präposition (Worauf?), Person → Präposition + wen/wem (Auf wen?).",
+    tip_ru: "Учи глагол сразу с предлогом и падежом: warten auf + Akk., träumen von + Dat. Спрашиваешь о вещи — wo(r) + предлог (worauf?), о человеке — предлог + wen/wem (auf wen?).",
+    tip_uk: "Учи дієслово одразу з прийменником і відмінком: warten auf + Akk., träumen von + Dat. Питаєш про річ — wo(r) + прийменник (worauf?), про людину — прийменник + wen/wem (auf wen?).",
+  },
+
+  // ════════════════════════════════════════
   //  СЮДА ДОБАВЛЯЙ СВОИ ПРАВИЛА:
   // ════════════════════════════════════════
 

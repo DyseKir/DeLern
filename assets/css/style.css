@@ -1159,7 +1159,9 @@ body {
   font-size: 14px; line-height: 1.75;
   background: var(--bg3); border-radius: 10px;
   padding: 14px 16px; margin-bottom: 18px;
+  white-space: pre-line;           /* в правилах строки разделены переводами строк (• пункты, ━━━ заголовки) */
 }
+.modal-explain table { white-space: normal; margin: 4px 0 !important; }
 .ex-heading { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--text-dim); margin-bottom: 8px; }
 .ex-row {
   display: flex; justify-content: space-between; align-items: center;
@@ -1274,6 +1276,14 @@ body {
 @keyframes loopPulse { 50% { box-shadow: 0 0 22px rgba(192,132,252,.8); } }
 .cf-label { font-size: 10px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); font-weight: 600; }
 @media (max-width: 520px) { .card-forms { grid-template-columns: 1fr; } }
+/* «Грамматика в карточках»: ich … mich / mir, Perfekt, Wo? / Wohin?, предлог */
+.card-forms.cf-2 { grid-template-columns: repeat(2, 1fr); }
+.card-forms.cf-gram > div > b { font-weight: 600; line-height: 1.35; }
+.card-forms b.gf-A, .card-forms b.gf-D { font-weight: 800; }
+.gf-A { color: #4ade80; }   /* Akkusativ — как «кого? что?» в разметке примеров */
+.gf-D { color: #fbbf24; }   /* Dativ — как «кому?» */
+.ce-de b.ce-hit.ce-hit-A { color: #4ade80; background: rgba(74,222,128,.14); }
+.ce-de b.ce-hit.ce-hit-D { color: #fbbf24; background: rgba(251,191,36,.14); }
 
 /* ── Три поля ввода форм глагола в тесте ── */
 .tt-forms { display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 380px; }
@@ -2503,6 +2513,8 @@ table.rt tbody tr:nth-child(even) td { background: rgba(255,255,255,.02); }
   padding-bottom: 6px; border-bottom: 1px solid var(--glass-border); }
 .theme-tile[data-theme="schritte"] { border-color: rgba(96,165,250,.55); background: linear-gradient(135deg, rgba(96,165,250,.18), rgba(168,139,250,.12)); }
 .theme-tile[data-theme="notizen"] { border-color: rgba(250,204,21,.5); background: linear-gradient(135deg, rgba(250,204,21,.14), rgba(168,139,250,.10)); }
+.theme-tile[data-theme="buecher"] { border-color: rgba(96,165,250,.45); background: linear-gradient(135deg, rgba(45,212,191,.13), rgba(96,165,250,.10)); }
+.theme-tile[data-theme="gramkarten"] { border-color: rgba(74,222,128,.5); background: linear-gradient(135deg, rgba(74,222,128,.14), rgba(251,191,36,.10)); }
 
 /* ── Сложность слова на карточке ── */
 .card-difficulty { display: inline-flex; align-items: center; gap: 3px; font-size: 11.5px; color: var(--text-muted); margin-top: 4px; }

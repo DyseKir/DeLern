@@ -950,7 +950,7 @@ a||hoffnungsvoll
 a||erleichtert
 a||gierig
 
-@reflexiv|🪞|Reflexive Verben (sich)|Возвратные глаголы (sich)|Зворотні дієслова (sich)
+@refl_akk|🪞|Reflexive Verben mit mich, dich (Akkusativ)|Глаголы с sich: mich, dich (Akkusativ)|Дієслова з sich: mich, dich (Akkusativ)|full theme=gramkarten level=A2 rule=a2_gr_001 refl=A cols=ich,du,Perfekt,Präposition
 o||mich
 o||dich
 o||sich
@@ -958,43 +958,186 @@ o||uns
 o||euch
 v||sich waschen
 v||sich duschen
-v||sich kämmen
-v||sich schminken
-v||sich rasieren
 v||sich abtrocknen
 v||sich eincremen
-v||sich die Zähne putzen
-v||sich hinlegen
-v||sich ausruhen
-v||sich erholen
-v||sich entspannen
+v||sich kämmen
+v||sich rasieren
+v||sich schminken
+v||sich anziehen
+v||sich ausziehen
+v||sich umziehen
+v||sich verletzen
 v||sich verbrennen
 v||sich schneiden
 v||sich kratzen
-v||sich freuen
-v||sich ärgern
-v||sich fühlen
-v||sich schlecht fühlen
+v||sich setzen
+v||sich hinsetzen
+v||sich hinlegen
 v||sich bewegen
 v||sich beeilen
-v||sich erinnern
-v||sich entschuldigen
-v||sich entscheiden
+v||sich verlaufen
+v||sich verspäten
+v||sich anschnallen
+v||sich ausruhen
+v||sich erholen
+v||sich entspannen
+v||sich sonnen
+v||sich fühlen
+v||sich schlecht fühlen
+v||sich wohlfühlen
+v||sich erkälten
+v||sich auskurieren
+v||sich krankmelden
 v||sich ernähren
+v||sich fit halten
+v||sich konzentrieren
+v||sich freuen
+v||sich ärgern
+v||sich aufregen
+v||sich wundern
 v||sich fürchten
 v||sich schämen
-v||sich wundern
+v||sich langweilen
+v||sich amüsieren
+v||sich beruhigen
+v||sich verlieben
+v||sich sorgen
+v||sich irren
 v||sich interessieren
-v||sich sonnen
 v||sich beschäftigen
-v||sich konzentrieren
+v||sich engagieren
+v||sich vorbereiten
+v||sich kümmern
+v||sich gewöhnen
+v||sich erinnern
+v||sich entscheiden
+v||sich verlassen
+v||sich wenden
+v||sich bewerben
+v||sich informieren
+v||sich erkundigen
+v||sich anmelden
+v||sich einschreiben
+v||sich einloggen
+v||sich unterhalten
+v||sich treffen
+v||sich verabreden
+v||sich streiten
+v||sich trennen
 v||sich vorstellen
 v||sich verabschieden
-v||sich amüsieren
+v||sich entschuldigen
+v||sich bedanken
+v||sich beschweren
 v||sich melden
-v||sich verabreden
+
+@refl_dat|🪥|Reflexive Verben mit mir, dir (Dativ)|Глаголы с sich: mir, dir (Dativ)|Дієслова з sich: mir, dir (Dativ)|full theme=gramkarten level=A2 rule=a2_gr_001 refl=D cols=ich,du,Perfekt,Präposition
+o||mir
+o||dir
+o||sich
+o||uns
+o||euch
+v||sich die Zähne putzen
+v||sich die Hände waschen
+v||sich die Haare waschen
+v||sich die Haare kämmen
+v||sich die Haare schneiden lassen
+v||sich die Nase putzen
+v||sich das Gesicht eincremen
+v||sich etwas anziehen
+v||sich etwas ausziehen
+v||sich wehtun
+v||sich den Arm brechen
+v||sich den Fuß verletzen
+v||sich die Hand verbrennen
+v||sich etwas vorstellen
+v||sich etwas merken
+v||sich etwas überlegen
+v||sich etwas denken
+v||sich etwas wünschen
+v||sich etwas kaufen
+v||sich etwas bestellen
+v||sich etwas kochen
+v||sich etwas holen
+v||sich etwas nehmen
+v||sich etwas leisten
+v||sich etwas ansehen
+v||sich etwas anschauen
+v||sich etwas anhören
+v||sich etwas ausleihen
+v||sich etwas aussuchen
+v||sich etwas notieren
+v||sich Sorgen machen
+v||sich Mühe geben
+v||sich Zeit nehmen
+
+@lage_verben|🛋️|liegen oder legen? Wo? oder Wohin?|liegen или legen? Где? или Куда?|liegen чи legen? Де? чи Куди?|full theme=gramkarten level=A2 rule=a2_gr_002 cols=Frage,Präsens,Perfekt
+o||Wohin
+o||Wo
+v||legen
+v||liegen
+v||stellen
+v||stehen
+v||setzen
+v||sitzen
+v||hängen#1
+v||hängen#2
+v||stecken#1
+v||stecken#2
+v||sich legen
 v||sich setzen
-v||sich verletzen
+v||sich stellen
+o||in
+o||an
+o||auf
+o||über
+o||unter
+o||vor
+o||hinter
+o||neben
+o||zwischen
+o||ins
+o||im
+o||ans
+o||am
+o||aufs
+
+@verben_praep|🔗|Verben mit Präposition (A2)|Глаголы с предлогами (A2)|Дієслова з прийменниками (A2)|full theme=gramkarten level=A2 rule=a2_gr_003 cols=Präposition,Frage
+v||warten auf
+v||achten auf
+v||aufpassen auf
+v||antworten auf
+v||denken an
+v||glauben an
+v||teilnehmen an
+v||arbeiten an
+v||anfangen mit
+v||beginnen mit
+v||aufhören mit
+v||rechnen mit
+v||sprechen über
+v||nachdenken über
+v||lachen über
+v||diskutieren über
+v||erzählen von
+v||träumen von
+v||Angst haben vor
+v||fliehen vor
+v||flüchten vor
+v||protestieren gegen
+v||sorgen für
+v||danken für
+v||bitten um
+v||fragen nach
+v||informieren über
+v||einladen zu
+v||gratulieren zu
+v||helfen bei
+v||raten zu
+v||gehören zu
+v||passen zu
+v||riechen nach
+v||schmecken nach
 
 @indefinit|🔎|Jemand, nichts, irgendwo …|Кто-то, ничего, где-то, никогда|Хтось, нічого, десь, ніколи
 o||niemand
@@ -1118,3 +1261,245 @@ n|die|Abreise
 n|der|Anlass
 v||anstoßen
 n|die|Anmeldefrist
+
+@b_essen|🍽️|Essen & Trinken (aus den Büchern)|Еда и напитки (из учебников)|Їжа і напої (з підручників)|theme=buecher
+n|die|Currywurst
+n|die|Pommes
+n|der|Spinat
+n|der|Lauch
+n|die|Kiwi
+n|die|Nuss
+n|das|Grillwürstchen
+n|die|Maultasche
+n|der|Apfelsaft
+n|der|Orangensaft
+n|der|Zitronentee
+n|der|Eiskaffee
+n|der|Weißwein
+n|die|Frischmilch
+n|die|Gemüsesuppe
+n|der|Kartoffelsalat
+n|der|Tomatensalat
+n|der|Rinderbraten
+n|das|Fleischgericht
+n|das|Gemüsegericht
+n|der|Apfelkuchen
+n|der|Schokoladenkuchen
+n|die|Hochzeitstorte
+n|das|Marmeladenbrot
+n|der|Obstladen
+n|die|Plastiktüte
+n|der|Küchenschrank
+
+@b_wohnen|🏠|Wohnen & Haushalt (aus den Büchern)|Жильё и быт (из учебников)|Житло і побут (з підручників)|theme=buecher
+n|das|Treppenhaus
+n|das|Mietshaus
+n|die|Dachwohnung
+n|der|Hausbewohner
+n|die|Heizkosten
+n|die|Modernisierung
+n|die|Renovierung
+n|der|Wohnraum
+n|die|Wohnungstür
+n|die|Garderobe
+n|der|Haken
+n|die|Kiste
+n|das|Werkzeug
+n|das|Kinderbett
+n|das|Elektrogerät
+n|die|Blumenvase
+n|der|Sonnenschirm
+n|die|Wäsche
+n|der|Plastikmüll
+v||reinigen
+v||sortieren
+v||bügeln
+v||packen
+v||runterfallen
+
+@b_arbeit|💼|Arbeit, Kurse & Ämter (aus den Büchern)|Работа, курсы и ведомства (из учебников)|Робота, курси й установи (з підручників)|theme=buecher
+n|der|Deutschkurs
+n|der|Kursteilnehmer
+n|der|Vorbereitungskurs
+n|der|Einbürgerungstest
+n|der|Lehrgang
+n|der|Computerkurs
+n|der|Tanzkurs
+n|die|Mittagspause
+n|der|Abteilungsleiter
+n|die|Betriebsversammlung
+n|das|Büromaterial
+n|die|Büroarbeit
+n|das|Sekretariat
+n|die|Frühschicht
+n|die|Vollzeitkraft
+n|die|Pflegefachkraft
+n|die|Zeitarbeitsfirma
+n|die|Bundesagentur für Arbeit
+n|die|Jobsuche
+n|der|Traumjob
+n|der|Traumberuf
+n|der|Dolmetscher
+n|der|Copyshop
+n|die|Konferenz
+n|der|Professor
+n|der|Reporter
+n|die|Pflicht
+n|das|Recht
+n|die|Meldebehörde
+n|das|Besuchervisum
+n|die|Einreiseerlaubnis
+n|die|Verpflichtungserklärung
+n|die|Theorieprüfung
+
+@b_schule|🎓|Schule, Studium & Bücher (aus den Büchern)|Школа, учёба и книги (из учебников)|Школа, навчання і книжки (з підручників)|theme=buecher
+n|die|Abschlussprüfung
+n|das|Lieblingsfach
+n|die|Schulzeit
+n|das|Schuljahr
+n|das|Schulsystem
+n|das|Bundesland
+n|der|Klassenlehrer
+n|das|Zwischenzeugnis
+n|die|Informatik
+n|die|Pharmazie
+n|die|Politik
+n|der|Roman
+n|der|Autor
+n|der|Titel
+
+@b_freizeit|🎉|Freizeit, Feste & Kontakt (aus den Büchern)|Досуг, праздники и общение (из учебников)|Дозвілля, свята і спілкування (з підручників)|theme=buecher
+n|die|Abschiedsfeier
+n|das|Sommerfest
+n|das|Feuerwerk
+n|der|Gastgeber
+n|der|Gutschein
+n|der|Blumenstrauß
+n|die|Rose
+n|die|Handcreme
+n|der|Teddy
+n|der|Flohmarkt
+n|die|Radtour
+n|die|Disco
+n|die|Geige
+n|der|Lieblingsfilm
+n|der|Sportverein
+n|der|Mitgliedsbeitrag
+n|das|Radfahren
+n|die|Freizeitaktivität
+n|das|Familienmitglied
+n|die|Nachricht
+n|die|Mail
+n|die|Handynummer
+n|der|Terminkalender
+n|das|Programm
+n|die|Chance
+n|die|Ahnung
+n|die|Hauptsache
+n|das|Ende
+n|die|Reihe
+n|die|Burg
+n|die|Küste
+n|der|Sturm
+n|das|Unwetter
+n|die|Goldmedaille
+
+@b_unterwegs|🚌|Unterwegs & Geld (aus den Büchern)|В пути и деньги (из учебников)|У дорозі та гроші (з підручників)|theme=buecher
+n|der|Fahrgast
+n|die|Station
+n|der|Marktplatz
+n|das|Busticket
+n|der|Autoschlüssel
+n|der|Wagen
+n|der|Autofahrer
+n|die|Radarkontrolle
+n|das|Rad
+n|die|Großstadt
+n|das|Gebäude
+n|die|Nähe
+n|die|Maschine
+n|das|Konto
+n|der|Bankangestellte
+n|das|Bargeld
+n|die|Brieftasche
+n|der|Kauf
+n|der|Dieb
+
+@b_woerter|🔗|Kleine Wörter, Adjektive & Verben (aus den Büchern)|Маленькие слова, прилагательные и глаголы (из учебников)|Маленькі слова, прикметники й дієслова (з підручників)|theme=buecher
+o||deshalb
+o||trotzdem
+o||damals
+o||vorbei
+o||herum
+o||bis zu
+o||allein
+o||kaum
+o||daran
+o||darauf
+o||davon
+o||damit
+o||Bescheid sagen
+o||zur Verfügung stehen
+a||lecker
+a||berühmt
+a||einzig
+a||feierlich
+a||folgend
+a||sogenannt
+a||speziell
+a||spannend
+a||übertrieben
+a||dunkelbraun
+a||telefonisch
+a||effektiv
+a||unwohl
+a||letzte
+v||ausschlafen
+v||übernachten
+v||ausführen
+v||beraten
+v||drucken
+v||stempeln
+v||sparen
+v||zusammenstoßen
+v||zurückgeben
+v||erledigen
+v||kriegen
+v||zerreißen
+v||wegrennen
+
+@b_grammatik|🔤|Grammatik-Wörter: Akkusativ, Plural, Nebensatz …|Грамматические слова: Akkusativ, Plural, Nebensatz…|Граматичні слова: Akkusativ, Plural, Nebensatz…|theme=buecher
+n|die|Grammatik
+n|der|Nominativ
+n|der|Akkusativ
+n|der|Dativ
+n|der|Genitiv
+n|der|Singular
+n|der|Plural
+n|der|Infinitiv
+n|das|Partizip
+n|das|Präteritum
+n|das|Perfekt
+n|der|Komparativ
+n|der|Superlativ
+n|der|Satz
+n|der|Hauptsatz
+n|der|Nebensatz
+n|die|Konjunktion
+n|die|Präposition
+n|das|Nomen
+n|das|Verb
+n|das|Adjektiv
+n|das|Subjekt
+n|das|Prädikat
+n|das|Hilfsverb
+n|der|Umlaut
+n|der|Aussagesatz
+n|die|W-Frage
+n|die|Ja/Nein-Frage
+n|das|Fragewort
+n|das|Kompositum
+n|das|Grundwort
+a||unbestimmt
+a||trennbar
+a||reflexiv
