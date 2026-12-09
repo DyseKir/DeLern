@@ -5,7 +5,7 @@
    Прогресс в общем прогрессе (синхронизируется): au_<тема> = { best, n, updatedAt } — тренировка,
    auk_<тема> = { ids: [ключи карточек], updatedAt } — выученные карточки, au__test — пробный тест.
 ══════════════════════════════════════════════════════════════ */
-const AU = { view: 'home', topic: null, tab: 'theory', ru: true, run: null, deck: null, onlyNew: false };
+const AU = { view: 'home', topic: null, tab: 'theory', ru: true, run: null, deck: null, onlyNew: false, scope: null, kopen: null };
 let AU_TIMER = null;
 
 /* ── числа ── */
@@ -58,7 +58,7 @@ const AU_SYMN = {
   lampe: ['Lampe', 'лампа', 'круг с крестом'], widerstand: ['Widerstand', 'резистор', 'прямоугольник на линии'], schalter: ['Schalter', 'выключатель', 'линия с откинутым контактом'],
   batterie: ['Batterie', 'батарея', 'длинная (+) и короткая (−) черта'], sicherung: ['Sicherung', 'предохранитель', 'прямоугольник, линия проходит насквозь'], motor: ['Motor', 'мотор', 'круг с буквой M'],
   generator: ['Generator', 'генератор', 'круг с буквой G'], voltmeter: ['Voltmeter', 'вольтметр', 'круг с буквой V'], amperemeter: ['Amperemeter', 'амперметр', 'круг с буквой A'],
-  diode: ['Diode', 'диод', 'треугольник с чертой — ток идёт по стрелке'], led: ['Leuchtdiode (LED)', 'светодиод', 'диод со стрелками наружу (светит)'], erde: ['Erdung', 'заземление', 'черты, уменьшающиеся книзу'],
+  diode: ['Diode', 'диод', 'треугольник с чертой — ток идёт по стрелке'], led: ['Leuchtdiode (LED)', 'светодиод', 'диод со стрелками наружу (светит)'], erde: ['Masse / Erdung', 'масса, заземление', 'черты, уменьшающиеся книзу (в машине масса — это кузов)'],
   kondensator: ['Kondensator', 'конденсатор', 'две параллельные пластины'],
 };
 const auSym = (k, cls = 'au-sym') => auSvg('-2 -2 84 44', AU_SYMG[k] || '', cls, AU_SYMN[k] ? AU_SYMN[k][0] : '');
@@ -211,24 +211,26 @@ const AU_GEN = {
   dreisatz(sub) {
     const t = sub != null ? sub : auR(0, 3);
     if (t === 0) {
-      const [de, ru] = auP([['m Kabel', 'м кабеля'], ['Steckdosen', 'розеток'], ['Packungen Schrauben', 'упаковок винтов'], ['Liter Farbe', 'литров краски']]);
-      const q1 = auP([2, 3, 4, 5, 6, 8, 10]), u = auP([0.5, 0.75, 1.2, 1.5, 2.5, 3, 4.5, 12]); let q2 = auR(3, 25); while (q2 === q1) q2 = auR(3, 25);
-      return T(`${q1} ${de} kosten ${auE(q1 * u)} €. Wie viel kosten ${q2} ${de}?`, `${q1} ${ru} стоят ${auE(q1 * u)} €. Сколько стоят ${q2}?`, q2 * u,
+      const [de, ru, us] = auP([['Liter Motoröl', ['литра моторного масла', 'литров моторного масла'], [6.5, 8.5, 9, 12]], ['Zündkerzen', ['свечи зажигания', 'свечей зажигания'], [4.5, 6, 8.5, 12]],
+        ['Packungen Schrauben', ['упаковки винтов', 'упаковок винтов'], [1.2, 2.5, 3, 4.5]], ['Liter Kühlmittel', ['литра охлаждающей жидкости', 'литров охлаждающей жидкости'], [3, 4.5, 6]],
+        ['Wischerblätter', ['щётки стеклоочистителя', 'щёток стеклоочистителя'], [7.5, 9, 12]], ['m Bremsleitung', ['м тормозной трубки', 'м тормозной трубки'], [1.5, 2.5, 3]]]);
+      const q1 = auP([2, 3, 4, 5, 6, 8, 10]), u = auP(us); let q2 = auR(3, 25); while (q2 === q1) q2 = auR(3, 25);
+      return T(`${q1} ${de} kosten ${auE(q1 * u)} €. Wie viel kosten ${q2} ${de}?`, `${q1} ${ru[q1 <= 4 ? 0 : 1]} стоят ${auE(q1 * u)} €. Сколько стоят ${q2}?`, q2 * u,
         ['Прямая пропорция: больше → дороже', `1 — ${auE(q1 * u)} : ${q1} = ${auE(u)} €`, `${q2} — ${auE(u)} · ${q2} = ${auE(q2 * u)} €`], { unit: '€', tol: 0.005 });
     }
     if (t === 1) {
       const w1 = auP([2, 3, 4, 6]), h1 = auP([4, 6, 8, 10, 12]), P = w1 * h1, c = []; for (let w = 2; w <= 12; w++) if (w !== w1 && P % w === 0) c.push(w);
-      const w2 = auP(c);
-      return T(`${w1} Elektriker brauchen für einen Auftrag ${h1} Stunden. Wie lange brauchen ${w2} Elektriker (gleich schnell)?`, `${w1} электрика делают заказ за ${h1} ч. Сколько часов нужно ${w2} электрикам?`, P / w2,
-        ['Обратная пропорция: больше людей → меньше часов', `1 электрик: ${h1} · ${w1} = ${P} ч`, `${w2}: ${P} : ${w2} = ${auF(P / w2)} ч`], { unit: 'h' });
+      const w2 = auP(c), mru = n => n <= 4 ? 'механика' : 'механиков';
+      return T(`${w1} Mechaniker brauchen für eine Reparatur ${h1} Stunden. Wie lange brauchen ${w2} Mechaniker (gleich schnell)?`, `${w1} ${mru(w1)} делают ремонт за ${h1} ч. Сколько часов нужно ${w2} механикам?`, P / w2,
+        ['Обратная пропорция: больше людей → меньше часов', `1 механик: ${h1} · ${w1} = ${P} ч`, `${w2}: ${P} : ${w2} = ${auF(P / w2)} ч`], { unit: 'h' });
     }
     if (t === 2) {
       const l = auP([5, 6, 7, 8]), km = auP([50, 150, 200, 250, 300, 350, 400]), a = l * km / 100;
       return T(`Ein Firmenwagen verbraucht ${l} Liter auf 100 km. Wie viel Liter braucht er für ${km} km?`, `Служебная машина тратит ${l} л на 100 км. Сколько литров нужно на ${km} км?`, a,
         ['Прямая пропорция: больше км → больше литров', `1 км — ${l} : 100 = ${auF(l / 100)} л`, `${km} км — ${auF(l / 100)} · ${km} = ${auF(a)} л`], { unit: 'l' });
     }
-    const [de, ru, k] = auP([['Kabellänge und Preis', 'длина кабеля и цена', 'p'], ['Anzahl der Arbeiter und Arbeitszeit', 'число рабочих и время работы', 'a'], ['Geschwindigkeit und Fahrzeit', 'скорость и время в пути', 'a'],
-      ['Liter Benzin und gefahrene Kilometer', 'литры бензина и километры', 'p'], ['Anzahl der Maschinen und Produktionszeit', 'число станков и время производства', 'a'], ['Arbeitsstunden und Lohn', 'часы работы и зарплата', 'p']]);
+    const [de, ru, k] = auP([['Liter Motoröl und Preis', 'литры моторного масла и цена', 'p'], ['Anzahl der Mechaniker und Reparaturzeit', 'число механиков и время ремонта', 'a'], ['Geschwindigkeit und Fahrzeit', 'скорость и время в пути', 'a'],
+      ['Liter Benzin und gefahrene Kilometer', 'литры бензина и километры', 'p'], ['Anzahl der Hebebühnen und Wartezeit der Kunden', 'число подъёмников и время ожидания клиентов', 'a'], ['Arbeitsstunden und Rechnungsbetrag', 'часы работы и сумма счёта', 'p']]);
     const P = 'proportional (je mehr, desto mehr)', A = 'antiproportional (je mehr, desto weniger)';
     return MC(`Wie hängen diese Größen zusammen: ${de}?`, `Как связаны величины: ${ru}?`, k === 'p' ? P : A, [k === 'p' ? A : P],
       [k === 'p' ? 'Если первого становится больше — второго тоже больше → прямая пропорция' : 'Если первого становится больше — второго становится меньше → обратная пропорция']);
@@ -266,42 +268,48 @@ const AU_GEN = {
   geometrie(sub) {
     const t = sub != null ? sub : auR(0, 5);
     if (t === 0 || t === 1) {
-      const a = auP([3, 4, 5, 6, 8, 2.5, 3.5, 4.5]), b = auP([2, 3, 4, 5, 6]);
-      if (t === 0) return T(`Ein Raum ist ${auF(a)} m lang und ${b} m breit. Wie groß ist die Fläche?`, `Комната ${auF(a)} м в длину и ${b} м в ширину. Какая площадь?`, a * b, [`A = a · b = ${auF(a)} · ${b}`, `= ${auF(a * b)} m²`], { unit: 'm²' });
-      return T(`Ein Raum ist ${auF(a)} m lang und ${b} m breit. Wie viel Meter Fußleiste braucht man ringsum (Umfang)?`, `Комната ${auF(a)} × ${b} м. Сколько метров плинтуса нужно по периметру?`, 2 * (a + b),
-        [`U = 2 · (a + b) = 2 · (${auF(a)} + ${b})`, `= 2 · ${auF(a + b)} = ${auF(2 * (a + b))} m`], { unit: 'm' });
+      const big = Math.random() < 0.5, a = big ? auP([12, 15, 18, 20, 24]) : auP([4.5, 5, 5.5, 6]), b = big ? auP([8, 10, 12, 15]) : auP([2.5, 3]);
+      const [de, ru] = big ? ['Eine Werkstatthalle', 'Цех мастерской'] : ['Ein Stellplatz', 'Место стоянки'];
+      if (t === 0) return T(`${de} ist ${auF(a)} m lang und ${auF(b)} m breit. Wie groß ist die Fläche?`, `${ru}: ${auF(a)} м в длину и ${auF(b)} м в ширину. Какая площадь?`, a * b, [`A = a · b = ${auF(a)} · ${auF(b)}`, `= ${auF(a * b)} m²`], { unit: 'm²' });
+      return T(`${de} ist ${auF(a)} m lang und ${auF(b)} m breit. Wie viel Meter Bodenmarkierung braucht man ringsum (Umfang)?`, `${ru}: ${auF(a)} × ${auF(b)} м. Сколько метров разметки на полу нужно по периметру?`, 2 * (a + b),
+        [`U = 2 · (a + b) = 2 · (${auF(a)} + ${auF(b)})`, `= 2 · ${auF(a + b)} = ${auF(2 * (a + b))} m`], { unit: 'm' });
     }
     if (t === 2) { const g = auP([4, 6, 8, 10, 12]), h = auP([3, 4, 5, 6, 7, 9]);
       return T(`Ein Dreieck hat die Grundseite ${g} cm und die Höhe ${h} cm. Wie groß ist die Fläche?`, `Треугольник: основание ${g} см, высота ${h} см. Какая площадь?`, g * h / 2, [`A = g · h / 2 = ${g} · ${h} / 2`, `= ${g * h} / 2 = ${auF(g * h / 2)} cm²`], { unit: 'cm²' }); }
-    if (t === 3) { const d = auP([2, 4, 10, 20]), A = auRound(3.14 * d * d / 4);
-      return T(`Berechnen Sie den Querschnitt eines Drahtes mit d = ${d} mm (π ≈ 3,14).`, `Вычислите сечение провода диаметром ${d} мм (π ≈ 3,14).`, A,
+    if (t === 3) {
+      if (Math.random() < 0.5) { const d = auP([4, 6, 8, 10]), A = auRound(3.14 * d * d / 4);
+        return T(`Ein Kolben hat einen Durchmesser von ${d} cm. Wie groß ist die Kolbenfläche (π ≈ 3,14)?`, `Диаметр поршня ${d} см. Какая площадь поршня (π ≈ 3,14)?`, A,
+          [`A = π · d² / 4 = 3,14 · ${d} · ${d} / 4`, `= 3,14 · ${d * d} / 4 = 3,14 · ${auF(d * d / 4)}`, `= ${auF(A)} cm²`], { unit: 'cm²', tol: 0.011 }); }
+      const d = auP([1, 2, 4, 6]), A = auRound(3.14 * d * d / 4);
+      return T(`Berechnen Sie den Querschnitt eines Kupferdrahtes mit d = ${d} mm (π ≈ 3,14).`, `Вычислите сечение медного провода диаметром ${d} мм (π ≈ 3,14).`, A,
         [`A = π · d² / 4 = 3,14 · ${d} · ${d} / 4`, `= 3,14 · ${d * d} / 4 = 3,14 · ${auF(d * d / 4)}`, `= ${auF(A)} mm²`], { unit: 'mm²', tol: 0.011 }); }
-    if (t === 4) { const a = auP([2, 1.5, 3, 4]), b = auP([1, 2, 0.5]), c = auP([0.5, 1, 1.5]), V = auRound(a * b * c);
-      return T(`Ein Behälter ist ${auF(a)} m lang, ${auF(b)} m breit und ${auF(c)} m hoch. Wie viel Liter passen hinein?`, `Ёмкость ${auF(a)} × ${auF(b)} × ${auF(c)} м. Сколько литров в неё помещается?`, V * 1000,
+    if (t === 4) { const a = auP([0.5, 0.6, 0.8, 1]), b = auP([0.4, 0.5]), c = auP([0.2, 0.25, 0.3]), V = auRound(a * b * c);
+      return T(`Eine Ölauffangwanne ist ${auF(a)} m lang, ${auF(b)} m breit und ${auF(c)} m hoch. Wie viel Liter passen hinein?`, `Поддон для слива масла ${auF(a)} × ${auF(b)} × ${auF(c)} м. Сколько литров в него помещается?`, auRound(V * 1000),
         [`V = a · b · c = ${auF(a)} · ${auF(b)} · ${auF(c)} = ${auF(V)} m³`, `1 m³ = 1000 l → ${auF(V)} · 1000 = ${auF(V * 1000)} l`], { unit: 'l' }); }
-    const [a, h] = auP([[4, 2.5], [5, 2], [6, 2.5], [8, 2.5], [5, 2.5], [4, 2]]), A = a * h;
-    return T(`Eine Wand ist ${a} m breit und ${auF(h)} m hoch. 1 Liter Farbe reicht für 5 m². Wie viel Liter braucht man?`, `Стена ${a} м шириной и ${auF(h)} м высотой. 1 литра краски хватает на 5 м². Сколько литров нужно?`, A / 5,
-      [`Площадь стены: ${a} · ${auF(h)} = ${auF(A)} m²`, `${auF(A)} : 5 = ${auF(A / 5)} l`], { unit: 'l' });
+    const [a, h] = auP([[5, 4], [6, 5], [8, 5], [10, 4], [6, 4.5], [7, 5]]), A = a * h;
+    return T(`Der Boden einer Waschbox ist ${a} m lang und ${auF(h)} m breit. 1 Liter Bodenbeschichtung reicht für 5 m². Wie viel Liter braucht man?`, `Пол моечного бокса ${a} м в длину и ${auF(h)} м в ширину. 1 литра покрытия хватает на 5 м². Сколько литров нужно?`, A / 5,
+      [`Площадь пола: ${a} · ${auF(h)} = ${auF(A)} m²`, `${auF(A)} : 5 = ${auF(A / 5)} l`], { unit: 'l' });
   },
 
   text(sub) {
     const t = sub != null ? sub : auR(0, 3);
     if (t === 0) {
-      const pool = auShuffle([['Steckdosen', [2.4, 3.2, 4.5, 2.8], [4, 15]], ['Schalter', [3.5, 4.2, 5.9], [3, 10]], ['Abzweigdosen', [1.2, 0.8, 1.5], [5, 20]], ['Rollen Kabel', [45, 39, 52], [1, 3]], ['LED-Lampen', [6.5, 4.9, 8], [2, 10]]]).slice(0, auR(2, 3));
+      const pool = auShuffle([['Zündkerzen', [4.5, 6.2, 8.9], [4, 8]], ['Ölfilter', [7.5, 9.8, 12.4], [2, 10]], ['Liter Motoröl', [6.5, 8.4, 9.9], [4, 20]], ['Sätze Bremsbeläge', [35, 42, 49.9], [2, 4]],
+        ['Glühlampen H7', [4.9, 6.5, 8], [2, 10]], ['Wischerblätter', [9.5, 12.9, 15], [2, 6]]]).slice(0, auR(2, 3));
       const it = pool.map(([de, ps, [lo, hi]]) => ({ de, p: auP(ps), n: auR(lo, hi) })), sum = auRound(it.reduce((s, i) => s + i.n * i.p, 0));
       const list = it.map(i => `${i.n} ${i.de} à ${auE(i.p)} €`);
-      return T(`Ein Elektriker kauft ${list.slice(0, -1).join(', ')} und ${list[list.length - 1]}. Wie viel kostet das insgesamt?`, 'Электрик покупает материал по списку. Сколько всё стоит вместе? (à — «по … за штуку»)', sum,
+      return T(`Eine Werkstatt bestellt ${list.slice(0, -1).join(', ')} und ${list[list.length - 1]}. Wie viel kostet das insgesamt?`, 'Мастерская заказывает запчасти по списку. Сколько всё стоит вместе? (à — «по … за штуку»)', sum,
         [...it.map(i => `${i.n} · ${auE(i.p)} = ${auE(i.n * i.p)} €`), `Всего: ${it.map(i => auE(i.n * i.p)).join(' + ')} = ${auE(sum)} €`], { unit: '€', tol: 0.005 });
     }
-    if (t === 1) { const h = auP([2, 3, 4, 5, 6, 8]), r = auP([38, 42, 45, 48, 55]), an = auP([20, 25, 30, 35]);
-      return T(`Ein Monteur arbeitet ${h} Stunden. Der Stundenlohn beträgt ${r} €, dazu kommen ${an} € Anfahrt. Wie hoch ist die Rechnung?`, `Монтажник работает ${h} ч по ${r} € в час, плюс ${an} € за выезд. Какая сумма счёта?`, h * r + an,
-        [`Работа: ${h} · ${r} = ${h * r} €`, `+ выезд: ${h * r} + ${an} = ${h * r + an} €`], { unit: '€' }); }
-    if (t === 2) { const L = auP([50, 100]), per = auP([12, 15, 18, 22, 35]), n = Math.floor(L / per);
-      return T(`Eine Kabelrolle hat ${L} m. Für ein Zimmer braucht man ${per} m. Für wie viele Zimmer reicht die Rolle?`, `В бухте ${L} м кабеля. На одну комнату нужно ${per} м. На сколько комнат хватит бухты?`, n,
-        [`${L} : ${per} ≈ ${auF(Math.floor(L / per * 100) / 100)}`, `Нужны только целые комнаты → ${n}`], { unit: 'Zimmer' }); }
-    const x = auP([12.5, 18, 22.5, 15.5, 24]), rest = auRound(100 - 3 * x);
-    return T(`Von einer 100-m-Kabelrolle werden dreimal je ${auF(x)} m abgeschnitten. Wie viel Meter bleiben übrig?`, `От бухты 100 м трижды отрезают по ${auF(x)} м. Сколько метров остаётся?`, rest,
-      [`Отрезали: 3 · ${auF(x)} = ${auF(3 * x)} m`, `Осталось: 100 − ${auF(3 * x)} = ${auF(rest)} m`], { unit: 'm' });
+    if (t === 1) { const h = auP([1, 2, 3, 4, 5, 6]), r = auP([65, 75, 80, 85, 95]), m = auP([24, 38, 45, 64, 80]);
+      return T(`Ein Mechatroniker arbeitet ${h} Stunden an einem Auto. Der Stundensatz beträgt ${r} €, dazu kommen ${m} € Material. Wie hoch ist die Rechnung?`, `Мехатроник работает над машиной ${h} ч по ${r} € в час, плюс ${m} € за материал. Какая сумма счёта?`, h * r + m,
+        [`Работа: ${h} · ${r} = ${h * r} €`, `+ материал: ${h * r} + ${m} = ${h * r + m} €`], { unit: '€' }); }
+    if (t === 2) { const L = auP([60, 200]), per = auP([4, 4.5, 5.5, 6.5, 7]), n = Math.floor(L / per + 1e-9);
+      return T(`Ein Ölfass enthält ${L} Liter. Für einen Ölwechsel braucht man ${auF(per)} Liter. Für wie viele Ölwechsel reicht das Fass?`, `В бочке ${L} л масла. На одну замену масла нужно ${auF(per)} л. На сколько замен хватит бочки?`, n,
+        [`${L} : ${auF(per)} ≈ ${auF(Math.floor(L / per * 100) / 100)}`, `Нужны только целые замены → ${n}`], { unit: 'Ölwechsel' }); }
+    const x = auP([4.5, 5.5, 6.5, 7.5, 8.5]), rest = auRound(60 - 3 * x);
+    return T(`Aus einem 60-Liter-Fass Motoröl werden dreimal je ${auF(x)} Liter abgefüllt. Wie viel Liter bleiben übrig?`, `Из бочки на 60 л масла трижды наливают по ${auF(x)} л. Сколько литров остаётся?`, rest,
+      [`Налили: 3 · ${auF(x)} = ${auF(3 * x)} l`, `Осталось: 60 − ${auF(3 * x)} = ${auF(rest)} l`], { unit: 'l' });
   },
 
   diagramme(sub) {
@@ -339,10 +347,12 @@ const AU_GEN = {
     if (t === 0) return MC(`Welche Einheit hat ${g[0]}?`, `Какая единица у величины «${g[1]}»?`, g[3], oth.map(x => x[3]), [`${g[0]} (${g[1]}) — ${g[2]}, единица ${g[3]}`]);
     if (t === 1) return MC(`Welches Formelzeichen hat ${g[0]}?`, `Какой буквой обозначают «${g[1]}»?`, g[2], oth.map(x => x[2]), [`${g[0]} (${g[1]}) — буква ${g[2]}`]);
     if (t === 2) return MC(`Was wird in ${g[3]} gemessen?`, `Что измеряется в ${g[3]}?`, g[0], oth.map(x => x[0]), [`${g[3]} — единица величины «${g[1]}» (${g[0]})`]);
-    const [q, qr, r, ...w] = auP([['Wie wird ein Spannungsmessgerät (Voltmeter) angeschlossen?', 'Как подключают вольтметр?', 'parallel zum Verbraucher', 'in Reihe zum Verbraucher', 'nur an die Sicherung', 'an die Erde'],
-      ['Wie wird ein Strommessgerät (Amperemeter) angeschlossen?', 'Как подключают амперметр?', 'in Reihe (in den Stromkreis)', 'parallel zum Verbraucher', 'an die Erde', 'an den Schalter'],
-      ['Welche Spannung hat eine normale Steckdose in Deutschland?', 'Какое напряжение у обычной розетки в Германии?', '230 V', '110 V', '12 V', '400 V'],
-      ['Welche Spannung hat das Bordnetz eines Autos?', 'Какое напряжение в бортовой сети автомобиля?', '12 V', '230 V', '1,5 V', '400 V']]);
+    const [q, qr, r, ...w] = auP([['Wie wird ein Spannungsmessgerät (Voltmeter) angeschlossen?', 'Как подключают вольтметр?', 'parallel zum Verbraucher', 'in Reihe zum Verbraucher', 'nur an die Sicherung', 'nur an die Masse'],
+      ['Wie wird ein Strommessgerät (Amperemeter) angeschlossen?', 'Как подключают амперметр?', 'in Reihe (in den Stromkreis)', 'parallel zum Verbraucher', 'nur an die Masse', 'an den Schalter'],
+      ['Welche Spannung hat das Bordnetz eines Pkw?', 'Какое напряжение в бортовой сети легковой машины?', '12 V', '230 V', '1,5 V', '400 V'],
+      ['Welche Spannung hat das Bordnetz eines Lkw?', 'Какое напряжение в бортовой сети грузовика?', '24 V', '6 V', '230 V', '1,5 V'],
+      ['Welche Spannung misst man an der Batterie bei laufendem Motor (Ladespannung)?', 'Какое напряжение на батарее при работающем двигателе (напряжение зарядки)?', 'etwa 14 V', 'etwa 9 V', 'etwa 24 V', 'etwa 230 V'],
+      ['Welche Spannung hat die Hochvoltbatterie eines Elektroautos ungefähr?', 'Какое примерно напряжение у высоковольтной батареи электромобиля?', '400–800 V', '12 V', '24 V', '5 V']]);
     return MC(q, qr, r, w, [`Правильно: ${r}`]);
   },
 
@@ -351,24 +361,31 @@ const AU_GEN = {
     if (t === 3) { const [U, k] = auP([[9, 3], [12, 4], [10, 2], [5, 1], [12, 3], [10, 5], [6, 2]]);
       return T(`An ${U} V liegt ein Widerstand von ${k} kΩ. Wie groß ist der Strom in mA?`, `Резистор ${k} кОм подключён к ${U} В. Какой ток в миллиамперах?`, U / k,
         [`R = ${k} kΩ = ${k * 1000} Ω`, `I = U / R = ${U} / ${k * 1000} = ${auF(U / (k * 1000))} A`, `= ${auF(U / k)} mA  (трюк: V / kΩ = mA)`], { unit: 'mA' }); }
-    let R, I, U; do { R = auP([2, 4, 5, 6, 10, 12, 20, 23, 46, 50, 100]); I = auP([0.5, 1, 2, 3, 4, 5, 10]); U = auRound(R * I); } while (U > 1000);
-    if (t === 0) return T(`Ein Verbraucher mit ${R} Ω liegt an ${auF(U)} V. Wie groß ist der Strom?`, `Потребитель ${R} Ом подключён к ${auF(U)} В. Какой ток?`, I, [`Дано: U = ${auF(U)} V, R = ${R} Ω. Найти: I`, `I = U / R = ${auF(U)} / ${R}`, `= ${auF(I)} A`], { unit: 'A' });
+    if (t === 0) { const U = auP([12, 12, 24]), R = U === 12 ? auP([1, 2, 3, 4, 6, 8, 12, 24]) : auP([2, 3, 4, 6, 8, 12, 16, 48]), I = U / R;
+      const [de, ru, v] = auP([['Eine Sitzheizung', 'Подогрев сиденья', 'подключён'], ['Ein Lüftermotor', 'Мотор вентилятора', 'подключён'], ['Eine Magnetspule', 'Катушка клапана', 'подключена'], ['Ein Heizelement', 'Нагревательный элемент', 'подключён']]);
+      return T(`${de} mit ${R} Ω liegt im ${U === 24 ? 'Lkw' : 'Pkw'}-Bordnetz an ${U} V. Wie groß ist der Strom?`, `${ru} ${R} Ом ${v} к бортовой сети ${U} В (${U === 24 ? 'грузовик' : 'легковая машина'}). Какой ток?`, I,
+        [`Дано: U = ${U} V, R = ${R} Ω. Найти: I`, `I = U / R = ${U} / ${R}`, `= ${auF(I)} A`], { unit: 'A' }); }
+    let R, I, U; do { R = auP([2, 3, 4, 5, 6, 8, 10, 12, 20, 24, 50, 100]); I = auP([0.5, 1, 1.5, 2, 3, 4, 5, 10]); U = auRound(R * I); } while (U > 60);
     if (t === 1) return T(`Durch einen Widerstand von ${R} Ω fließt ein Strom von ${auF(I)} A. Welche Spannung liegt an?`, `Через резистор ${R} Ом течёт ток ${auF(I)} А. Какое напряжение?`, U, [`U = R · I = ${R} · ${auF(I)}`, `= ${auF(U)} V`], { unit: 'V' });
     return T(`An ${auF(U)} V fließt ein Strom von ${auF(I)} A. Wie groß ist der Widerstand?`, `При ${auF(U)} В течёт ток ${auF(I)} А. Какое сопротивление?`, R, [`R = U / I = ${auF(U)} / ${auF(I)}`, `= ${R} Ω`], { unit: 'Ω' });
   },
 
   leistung(sub) {
     const t = sub != null ? sub : auR(0, 3);
-    if (t === 0) { const [art, de, ru, P] = auP([['Ein', 'Wasserkocher', 'Чайник', 2300], ['Ein', 'Föhn', 'Фен', 1150], ['Ein', 'Toaster', 'Тостер', 920], ['Ein', 'Heizlüfter', 'Тепловентилятор', 2070],
-      ['Ein', 'Staubsauger', 'Пылесос', 1610], ['Ein', 'Bügeleisen', 'Утюг', 1380], ['Eine', 'Lampe', 'Лампа', 46], ['Ein', 'Fernseher', 'Телевизор', 115]]);
-      return T(`${art} ${de} hat eine Leistung von ${P} W und läuft an 230 V. Welcher Strom fließt?`, `${ru} мощностью ${P} Вт работает от 230 В. Какой ток?`, P / 230, [`I = P / U = ${P} / 230`, `= ${auF(P / 230)} A`], { unit: 'A' }); }
-    if (t === 1) { const U = auP([12, 24, 230]), I = U === 230 ? auP([2, 4, 5, 10]) : auP([0.5, 2, 3, 4, 5, 10]);
-      return T(`Ein Gerät nimmt bei ${U} V einen Strom von ${auF(I)} A auf. Wie groß ist die Leistung?`, `Прибор при ${U} В потребляет ${auF(I)} А. Какая мощность?`, U * I, [`P = U · I = ${U} · ${auF(I)}`, `= ${auF(U * I)} W`], { unit: 'W' }); }
-    if (t === 2) { const I = auP([6, 10, 13, 16, 20]);
-      return T(`Eine Leitung ist mit ${I} A abgesichert (230 V). Welche Leistung darf höchstens angeschlossen werden?`, `Линия защищена предохранителем ${I} А (230 В). Какую максимальную мощность можно подключить?`, 230 * I,
-        [`P = U · I = 230 · ${I}`, `= ${230 * I} W`], { unit: 'W' }); }
-    const P = auP([1.15, 2.3, 3.45, 0.92]);
-    return T(`Ein Gerät hat ${auF(P)} kW und läuft an 230 V. Wie groß ist der Strom?`, `Прибор ${auF(P)} кВт работает от 230 В. Какой ток?`, P * 1000 / 230, [`${auF(P)} kW = ${auF(P * 1000)} W`, `I = P / U = ${auF(P * 1000)} / 230 = ${auF(P * 1000 / 230)} A`], { unit: 'A' });
+    if (t === 0) { const [art, de, ru, P] = auP([['Ein', 'Kühlerlüfter', 'Вентилятор радиатора', 300], ['Eine', 'Heckscheibenheizung', 'Обогрев заднего стекла', 180], ['Eine', 'Sitzheizung', 'Подогрев сиденья', 96],
+      ['Ein', 'Gebläsemotor', 'Мотор вентилятора салона', 240], ['Eine', 'Kraftstoffpumpe', 'Топливный насос', 120], ['Ein', 'Signalhorn', 'Звуковой сигнал', 48], ['Ein', 'Scheibenwischermotor', 'Мотор дворников', 60]]);
+      return T(`${art} ${de} hat eine Leistung von ${P} W und läuft an 12 V. Welcher Strom fließt?`, `${ru} мощностью ${P} Вт работает от 12 В. Какой ток?`, P / 12, [`I = P / U = ${P} / 12`, `= ${auF(P / 12)} A`], { unit: 'A' }); }
+    if (t === 1) { const U = auP([12, 12, 24, 48]), I = auP([0.5, 2, 3, 4, 5, 10]);
+      return T(`Ein Verbraucher nimmt bei ${U} V einen Strom von ${auF(I)} A auf. Wie groß ist die Leistung?`, `Потребитель при ${U} В берёт ${auF(I)} А. Какая мощность?`, U * I, [`P = U · I = ${U} · ${auF(I)}`, `= ${auF(U * I)} W`], { unit: 'W' }); }
+    if (t === 2) { const I = auP([5, 7.5, 10, 15, 20, 25, 30, 40]), U = Math.random() < 0.25 ? 24 : 12;
+      return T(`Ein Stromkreis im Bordnetz (${U} V) ist mit ${auF(I)} A abgesichert. Welche Leistung darf höchstens angeschlossen werden?`, `Цепь в бортовой сети (${U} В) защищена предохранителем ${auF(I)} А. Какую максимальную мощность можно подключить?`, U * I,
+        [`P = U · I = ${U} · ${auF(I)}`, `= ${auF(U * I)} W`], { unit: 'W' }); }
+    if (Math.random() < 0.5) { const P = auP([0.6, 1.2, 1.5, 1.8, 2.4]);
+      return T(`Ein Anlasser hat ${auF(P)} kW und läuft an 12 V. Wie groß ist der Strom?`, `Стартер мощностью ${auF(P)} кВт работает от 12 В. Какой ток?`, auRound(P * 1000 / 12),
+        [`${auF(P)} kW = ${auF(P * 1000)} W`, `I = P / U = ${auF(P * 1000)} / 12 = ${auF(P * 1000 / 12)} A`], { unit: 'A' }); }
+    const P = auP([20, 40, 60, 80]), U = auP([400, 800]);
+    return T(`Der Elektromotor eines E-Autos nimmt ${P} kW aus der ${U}-V-Batterie auf. Wie groß ist der Strom?`, `Электромотор электромобиля берёт ${P} кВт от батареи ${U} В. Какой ток?`, P * 1000 / U,
+      [`${P} kW = ${P * 1000} W`, `I = P / U = ${P * 1000} / ${U} = ${auF(P * 1000 / U)} A`], { unit: 'A' });
   },
 
   schaltzeichen(sub) {
@@ -394,7 +411,8 @@ const AU_GEN = {
     const [q, qr, r, ...w] = auP([['Welche Größe ist in einer Reihenschaltung überall gleich?', 'Что одинаково везде при последовательном соединении?', 'die Stromstärke', 'die Spannung', 'der Widerstand', 'die Leistung'],
       ['Welche Größe ist in einer Parallelschaltung an allen Zweigen gleich?', 'Что одинаково на всех ветках при параллельном соединении?', 'die Spannung', 'die Stromstärke', 'der Widerstand', 'die Leistung'],
       ['In einer Reihenschaltung brennt eine Lampe durch. Was passiert?', 'В последовательной цепи перегорела одна лампа. Что будет?', 'Alle Lampen gehen aus.', 'Nur diese Lampe geht aus.', 'Die anderen leuchten heller.', 'Nichts passiert.'],
-      ['Wie sind die Steckdosen in einer Wohnung geschaltet?', 'Как подключены розетки в квартире?', 'parallel', 'in Reihe', 'gar nicht', 'abwechselnd'],
+      ['Wie sind die Verbraucher im Bordnetz eines Autos geschaltet?', 'Как подключены потребители в бортовой сети машины?', 'parallel', 'in Reihe', 'gar nicht', 'abwechselnd'],
+      ['Ein Scheinwerfer fällt aus, der andere leuchtet normal weiter. Wie sind die Scheinwerfer geschaltet?', 'Одна фара погасла, другая светит как прежде. Как подключены фары?', 'parallel', 'in Reihe', 'gar nicht verbunden', 'abwechselnd'],
       ['Der Schalter ist offen. Leuchtet die Lampe?', 'Выключатель разомкнут. Горит ли лампа?', 'Nein, der Stromkreis ist unterbrochen.', 'Ja, aber schwächer.', 'Ja, normal.', 'Nur bei Wechselstrom.'],
       ['Der Gesamtwiderstand einer Parallelschaltung ist …', 'Общее сопротивление параллельной цепи …', 'kleiner als der kleinste Einzelwiderstand', 'größer als der größte Einzelwiderstand', 'genau die Summe', 'immer 0 Ω']]);
     return MC(q, qr, r, w, [`Правильно: ${r}`]);
@@ -448,26 +466,36 @@ const AU_GEN = {
 
   arbeit(sub) {
     const t = sub != null ? sub : auR(0, 3);
-    if (t === 0) { const P = auP([0.5, 1, 1.5, 2, 2.5, 3]), h = auP([2, 3, 4, 5, 6, 8]);
-      return T(`Ein Gerät mit ${auF(P)} kW läuft ${h} Stunden. Wie viel Energie verbraucht es?`, `Прибор ${auF(P)} кВт работает ${h} ч. Сколько энергии он тратит?`, P * h, [`W = P · t = ${auF(P)} kW · ${h} h`, `= ${auF(P * h)} kWh`], { unit: 'kWh' }); }
-    if (t === 1) { const P = auP([1, 2, 2.5, 3]), h = auP([2, 3, 4, 5, 6]), pr = auP([0.3, 0.35, 0.4]), W = P * h;
-      return T(`Ein Heizlüfter (${auF(P)} kW) läuft ${h} Stunden. 1 kWh kostet ${auE(pr)} €. Wie hoch sind die Kosten?`, `Обогреватель ${auF(P)} кВт работает ${h} ч. 1 кВт·ч стоит ${auE(pr)} €. Сколько это стоит?`, auRound(W * pr),
-        [`W = ${auF(P)} · ${h} = ${auF(W)} kWh`, `Kosten = ${auF(W)} · ${auE(pr)} = ${auE(W * pr)} €`], { unit: '€', tol: 0.005 }); }
-    if (t === 2) { const P = auP([10, 20, 50, 60, 100]), h = auP([2, 4, 5, 6]), d = auP([10, 30]), W = P * h * d / 1000;
-      return T(`Eine ${P}-W-Lampe brennt täglich ${h} Stunden, ${d} Tage lang. Wie viele kWh verbraucht sie?`, `Лампа ${P} Вт горит ${h} ч в день, ${d} дней. Сколько кВт·ч она потребляет?`, W,
+    if (t === 0) { const k = auR(0, 2);
+      if (k === 0) { let P, h; do { P = auP([3.7, 7.4, 11, 22]); h = auP([2, 3, 4, 5, 6, 8]); } while (P * h > 80);
+        return T(`Ein E-Auto lädt ${h} Stunden mit ${auF(P)} kW. Wie viel Energie wird geladen?`, `Электромобиль заряжается ${h} ч с мощностью ${auF(P)} кВт. Сколько энергии он получит?`, auRound(P * h),
+          [`W = P · t = ${auF(P)} kW · ${h} h`, `= ${auF(P * h)} kWh`], { unit: 'kWh' }); }
+      if (k === 1) { const P = auP([1.5, 2.2, 3]), h = auP([2, 3, 4, 5, 6]);
+        return T(`Ein Druckluftkompressor mit ${auF(P)} kW läuft ${h} Stunden. Wie viel Energie verbraucht er?`, `Компрессор ${auF(P)} кВт работает ${h} ч. Сколько энергии он тратит?`, auRound(P * h),
+          [`W = P · t = ${auF(P)} kW · ${h} h`, `= ${auF(P * h)} kWh`], { unit: 'kWh' }); }
+      const Q = auP([44, 60, 70, 80, 95]);
+      return T(`Eine Starterbatterie hat 12 V und ${Q} Ah. Wie viel Energie (in kWh) speichert sie?`, `Стартерная батарея 12 В, ${Q} А·ч. Сколько энергии (в кВт·ч) она хранит?`, auRound(12 * Q / 1000),
+        [`W = U · Q = 12 V · ${Q} Ah = ${12 * Q} Wh`, `${12 * Q} Wh : 1000 = ${auF(12 * Q / 1000)} kWh`], { unit: 'kWh' }); }
+    if (t === 1) { let P, h; do { P = auP([11, 22]); h = auP([2, 3, 4, 5, 6, 7]); } while (P * h > 80);
+      const pr = auP([0.3, 0.35, 0.4, 0.45]), W = P * h;
+      return T(`Ein E-Auto lädt ${h} Stunden an einer ${P}-kW-Wallbox. 1 kWh kostet ${auE(pr)} €. Wie hoch sind die Ladekosten?`, `Электромобиль заряжается ${h} ч от Wallbox ${P} кВт. 1 кВт·ч стоит ${auE(pr)} €. Сколько стоит зарядка?`, auRound(W * pr),
+        [`W = ${P} · ${h} = ${W} kWh`, `Kosten = ${W} · ${auE(pr)} = ${auE(W * pr)} €`], { unit: '€', tol: 0.005 }); }
+    if (t === 2) { const P = auP([50, 100, 150, 200]), h = auP([8, 10, 12]), d = auP([20, 30]), W = P * h * d / 1000;
+      return T(`Eine LED-Hallenleuchte mit ${P} W brennt in der Werkstatt täglich ${h} Stunden, ${d} Tage lang. Wie viele kWh verbraucht sie?`, `Светодиодный светильник ${P} Вт горит в мастерской ${h} ч в день, ${d} дней. Сколько кВт·ч он потребляет?`, W,
         [`${P} W · ${h} h · ${d} = ${P * h * d} Wh`, `${P * h * d} Wh : 1000 = ${auF(W)} kWh`], { unit: 'kWh' }); }
-    const P = auP([1000, 1500, 2000, 2400]), m = auP([15, 30, 45]), W = P / 1000 * m / 60;
-    return T(`Ein ${P}-W-Gerät läuft ${m} Minuten. Wie viele kWh verbraucht es?`, `Прибор ${P} Вт работает ${m} минут. Сколько кВт·ч он тратит?`, auRound(W),
+    const P = auP([1500, 2000, 2200, 3000]), m = auP([15, 30, 45]), W = P / 1000 * m / 60;
+    return T(`Ein Hochdruckreiniger mit ${P} W läuft ${m} Minuten. Wie viele kWh verbraucht er?`, `Мойка высокого давления ${P} Вт работает ${m} минут. Сколько кВт·ч она тратит?`, auRound(W),
       [`${P} W = ${auF(P / 1000)} kW,  ${m} min = ${auF(m / 60)} h`, `W = ${auF(P / 1000)} · ${auF(m / 60)} = ${auF(W)} kWh`], { unit: 'kWh' });
   },
 
   acdc(sub) {
-    const [q, qr, r, ...w] = auP([['Was liefert eine Batterie?', 'Что даёт батарейка?', 'Gleichstrom', 'Wechselstrom', 'Drehstrom', 'gar keinen Strom'],
+    const [q, qr, r, ...w] = auP([['Was liefert eine Autobatterie?', 'Что даёт автомобильная батарея?', 'Gleichstrom', 'Wechselstrom', 'Drehstrom', 'gar keinen Strom'],
       ['Welche Frequenz hat das Stromnetz in Deutschland?', 'Какая частота электросети в Германии?', '50 Hz', '60 Hz', '230 Hz', '12 Hz'],
-      ['Welche Spannung hat eine Haushaltssteckdose?', 'Какое напряжение в бытовой розетке?', '230 V Wechselspannung', '230 V Gleichspannung', '12 V Wechselspannung', '400 V Gleichspannung'],
+      ['Welche Stromart erzeugt die Lichtmaschine (Generator) in ihren Wicklungen?', 'Какой ток вырабатывает генератор в своих обмотках?', 'Wechselstrom (Drehstrom)', 'Gleichstrom', 'Batteriestrom', 'gar keinen Strom'],
+      ['Was macht der Gleichrichter in der Lichtmaschine?', 'Что делает выпрямитель в генераторе?', 'Er wandelt Wechselstrom in Gleichstrom um.', 'Er wandelt Gleichstrom in Wechselstrom um.', 'Er erhöht die Frequenz.', 'Er speichert Strom.'],
+      ['Was macht der Wechselrichter (Inverter) im Elektroauto?', 'Что делает инвертор в электромобиле?', 'Er wandelt Gleichstrom der Batterie in Wechselstrom für den Motor um.', 'Er wandelt Wechselstrom in Gleichstrom um.', 'Er kühlt die Batterie.', 'Er misst die Drehzahl.'],
       ['Wofür steht die Abkürzung DC?', 'Что означает DC?', 'Gleichstrom', 'Wechselstrom', 'Drehstrom', 'Doppelstrom'], ['Wofür steht die Abkürzung AC?', 'Что означает AC?', 'Wechselstrom', 'Gleichstrom', 'Akkustrom', 'Ampere-Strom'],
-      ['Was macht ein Netzteil (z. B. ein Handy-Ladegerät)?', 'Что делает блок питания (например, зарядка телефона)?', 'Es wandelt Wechselstrom in Gleichstrom um.', 'Es erzeugt Strom aus Wärme.', 'Es wandelt Gleichstrom in Drehstrom um.', 'Es speichert Strom für Jahre.'],
-      ['Welches Zeichen steht für Wechselstrom?', 'Какой знак означает переменный ток?', '~', '=', '+', 'Ω'], ['Welche Spannung hat Drehstrom (Starkstrom) im Haus?', 'Какое напряжение у трёхфазного тока в доме?', '400 V', '230 V', '110 V', '12 V'],
+      ['Welches Zeichen steht für Wechselstrom?', 'Какой знак означает переменный ток?', '~', '=', '+', 'Ω'], ['Welche Spannung hat Drehstrom (z. B. für eine 11-kW-Wallbox)?', 'Какое напряжение у трёхфазного тока (например, для Wallbox 11 кВт)?', '400 V', '230 V', '12 V', '48 V'],
       ['Bei welcher Stromart ändert sich die Richtung ständig?', 'При каком токе направление постоянно меняется?', 'beim Wechselstrom', 'beim Gleichstrom', 'beim Akku', 'bei der Batterie']]);
     return MC(q, qr, r, w, [`Правильно: ${r}`]);
   },
@@ -592,14 +620,17 @@ Object.assign(AU_GEN, {
     const order = `Порядок: ${R.map((r, k) => `${k + 1}. ${r}`).join(';  ')}`, t = sub != null ? sub : auR(0, 3);
     if (t === 0) { const i = auR(0, 4); return MC(`Welche ist die ${i + 1}. Sicherheitsregel?`, `Какое ${i + 1}-е правило безопасности?`, R[i], auShuffle(R.filter((_, k) => k !== i)), [order]); }
     if (t === 1) { const i = auR(0, 3); return MC(`Welche Sicherheitsregel kommt nach „${R[i]}“?`, `Какое правило идёт после «${R[i]}»?`, R[i + 1], auShuffle(R.filter((_, k) => k !== i + 1 && k !== i)), [order]); }
-    const pool = t === 2 ? [['Welche Farbe hat der Schutzleiter (PE)?', 'Какого цвета защитный провод (PE)?', 'grün-gelb', 'blau', 'braun', 'schwarz'],
-      ['Welche Farbe hat der Neutralleiter (N)?', 'Какого цвета нулевой провод (N)?', 'blau', 'grün-gelb', 'braun', 'rot'], ['Welche Farbe hat der Außenleiter (L) meistens?', 'Какого цвета обычно фаза (L)?', 'braun', 'blau', 'grün-gelb', 'weiß']]
-      : [['Bei welchem Fehlerstrom löst ein üblicher FI-Schutzschalter aus?', 'При каком токе утечки срабатывает обычное УЗО?', '30 mA', '3 A', '16 A', '300 A'],
+    const pool = t === 2 ? [['In welcher Reihenfolge klemmt man die Batterie ab?', 'В каком порядке отключают батарею?', 'zuerst den Minuspol, dann den Pluspol', 'zuerst den Pluspol, dann den Minuspol', 'beide gleichzeitig', 'Die Reihenfolge ist egal.'],
+      ['In welcher Reihenfolge klemmt man die Batterie an?', 'В каком порядке подключают батарею?', 'zuerst den Pluspol, dann den Minuspol', 'zuerst den Minuspol, dann den Pluspol', 'beide gleichzeitig', 'Die Reihenfolge ist egal.'],
+      ['Welches gefährliche Gas entsteht beim Laden einer Bleibatterie?', 'Какой опасный газ выделяется при зарядке свинцовой батареи?', 'Wasserstoff (Knallgas)', 'Kohlendioxid', 'Stickstoff', 'Helium'],
+      ['Was ist der Elektrolyt in einer Bleibatterie?', 'Что служит электролитом в свинцовой батарее?', 'verdünnte Schwefelsäure', 'Motoröl', 'Salzwasser', 'Bremsflüssigkeit'],
+      ['Warum legt man vor Arbeiten an der Batterie Ring und Uhr ab?', 'Зачем перед работой с батареей снимают кольцо и часы?', 'Bei einem Kurzschluss können sie glühend heiß werden.', 'Sie stören das Messgerät.', 'Sie werden magnetisch.', 'Das ist nur eine Modefrage.']]
+      : [['Welche Farbe haben Hochvoltleitungen im Fahrzeug?', 'Какого цвета высоковольтные провода в машине?', 'orange', 'grün-gelb', 'blau', 'schwarz'],
         ['Ab welchem Strom durch den Körper besteht Lebensgefahr (ungefähr)?', 'Примерно с какого тока через тело возникает опасность для жизни?', 'etwa 50 mA', 'etwa 5 A', 'etwa 1 µA', 'erst ab 100 A'],
-        ['Was ist ein Kurzschluss?', 'Что такое короткое замыкание?', 'Außenleiter und Neutralleiter berühren sich fast ohne Widerstand.', 'Ein sehr kurzes Kabel.', 'Ein ausgeschalteter Stromkreis.', 'Eine Lampe mit kleiner Leistung.'],
-        ['Wozu dient ein Leitungsschutzschalter (LS)?', 'Для чего нужен автоматический выключатель (LS)?', 'Er schützt die Leitung vor Überlast und Kurzschluss.', 'Er misst den Stromverbrauch.', 'Er erhöht die Spannung.', 'Er ersetzt den Schutzleiter.'],
-        ['Womit stellt man die Spannungsfreiheit fest?', 'Чем проверяют отсутствие напряжения?', 'mit einem zweipoligen Spannungsprüfer', 'mit dem Finger', 'mit einem einpoligen Phasenprüfer', 'mit einem Hammer'],
-        ['Ab welcher Berührungsspannung (Wechselspannung) gilt es als gefährlich?', 'С какого напряжения прикосновения (переменного) считается опасным?', 'über 50 V', 'über 500 V', 'über 5 V', 'erst über 1000 V']];
+        ['Was ist ein Kurzschluss im Bordnetz?', 'Что такое короткое замыкание в бортовой сети?', 'Plus und Masse berühren sich fast ohne Widerstand.', 'Ein sehr kurzes Kabel.', 'Ein ausgeschalteter Stromkreis.', 'Eine Lampe mit kleiner Leistung.'],
+        ['Wozu dient eine Sicherung im Bordnetz?', 'Для чего нужен предохранитель в бортовой сети?', 'Sie schützt die Leitung vor Überlast und Kurzschluss.', 'Sie misst den Stromverbrauch.', 'Sie erhöht die Spannung.', 'Sie lädt die Batterie.'],
+        ['Wer darf ein Hochvoltsystem spannungsfrei schalten?', 'Кто имеет право обесточивать высоковольтную систему?', 'nur eine Person mit Hochvolt-Qualifizierung', 'jeder Mitarbeiter der Werkstatt', 'jeder mit Führerschein', 'nur der Kunde'],
+        ['Ab welcher Gleichspannung spricht man im Fahrzeug von „Hochvolt“?', 'С какого постоянного напряжения в машине говорят о «высоком напряжении» (Hochvolt)?', 'über 60 V', 'über 12 V', 'über 1000 V', 'über 230 V']];
     const [q, qr, r, ...w] = auP(pool);
     return MC(q, qr, r, w, [`Правильно: ${r}`]);
   },
@@ -658,7 +689,7 @@ Object.assign(AU_GEN, {
     if (t === 1) {
       const [c, ...w] = auP([['Maschine', 'Maschiene', 'Mashine', 'Maschinne'], ['Reparatur', 'Reperatur', 'Reparattur', 'Repratur'], ['Standard', 'Standart', 'Standarth', 'Stantard'], ['Ergebnis', 'Ergebniss', 'Ergäbnis', 'Ergebnisz'],
         ['wahrscheinlich', 'warscheinlich', 'wahrscheinlig', 'warscheinlig'], ['vielleicht', 'vieleicht', 'fielleicht', 'vielleich'], ['nämlich', 'nähmlich', 'nämmlich', 'nemlich'], ['endlich', 'entlich', 'endtlich', 'ändlich'],
-        ['Adresse', 'Addresse', 'Adrese', 'Adreße'], ['Paket', 'Packet', 'Packett', 'Pakett'], ['Werkstatt', 'Werkstat', 'Werckstatt', 'Werkstadt'], ['Elektriker', 'Elecktriker', 'Elektricker', 'Electriker'],
+        ['Adresse', 'Addresse', 'Adrese', 'Adreße'], ['Paket', 'Packet', 'Packett', 'Pakett'], ['Werkstatt', 'Werkstat', 'Werckstatt', 'Werkstadt'], ['Mechaniker', 'Mechanicker', 'Mekaniker', 'Mechaniger'],
         ['interessant', 'interresant', 'intressant', 'interesant'], ['Batterie', 'Baterie', 'Batteri', 'Battarie'], ['Widerstand', 'Wiederstand', 'Wiederstandt', 'Widerstant'], ['Rhythmus', 'Rytmus', 'Rhytmus', 'Rythmus']]);
       return MC('Welches Wort ist richtig geschrieben?', 'Какое слово написано правильно?', c, w, [`Правильно: ${c}`, c === 'Widerstand' ? 'wider = «против» (сопротивление), а wieder = «снова»' : null]);
     }
@@ -743,6 +774,9 @@ function auAnsText(task) {
 /* ══════════════ ПРОГРЕСС ══════════════ */
 const auTopics = () => window.AU_TOPICS || [];
 const auTopic = id => auTopics().find(t => t.id === id);
+/* темы теста при поступлении — без lf; лекции курса Kfz (assets/js/ausbildung_kfz.js) — с lf */
+const auTestTopics = () => auTopics().filter(t => !t.lf);
+const auKfzTopics = () => auTopics().filter(t => t.lf);
 const auHash = s => { let h = 5381; for (const c of String(s)) h = ((h << 5) + h + c.charCodeAt(0)) | 0; return (h >>> 0).toString(36); };
 const auCardKey = c => auHash((c[2] || '') + '|' + c[0] + '|' + c[1]);
 function auKnown(id, p = loadProg()) { const r = p['auk_' + id]; return new Set(r && Array.isArray(r.ids) ? r.ids : []); }
@@ -764,73 +798,95 @@ function auRender() {
   else if (AU.view === 'path') auPathView(b);
   else if (AU.view === 'drill' && auDrill(AU.drill)) auDrillView(b);
   else if (AU.view === 'page' && auPage(AU.page)) auPageView(b);
-  else if (AU.view === 'cards') auDeckView(b, null);
+  else if (AU.view === 'kfz' && typeof auKfzView === 'function') auKfzView(b);
+  else if (AU.view === 'cards') auDeckView(b, AU.scope || null);
   else if (AU.view === 'test') auRunView(b);
   else { AU.view = 'home'; auHomeView(b); }
 }
 const auTx = s => escapeHtml(String(s)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/`(.+?)`/g, '<code>$1</code>').replace(/\n/g, '<br>');
 /* ── план с нуля ── */
 const auPage = id => (window.AU_PAGES || []).find(x => x.id === id);
-const auDrills = () => window.AU_DRILLS || [];
-const auDrill = id => auDrills().find(d => d.id === id);
-const auDrillNo = id => auDrills().findIndex(d => d.id === id) + 1;
+/* два плана: 'test' — подготовка к тесту при поступлении (AU_PATH, AU_DRILLS), 'kfz' — курс Berufsschule (AU_KFZ_PATH, AU_KFZ_DRILLS) */
+const auTrack = x => (x && x.track) || 'test';
+const auPathOf = tr => (tr === 'kfz' ? window.AU_KFZ_PATH : window.AU_PATH) || [];
+const auDrills = (tr = 'test') => (tr === 'kfz' ? window.AU_KFZ_DRILLS : window.AU_DRILLS) || [];
+const auDrill = id => auDrills().find(d => d.id === id) || auDrills('kfz').find(d => d.id === id);
+const auDrillNo = id => { const d = auDrill(id); return d ? auDrills(auTrack(d)).indexOf(d) + 1 : 0; };
 function auDrillStat(id, p = loadProg()) { return p['aud_' + id] || { n: 0, ok: 0, streak: 0, best: 0, done: false }; }
-/* шаги этапа: страница «по желанию» → задания этапа → остальные шаги (тест, страница) */
-function auStageItems(i) {
-  const s = (window.AU_PATH || [])[i]; if (!s) return [];
+const AU_KT_PASS = 70;
+/* шаги этапа: страница «по желанию» → задания этапа → остальные шаги (тест, страница).
+   В курсе Kfz этап = Lernfeld: по каждой лекции — «прочитать» и её задания, в конце — шаги этапа (пробный экзамен) */
+function auStageItems(i, tr = 'test') {
+  const s = auPathOf(tr)[i]; if (!s) return [];
+  if (tr === 'kfz') return [...auKfzTopics().filter(t => t.lf === s.lf).flatMap(t => [{ lesson: t.id }, ...auDrills('kfz').filter(d => d.gen === t.id).map(d => ({ drill: d.id }))]), ...(s.items || [])];
   return [...s.items.filter(it => it.opt), ...auDrills().filter(d => d.st === i).map(d => ({ drill: d.id })), ...s.items.filter(it => !it.opt)];
 }
 function auItemDone(it, p) {
   if (it.drill) return !!auDrillStat(it.drill, p).done;
+  if (it.lesson) return !!(p['aul_' + it.lesson] && p['aul_' + it.lesson].on);
   if (it.topic) return auBest('au_' + it.topic, p) >= 80;
   if (it.page) return !!(p['aur_' + it.page] && p['aur_' + it.page].on);
   if (it.test) return auBest('au__test', p) >= it.test || !!(p['au__testok'] && p['au__testok'].on);
+  if (it.ktest) return auBest('au__kt' + it.ktest, p) >= AU_KT_PASS || !!(p['au__kt' + it.ktest + 'ok'] && p['au__kt' + it.ktest + 'ok'].on);
   return false;
 }
-function auPathInfo(p = loadProg()) {
-  const st = (window.AU_PATH || []).map((s, i) => { const its = auStageItems(i).filter(it => !it.opt); return { s, i, its, done: its.filter(it => auItemDone(it, p)).length, n: its.length }; });
+function auPathInfo(p = loadProg(), tr = 'test') {
+  const st = auPathOf(tr).map((s, i) => { const its = auStageItems(i, tr).filter(it => !it.opt); return { s, i, its, done: its.filter(it => auItemDone(it, p)).length, n: its.length }; });
   const cur = st.findIndex(x => x.done < x.n);
   return { st, cur: cur < 0 ? st.length : cur, items: st.reduce((a, x) => a + x.n, 0), doneItems: st.reduce((a, x) => a + x.done, 0) };
 }
-function auNextItem(p = loadProg()) {
-  for (let i = 0; i < (window.AU_PATH || []).length; i++) for (const it of auStageItems(i)) if (!it.opt && !auItemDone(it, p)) return it;
+function auNextItem(p = loadProg(), tr = 'test') {
+  for (let i = 0; i < auPathOf(tr).length; i++) for (const it of auStageItems(i, tr)) if (!it.opt && !auItemDone(it, p)) return it;
   return null;
 }
+const auItemTrack = it => it.lesson || it.ktest ? 'kfz' : it.drill ? auTrack(auDrill(it.drill)) : 'test';
 function auStageOf(topicId) { const d = auDrills().find(x => x.gen === topicId); return d ? d.st : -1; }
 function auItemInfo(it, p = loadProg()) {
   if (it.drill) { const d = auDrill(it.drill); if (!d) return null; const st = auDrillStat(d.id, p), t = auTopic(d.gen);
-    return { e: t ? t.emoji : '✍️', no: auDrillNo(d.id), de: d.de, ru: d.ru, meta: st.n ? `${st.ok} ✓ / ${st.n}` : lstr('noch nicht geübt', 'ещё не решал', 'ще не розв’язував') }; }
+    return { e: d.quiz ? '❓' : t ? t.emoji : '✍️', no: auDrillNo(d.id), de: d.de, ru: d.ru, meta: st.n ? `${st.ok} ✓ / ${st.n}` : lstr('noch nicht geübt', 'ещё не решал', 'ще не розв’язував') }; }
+  if (it.lesson) { const t = auTopic(it.lesson); if (!t) return null;
+    return { e: '📖', de: lstr('Vorlesung', 'Лекция', 'Лекція') + ': ' + t.de, ru: lstr('Vorlesung', 'Лекция', 'Лекція') + ': ' + t.ru, meta: auItemDone(it, p) ? lstr('gelesen', 'прочитано', 'прочитано') : lstr('lesen', 'прочитать', 'прочитати') }; }
   if (it.topic) { const t = auTopic(it.topic); if (!t) return null; return { e: t.emoji, de: t.de, ru: t.ru, meta: '' }; }
   if (it.page) { const g = auPage(it.page); return g && { e: g.emoji, de: g.de, ru: g.ru + (it.opt ? lstr(' (optional)', ' (по желанию)', ' (за бажанням)') : ''), meta: auItemDone(it, p) ? lstr('gelesen', 'прочитано', 'прочитано') : lstr('lesen', 'прочитать', 'прочитати') }; }
   if (it.test) { const b = auBest('au__test', p); return { e: '🎯', de: 'Probetest', ru: lstr('Probetest: alle Themen gemischt', 'Пробный тест: все темы вперемешку', 'Пробний тест: усі теми'), meta: `${lstr('bestes', 'лучший', 'найкращий')}: ${b ? b + '%' : '—'}` }; }
+  if (it.ktest) { const b = auBest('au__kt' + it.ktest, p), lf = it.ktest === 1 ? 'LF 1–6' : 'LF 7–14';
+    return { e: '🎓', de: `Probeprüfung Teil ${it.ktest} (${lf})`, ru: `${lstr('Probeprüfung', 'Пробный экзамен', 'Пробний іспит')} Teil ${it.ktest} (${lf})`, meta: `${lstr('bestes', 'лучший', 'найкращий')}: ${b ? b + '%' : '—'} · ${lstr('Ziel', 'цель', 'ціль')} ${AU_KT_PASS}%` }; }
   return null;
 }
+const auStepsLbl = task => task.quiz ? lstr('Erklärung', 'Пояснение', 'Пояснення') : lstr('Lösungsweg', 'Решение', 'Розв’язок');
 const auItemTitle = inf => `${inf.no ? lstr('Aufgabe', 'Задание', 'Завдання') + ' ' + inf.no + '. ' : inf.e + ' '}${lstr(inf.de, inf.ru, inf.ru)}`;
 function auOpenItem(it) {
   AU.deck = null; AU.run = null;
   if (it.drill) auGo('drill', { drill: it.drill, dtask: null });
+  else if (it.lesson) auGo('topic', { topic: it.lesson, tab: 'theory' });
   else if (it.topic) auGo('topic', { topic: it.topic, tab: 'theory' });
   else if (it.page) auGo('page', { page: it.page });
   else if (it.test) auStartRun('test');
+  else if (it.ktest) auStartRun('kt', it.ktest);
 }
+const auLfBadge = t => `<span class="au-lfb" title="Lernfeld ${t.lf}">LF ${t.lf}</span>`;
 const auPrio = t => t.prio === 1 ? '<span class="au-prio au-p1" title="почти в каждом тесте">🔴</span>' : '<span class="au-prio au-p2" title="бывает часто">🟡</span>';
 
 function auHomeView(b) {
-  const p = loadProg(), T = auTopics();
+  const p = loadProg(), T = auTestTopics();
   const allCards = T.reduce((s, t) => s + t.cards.length, 0), allKnown = T.reduce((s, t) => s + t.cards.filter(c => auKnown(t.id, p).has(auCardKey(c))).length, 0);
   const tb = auBest('au__test', p);
   b.innerHTML = `
     <div class="sg-intro">${lstr(
-      'Einen einheitlichen Einstellungstest gibt es nicht — jede Firma hat ihren eigenen. Aber in den Vorbereitungsbüchern (Ausbildungspark, Profiling Institut) kommen immer dieselben Themen vor: Mathe ohne Taschenrechner und Physik/Elektrotechnik — für Elektroniker, Mechatroniker, Kfz-Mechatroniker.',
-      'Единого теста при поступлении нет — у каждой фирмы свой. Но в сборниках для подготовки (Ausbildungspark, Profiling Institut) везде повторяются одни и те же темы: математика без калькулятора и физика с электрикой — для Elektroniker, Mechatroniker, Kfz-Mechatroniker.',
-      'Єдиного вступного тесту немає — у кожної фірми свій. Але у збірниках для підготовки (Ausbildungspark, Profiling Institut) повторюються ті самі теми: математика без калькулятора та фізика з електрикою.')}
+      'Einen einheitlichen Einstellungstest gibt es nicht — jede Firma hat ihren eigenen. Aber in den Vorbereitungsbüchern (Ausbildungspark, Profiling Institut) kommen immer dieselben Themen vor: Mathe ohne Taschenrechner, Physik und Kfz-Elektrik, Logik, Deutsch. Alles hier ist auf den Beruf Kfz-Mechatroniker/in ausgerichtet.',
+      'Единого теста при поступлении нет — у каждой фирмы свой. Но в сборниках для подготовки (Ausbildungspark, Profiling Institut) везде повторяются одни и те же темы: математика без калькулятора, физика и автоэлектрика, логика, немецкий. Здесь всё настроено на профессию Kfz-Mechatroniker/in: примеры — из мастерской, электрика — автомобильная (12 V, аккумулятор, предохранители, Hochvolt). А после поступления — курс Berufsschule по 14 Lernfeldern.',
+      'Єдиного вступного тесту немає — у кожної фірми свій. Але у збірниках для підготовки (Ausbildungspark, Profiling Institut) повторюються ті самі теми: математика без калькулятора, фізика й автоелектрика, логіка, німецька. Усе тут — для професії Kfz-Mechatroniker/in.')}
       <div class="br-note">${lstr('In jedem Thema: 📖 Theorie von null an mit Beispielen · 🃏 Karten zum Auswendiglernen · ✍️ Übungsaufgaben (immer neu, mit Lösungsweg).',
         'В каждой теме: 📖 теория с нуля с разобранными примерами · 🃏 карточки для зубрёжки · ✍️ тренировка (задачи каждый раз новые, с решением по шагам).', 'У кожній темі: 📖 теорія з нуля · 🃏 картки · ✍️ тренування.')}
         <br>🔴 — ${lstr('kommt in fast jedem Test', 'есть почти в каждом тесте', 'є майже в кожному тесті')} · 🟡 — ${lstr('kommt oft vor', 'бывает часто', 'буває часто')}</div></div>
     ${(() => { const P = auPathInfo(p), stg = (window.AU_PATH || [])[P.cur], nx = auNextItem(p), ni = nx && auItemInfo(nx, p);
-      return `<button class="au-pathcard" id="au-path"><span class="au-act-i">🗺️</span><span class="au-pc-body"><b>${lstr('Plan von null an — Schritt für Schritt', 'План с нуля — шаг за шагом', 'План з нуля — крок за кроком')}</b>
+      return `<button class="au-pathcard" id="au-path"><span class="au-act-i">🗺️</span><span class="au-pc-body"><b>${lstr('Einstellungstest: Plan von null an', 'Тест при поступлении: план с нуля, шаг за шагом', 'Вступний тест: план з нуля')}</b>
         <small>${stg ? `${lstr('Etappe', 'Этап', 'Етап')} ${P.cur} / ${P.st.length - 1}: ${escapeHtml(lstr(stg.de, stg.ru, stg.ru))}` : '🏆 ' + lstr('Alle Etappen geschafft!', 'Все этапы пройдены!', 'Усі етапи пройдено!')}${ni ? ` · ${lstr('weiter', 'дальше', 'далі')}: ${escapeHtml(auItemTitle(ni))}` : ''}</small>
         <span class="au-bar"><div style="width:${P.items ? P.doneItems / P.items * 100 : 0}%"></div></span></span><span class="au-pc-go">→</span></button>`; })()}
+    ${window.AU_KFZ_PATH ? (() => { const P = auPathInfo(p, 'kfz'), nx = auNextItem(p, 'kfz'), ni = nx && auItemInfo(nx, p), stg = window.AU_KFZ_PATH[P.cur];
+      return `<button class="au-pathcard au-kfzcard" id="au-kfz"><span class="au-act-i">🚗</span><span class="au-pc-body"><b>${lstr('Kfz-Mechatroniker/in: Berufsschule, 14 Lernfelder', 'Курс Kfz-Mechatroniker: Berufsschule по 14 Lernfeldern', 'Курс Kfz-Mechatroniker: 14 Lernfelder')}</b>
+        <small>${lstr('Vorlesungen, Karten und Aufgaben nach dem Rahmenlehrplan, Lehrbuch „Fachkunde Kraftfahrzeugtechnik“', 'Лекции, карточки и задания по официальному учебному плану, учебник «Fachkunde Kraftfahrzeugtechnik»', 'Лекції, картки й завдання за навчальним планом')}${stg ? ` · LF ${stg.lf}` : ''}${ni ? ` · ${lstr('weiter', 'дальше', 'далі')}: ${escapeHtml(auItemTitle(ni))}` : ''}</small>
+        <span class="au-bar"><div style="width:${P.items ? P.doneItems / P.items * 100 : 0}%"></div></span></span><span class="au-pc-go">→</span></button>`; })() : ''}
     <div class="au-actions">
       <button class="au-act au-act-sm" data-page="basics"><span class="au-act-i">🎓</span><span><b>${lstr('Was ist eine Ausbildung?', 'Как устроена Ausbildung', 'Як влаштована Ausbildung')}</b><small>${lstr('Ablauf, Bewerbung, Testteile', 'обучение, поступление, части теста', 'навчання, вступ, частини тесту')}</small></span></button>
       <button class="au-act au-act-sm" data-page="bewerbung"><span class="au-act-i">📨</span><span><b>${lstr('Bewerbung und Gespräch', 'Bewerbung и собеседование', 'Bewerbung і співбесіда')}</b><small>${lstr('Anschreiben, Lebenslauf, Fragen', 'документы, письмо, вопросы и ответы', 'документи, лист, питання')}</small></span></button>
@@ -847,20 +903,22 @@ function auHomeView(b) {
         return `<button class="au-tile" data-id="${t.id}">${auPrio(t)}<span class="au-t-e">${t.emoji}</span><b class="au-t-de">${escapeHtml(t.de)}</b><span class="au-t-ru">${escapeHtml(t.ru)}</span>
           <span class="au-t-meta"><span title="${lstr('beste Übung', 'лучшая тренировка', 'найкраще тренування')}">✍️ ${best ? best + '%' : '—'}</span><span title="${lstr('Karten', 'карточки', 'картки')}">🃏 ${kn}/${t.cards.length}</span></span></button>`;
       }).join('')}</div>`).join('')}`;
-  $('au-allcards').addEventListener('click', () => { AU.deck = null; auGo('cards'); });
+  $('au-allcards').addEventListener('click', () => { AU.deck = null; auGo('cards', { scope: null }); });
   $('au-path').addEventListener('click', () => auGo('path'));
+  $('au-kfz')?.addEventListener('click', () => auGo('kfz'));
   b.querySelectorAll('[data-page]').forEach(x => x.addEventListener('click', () => auGo('page', { page: x.dataset.page })));
   $('au-test').addEventListener('click', () => auStartRun('test'));
   b.querySelectorAll('.au-tile').forEach(t => t.addEventListener('click', () => { AU.deck = null; AU.run = null; auGo('topic', { topic: t.dataset.id, tab: 'theory' }); }));
 }
 
 function auTopicView(b) {
-  const t = auTopic(AU.topic);
+  const t = auTopic(AU.topic), lfs = t.lf ? (window.AU_KFZ_PATH || [])[t.lf - 1] : null;
   b.innerHTML = `
-    <button class="au-back" id="au-home">← ${lstr('Alle Themen', 'Все темы', 'Усі теми')}</button>
+    <button class="au-back" id="au-home">← ${t.lf ? lstr('Kfz-Kurs', 'Курс Kfz-Mechatroniker', 'Курс Kfz') : lstr('Alle Themen', 'Все темы', 'Усі теми')}</button>
     <div class="au-head"><span class="au-head-e">${t.emoji}</span><div>
-      <h2 class="au-h2">${escapeHtml(t.de)} ${auPrio(t)}</h2><div class="au-head-ru">${escapeHtml(t.ru)}</div>
-      ${auStageOf(t.id) >= 0 ? `<button class="au-stagechip" id="au-tostage">🗺️ ${lstr('Etappe', 'Этап', 'Етап')} ${auStageOf(t.id)} ${lstr('des Plans', 'плана', 'плану')}</button>` : ''}
+      <h2 class="au-h2">${escapeHtml(t.de)} ${t.lf ? auLfBadge(t) : auPrio(t)}</h2><div class="au-head-ru">${escapeHtml(t.ru)}</div>
+      ${lfs ? `<button class="au-stagechip" id="au-tostage">🗺️ Lernfeld ${t.lf}: ${escapeHtml(lstr(lfs.de, lfs.ru, lfs.ru))}</button>`
+        : auStageOf(t.id) >= 0 ? `<button class="au-stagechip" id="au-tostage">🗺️ ${lstr('Etappe', 'Этап', 'Етап')} ${auStageOf(t.id)} ${lstr('des Plans', 'плана', 'плану')}</button>` : ''}
       <div class="au-head-skill"><b>${lstr('Was du können musst', 'Что уметь', 'Що вміти')}:</b> ${escapeHtml(t.skill)}${t.sample ? ` · <b>${lstr('Beispiel', 'Пример', 'Приклад')}:</b> ${escapeHtml(t.sample)}` : ''}</div></div></div>
     <div class="br-tabs">
       <button class="vlf-btn ${AU.tab === 'theory' ? 'active' : ''}" data-tab="theory">📖 ${lstr('Theorie', 'Теория', 'Теорія')}</button>
@@ -868,8 +926,8 @@ function auTopicView(b) {
       <button class="vlf-btn ${AU.tab === 'train' ? 'active' : ''}" data-tab="train">✍️ ${lstr('Üben', 'Тренировка', 'Тренування')}</button>
     </div>
     <div id="au-pane"></div>`;
-  $('au-home').addEventListener('click', () => auGo('home'));
-  $('au-tostage')?.addEventListener('click', () => auGo('path'));
+  $('au-home').addEventListener('click', () => auGo(t.lf ? 'kfz' : 'home'));
+  $('au-tostage')?.addEventListener('click', () => { if (t.lf) { AU.kopen = AU.kopen || new Set(); AU.kopen.add(t.lf - 1); auGo('kfz'); } else auGo('path'); });
   b.querySelectorAll('[data-tab]').forEach(x => x.addEventListener('click', () => { AU.tab = x.dataset.tab; if (AU.tab === 'train') AU.run = null; AU.deck = null; auStopTimer(); auTopicView(b); }));
   const pane = $('au-pane');
   if (AU.tab === 'cards') auDeckView(pane, t.id);
@@ -900,23 +958,36 @@ function auBlocksHtml(theory) {
   }).join('');
 }
 function auTheoryTail(t, blocks) {
+  const read = t.lf && auItemDone({ lesson: t.id }, loadProg());
   return `<div class="au-theory">${blocks}</div>
-    <div class="au-block"><h4>🇩🇪 ${lstr('Wörter für den Test', 'Немецкие слова этой темы', 'Німецькі слова теми')}</h4>
+    ${t.buch ? `<div class="au-block au-buch">📕 <b>${lstr('Im Lehrbuch', 'В учебнике', 'У підручнику')} „Fachkunde Kraftfahrzeugtechnik“:</b> ${lstr('Kapitel', 'ищи разделы', 'шукай розділи')} <i>${escapeHtml(t.buch)}</i>.
+      <span class="br-note">${lstr('Dort gibt es mehr Bilder und Details zum Thema.', 'Там больше рисунков и подробностей по теме — на немецком, как в Berufsschule.', 'Там більше малюнків і деталей.')}</span></div>` : ''}
+    <div class="au-block"><h4>🇩🇪 ${t.lf ? lstr('Fachwörter', 'Немецкие термины лекции', 'Німецькі терміни лекції') : lstr('Wörter für den Test', 'Немецкие слова этой темы', 'Німецькі слова теми')}</h4>
       <div class="rt-scroll"><table class="rt au-tbl">${t.words.map(w => `<tr><td><b>${escapeHtml(w[0])}</b> <button class="au-say" data-say="${escapeHtml(w[0].replace(/\(.*?\)/g, ''))}" title="🔊">🔊</button></td><td>${escapeHtml(w[1])}</td></tr>`).join('')}</table></div></div>
-    <div class="au-block"><h4>❓ ${lstr('So wird im Test gefragt', 'Как спрашивают в тесте', 'Як питають у тесті')}</h4>
+    <div class="au-block"><h4>❓ ${t.lf ? lstr('So wird in der Berufsschule und in der Prüfung gefragt', 'Так спрашивают в Berufsschule и на экзамене', 'Так питають у Berufsschule та на іспиті') : lstr('So wird im Test gefragt', 'Как спрашивают в тесте', 'Як питають у тесті')}</h4>
       <ul class="au-asks">${t.asks.map(a => `<li><b>${escapeHtml(a[0])}</b><span>${escapeHtml(a[1])}</span></li>`).join('')}</ul></div>
-    <div class="au-btnrow"><button class="btn-secondary" data-go="cards">🃏 ${lstr('Karten lernen', 'Учить карточки', 'Вчити картки')}</button>
-      <button class="btn-primary" data-go="train">✍️ ${lstr('Jetzt üben', 'Тренироваться', 'Тренуватися')}</button></div>`;
+    <div class="au-btnrow">${t.lf ? `<button class="${read ? 'btn-secondary' : 'btn-primary'}" id="au-lread">${read ? '✓ ' + lstr('Gelesen', 'Лекция прочитана', 'Лекцію прочитано') : '✓ ' + lstr('Gelesen — weiter', 'Лекция прочитана — дальше', 'Прочитано — далі')}</button>` : ''}
+      <button class="btn-secondary" data-go="cards">🃏 ${lstr('Karten lernen', 'Учить карточки', 'Вчити картки')}</button>
+      <button class="${t.lf ? 'btn-secondary' : 'btn-primary'}" data-go="train">✍️ ${lstr('Jetzt üben', 'Тренироваться', 'Тренуватися')}</button></div>`;
 }
 function auTheoryBind(pane) {
+  $('au-lread')?.addEventListener('click', () => {
+    const id = AU.topic, pr = loadProg(), was = auItemDone({ lesson: id }, pr);
+    pr['aul_' + id] = { on: true, updatedAt: Date.now() }; saveProg(pr);
+    const nx = auNextItem(pr, 'kfz');
+    if (!was && nx) auOpenItem(nx); else auGo('kfz');
+  });
   pane.querySelectorAll('[data-go]').forEach(x => x.addEventListener('click', () => { AU.tab = x.dataset.go; AU.run = null; AU.deck = null; auTopicView($('au-body')); window.scrollTo({ top: 0 }); }));
   pane.querySelectorAll('.au-say').forEach(x => x.addEventListener('click', () => { if (typeof speakWord === 'function') speakWord(x.dataset.say.trim()); }));
 }
 
 /* ── карточки (одна тема или все) ── */
+/* набор карточек: null — все темы теста, '@kfz' — все лекции курса Kfz, иначе — одна тема */
+const auDeckTopics = scope => !scope ? auTestTopics() : scope === '@kfz' ? auKfzTopics() : auTopics().filter(t => t.id === scope);
+const auDeckMulti = scope => !scope || scope[0] === '@';
 function auBuildDeck(topicId) {
   const p = loadProg(), list = [];
-  auTopics().filter(t => !topicId || t.id === topicId).forEach(t => {
+  auDeckTopics(topicId).forEach(t => {
     const kn = auKnown(t.id, p);
     t.cards.forEach(c => { const k = auCardKey(c); list.push({ t: t.id, k, f: c[0], b: c[1], svg: c[2] || null, known: kn.has(k) }); });
   });
@@ -926,9 +997,10 @@ function auBuildDeck(topicId) {
 function auDeckView(host, topicId) {
   if (!AU.deck || AU.deck.topic !== topicId) AU.deck = auBuildDeck(topicId);
   const d = AU.deck, p = loadProg();
-  const knownN = auTopics().filter(t => !topicId || t.id === topicId).reduce((s, t) => s + t.cards.filter(c => auKnown(t.id, p).has(auCardKey(c))).length, 0);
-  const c = d.queue[0];
-  const top = `${!topicId ? `<button class="au-back" id="au-home">← ${lstr('Alle Themen', 'Все темы', 'Усі теми')}</button><h3 class="au-gh">🃏 ${lstr('Alle Formeln und Begriffe', 'Все формулы и термины', 'Усі формули й терміни')}</h3>` : ''}
+  const knownN = auDeckTopics(topicId).reduce((s, t) => s + t.cards.filter(c => auKnown(t.id, p).has(auCardKey(c))).length, 0);
+  const c = d.queue[0], multi = auDeckMulti(topicId), kfz = topicId === '@kfz';
+  const top = `${multi ? `<button class="au-back" id="au-home">← ${kfz ? lstr('Kfz-Kurs', 'Курс Kfz-Mechatroniker', 'Курс Kfz') : lstr('Alle Themen', 'Все темы', 'Усі теми')}</button>
+      <h3 class="au-gh">🃏 ${kfz ? lstr('Alle Begriffe des Kfz-Kurses', 'Все карточки курса Kfz-Mechatroniker', 'Усі картки курсу Kfz') : lstr('Alle Formeln und Begriffe', 'Все формулы и термины', 'Усі формули й терміни')}</h3>` : ''}
     <div class="au-deck-top"><span>${lstr('Gelernt', 'Знаю', 'Знаю')}: <b>${knownN} / ${d.all}</b></span>
       <label class="au-chk"><input type="checkbox" id="au-onlynew" ${AU.onlyNew ? 'checked' : ''}> ${lstr('nur noch nicht gelernte', 'только невыученные', 'лише невивчені')}</label></div>`;
   if (!c) {
@@ -938,14 +1010,14 @@ function auDeckView(host, topicId) {
     $('au-again').addEventListener('click', () => { AU.deck = null; auDeckView(host, topicId); });
     $('au-reset').addEventListener('click', () => {
       if (!confirm(lstr('Alle „gelernt“-Markierungen hier löschen?', 'Сбросить все отметки «знаю» в этих карточках?', 'Скинути всі позначки?'))) return;
-      const pr = loadProg(); auTopics().filter(t => !topicId || t.id === topicId).forEach(t => { pr['auk_' + t.id] = { ids: [], updatedAt: Date.now() }; }); saveProg(pr);
+      const pr = loadProg(); auDeckTopics(topicId).forEach(t => { pr['auk_' + t.id] = { ids: [], updatedAt: Date.now() }; }); saveProg(pr);
       AU.deck = null; auDeckView(host, topicId);
     });
   } else {
     const tp = auTopic(c.t);
     host.innerHTML = top + `
       <div class="au-card ${d.flipped ? 'flipped' : ''}" id="au-card" tabindex="0">
-        ${!topicId ? `<div class="au-card-tp">${tp.emoji} ${escapeHtml(tp.de)}</div>` : ''}
+        ${multi ? `<div class="au-card-tp">${tp.emoji} ${tp.lf ? 'LF ' + tp.lf + ' · ' : ''}${escapeHtml(tp.de)}</div>` : ''}
         <div class="au-card-f">${c.svg ? auSym(c.svg, 'au-sym au-sym-big') : ''}${c.f ? `<div>${auTx(c.f)}</div>` : ''}${c.known ? '<span class="au-card-kn">✓</span>' : ''}</div>
         ${d.flipped ? `<div class="au-card-b">${auTx(c.b)}</div>` : `<div class="au-card-hint">${lstr('Tippen, um die Antwort zu sehen', 'Нажми, чтобы увидеть ответ', 'Натисни, щоб побачити відповідь')}</div>`}
       </div>
@@ -962,31 +1034,38 @@ function auDeckView(host, topicId) {
       c.known = false; d.queue.shift(); d.queue.splice(Math.min(d.queue.length, 3 + Math.floor(Math.random() * 3)), 0, c); d.flipped = false; auDeckView(host, topicId);
     });
   }
-  $('au-home')?.addEventListener('click', () => auGo('home'));
+  $('au-home')?.addEventListener('click', () => auGo(kfz ? 'kfz' : 'home'));
   $('au-onlynew').addEventListener('change', e => { AU.onlyNew = e.target.checked; AU.deck = null; auDeckView(host, topicId); });
 }
 
 /* ── тренировка / пробный тест ── */
-function auStartRun(mode, topicId, silent) {
-  const n = mode === 'test' ? 20 : 10, tasks = [];
-  if (mode === 'test') {
-    const slots = auShuffle(auTopics().flatMap(t => t.prio === 1 ? [t.id, t.id] : [t.id])).slice(0, n);
-    slots.forEach(id => { const x = AU_GEN[id](); x.topic = id; tasks.push(x); });
-  } else for (let i = 0; i < n; i++) { const x = AU_GEN[topicId](); x.topic = topicId; tasks.push(x); }
-  AU.run = { mode, topic: topicId || null, tasks, i: 0, answers: [], checked: false, start: Date.now(), saved: false };
-  if (!silent) auGo(mode === 'test' ? 'test' : 'topic');
+/* mode: 'test' — пробный тест при поступлении, 'kt' — пробный экзамен курса Kfz (arg = 1 | 2), 'train' — тренировка темы (arg = id темы) */
+const auKtLfs = n => n === 1 ? [1, 2, 3, 4, 5, 6] : [7, 8, 9, 10, 11, 12, 13, 14];
+const auRunKey = R => R.mode === 'test' ? 'au__test' : R.mode === 'kt' ? 'au__kt' + R.kt : 'au_' + R.topic;
+function auStartRun(mode, arg, silent) {
+  const tasks = [], add = id => { const x = AU_GEN[id](); x.topic = id; tasks.push(x); };
+  if (mode === 'test') auShuffle(auTestTopics().flatMap(t => t.prio === 1 ? [t.id, t.id] : [t.id])).slice(0, 20).forEach(add);
+  else if (mode === 'kt') {
+    const pool = auKfzTopics().filter(t => auKtLfs(arg).includes(t.lf)).map(t => t.id);
+    let slots = [];
+    while (slots.length < 30 && pool.length) slots = slots.concat(auShuffle(pool));
+    slots.slice(0, 30).forEach(add);
+  } else for (let i = 0; i < 10; i++) add(arg);
+  AU.run = { mode, topic: mode === 'train' ? arg : null, kt: mode === 'kt' ? arg : null, tasks, i: 0, answers: [], checked: false, start: Date.now(), saved: false };
+  if (!silent) auGo(mode === 'train' ? 'topic' : 'test');
 }
 function auRunView(host) {
   const R = AU.run; if (!R) return;
   if (R.i >= R.tasks.length) return auRunResult(host);
-  const task = R.tasks[R.i], isTest = R.mode === 'test', correct = R.answers.filter(a => a.ok).length;
+  const task = R.tasks[R.i], isTest = R.mode === 'test' || R.mode === 'kt', correct = R.answers.filter(a => a.ok).length;
   const tp = auTopic(task.topic);
-  host.innerHTML = `${isTest ? `<button class="au-back" id="au-home">← ${lstr('Abbrechen', 'Прервать тест', 'Перервати')}</button><h3 class="au-gh">🎯 ${lstr('Probetest', 'Пробный тест', 'Пробний тест')}</h3>` : ''}
+  host.innerHTML = `${isTest ? `<button class="au-back" id="au-home">← ${lstr('Abbrechen', 'Прервать тест', 'Перервати')}</button>
+      <h3 class="au-gh">${R.mode === 'kt' ? `🎓 ${lstr('Probeprüfung', 'Пробный экзамен', 'Пробний іспит')} Teil ${R.kt} (${R.kt === 1 ? 'LF 1–6' : 'LF 7–14'})` : `🎯 ${lstr('Probetest', 'Пробный тест', 'Пробний тест')}`}</h3>` : ''}
     <div class="au-run-top"><span>${lstr('Aufgabe', 'Задача', 'Задача')} <b>${R.i + 1} / ${R.tasks.length}</b></span>
       ${isTest ? `<span id="au-timer">⏱ 0:00</span>` : `<span>✓ ${correct}</span>`}
       <button class="au-rubtn ${AU.ru ? 'on' : ''}" id="au-ru" title="${lstr('Übersetzung', 'Перевод', 'Переклад')}">RU</button></div>
     <div class="au-bar"><div style="width:${R.i / R.tasks.length * 100}%"></div></div>
-    <div class="au-q">${isTest ? `<div class="au-q-tp">${tp.emoji} ${escapeHtml(tp.de)}</div>` : ''}
+    <div class="au-q">${isTest ? `<div class="au-q-tp">${tp.emoji} ${tp.lf ? 'LF ' + tp.lf + ' · ' : ''}${escapeHtml(tp.de)}</div>` : ''}
       ${task.svg ? `<div class="au-fig">${task.svg}</div>` : ''}
       <div class="au-q-de">${escapeHtml(task.q)}</div>${task.code ? `<div class="au-code">${escapeHtml(task.code)}</div>` : ''}${AU.ru ? `<div class="au-q-ru">${escapeHtml(task.qr)}</div>` : ''}</div>
     ${task.type === 'mc'
@@ -995,7 +1074,7 @@ function auRunView(host) {
           <button class="btn-primary" id="au-check">${isTest ? lstr('Weiter', 'Дальше', 'Далі') : lstr('Prüfen', 'Проверить', 'Перевірити')}</button></div>
          ${task.type === 'frac' ? `<div class="br-note">${lstr('Bruch mit Schrägstrich eingeben: 7/8, gemischt: 1 1/2', 'Дробь вводи через косую черту: 7/8, смешанное число: 1 1/2', 'Дріб через скісну риску: 7/8')}</div>` : ''}`}
     <div id="au-fb"></div>`;
-  $('au-home')?.addEventListener('click', () => { if (R.i === 0 || confirm(lstr('Test abbrechen?', 'Прервать тест? Результат не сохранится.', 'Перервати тест?'))) { AU.run = null; auGo('home'); } });
+  $('au-home')?.addEventListener('click', () => { if (R.i === 0 || confirm(lstr('Test abbrechen?', 'Прервать тест? Результат не сохранится.', 'Перервати тест?'))) { AU.run = null; auGo(R.mode === 'kt' ? 'kfz' : 'home'); } });
   $('au-ru').addEventListener('click', () => { AU.ru = !AU.ru; auRunView(host); });
   if (isTest) { auStopTimer(); const tick = () => { const el = $('au-timer'); if (!el) return auStopTimer(); const s = Math.floor((Date.now() - R.start) / 1000); el.textContent = `⏱ ${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; }; tick(); AU_TIMER = setInterval(tick, 1000); }
   const answer = raw => {
@@ -1008,7 +1087,7 @@ function auRunView(host) {
     const inp = $('au-input'); if (inp) { inp.disabled = true; inp.classList.add(res.ok ? 'ok' : 'bad'); }
     $('au-check')?.remove();
     $('au-fb').innerHTML = `<div class="au-fb ${res.ok ? 'ok' : 'bad'}">${res.ok ? '✅ ' + lstr('Richtig!', 'Правильно!', 'Правильно!') : '❌ ' + lstr('Falsch.', 'Неверно.', 'Неправильно.') + ` ${lstr('Richtig ist', 'Правильный ответ', 'Правильна відповідь')}: <b>${escapeHtml(auAnsText(task))}</b>`}${res.note ? `<div>${escapeHtml(res.note)}</div>` : ''}</div>
-      <div class="au-steps"><b>${lstr('Lösungsweg', 'Решение', 'Розв’язок')}:</b><ol>${task.steps.map(s => `<li>${escapeHtml(s)}</li>`).join('')}</ol></div>
+      <div class="au-steps"><b>${auStepsLbl(task)}:</b><ol>${task.steps.map(s => `<li>${escapeHtml(s)}</li>`).join('')}</ol></div>
       <div class="au-btnrow"><button class="btn-primary" id="au-next">${R.i + 1 < R.tasks.length ? lstr('Weiter →', 'Дальше →', 'Далі →') : lstr('Ergebnis', 'Результат', 'Результат')}</button></div>`;
     const nx = $('au-next'); nx.addEventListener('click', () => { R.i++; R.checked = false; auRunView(host); }); nx.focus();
   };
@@ -1022,22 +1101,23 @@ function auRunView(host) {
 }
 function auRunResult(host) {
   auStopTimer();
-  const R = AU.run, ok = R.answers.filter(a => a.ok).length, pct = Math.round(ok / R.tasks.length * 100), isTest = R.mode === 'test';
-  if (!R.saved) { auSaveBest(isTest ? 'au__test' : 'au_' + R.topic, pct); R.saved = true; R.secs = Math.floor((Date.now() - R.start) / 1000); }
+  const R = AU.run, ok = R.answers.filter(a => a.ok).length, pct = Math.round(ok / R.tasks.length * 100), isTest = R.mode === 'test' || R.mode === 'kt', kt = R.mode === 'kt';
+  if (!R.saved) { auSaveBest(auRunKey(R), pct); R.saved = true; R.secs = Math.floor((Date.now() - R.start) / 1000); }
   const verdict = pct >= 85 ? lstr('Sehr gut!', 'Отлично!', 'Чудово!') : pct >= 60 ? lstr('Gut — wiederhole die Fehler.', 'Хорошо — разбери ошибки.', 'Добре — розбери помилки.') : lstr('Lies die Theorie noch einmal und übe weiter.', 'Перечитай теорию и потренируйся ещё.', 'Перечитай теорію й потренуйся ще.');
   let byTopic = '';
   if (isTest) {
     const m = {}; R.tasks.forEach((t, i) => { const x = m[t.topic] || (m[t.topic] = { ok: 0, n: 0 }); x.n++; if (R.answers[i].ok) x.ok++; });
     const weak = Object.entries(m).filter(([, x]) => x.ok < x.n).map(([id]) => id);
     byTopic = `<div class="au-block"><h4>📊 ${lstr('Nach Themen', 'По темам', 'За темами')}</h4><div class="au-bytopic">${Object.entries(m).map(([id, x]) => { const t = auTopic(id);
-      return `<button class="au-bt ${x.ok === x.n ? 'ok' : 'bad'}" data-id="${id}">${t.emoji} ${escapeHtml(t.de)} <b>${x.ok}/${x.n}</b></button>`; }).join('')}</div>
+      return `<button class="au-bt ${x.ok === x.n ? 'ok' : 'bad'}" data-id="${id}">${t.emoji} ${t.lf ? 'LF ' + t.lf + ' · ' : ''}${escapeHtml(t.de)} <b>${x.ok}/${x.n}</b></button>`; }).join('')}</div>
       ${weak.length ? `<div class="br-note">${lstr('Tippe auf ein Thema, um es zu wiederholen.', 'Нажми на тему с ошибками, чтобы её повторить.', 'Натисни на тему, щоб повторити.')}</div>` : ''}</div>`;
   }
-  host.innerHTML = `${isTest ? `<button class="au-back" id="au-home">← ${lstr('Alle Themen', 'Все темы', 'Усі теми')}</button>` : ''}
+  const doneIt = kt ? { ktest: R.kt } : { test: 70 };
+  host.innerHTML = `${isTest ? `<button class="au-back" id="au-home">← ${kt ? lstr('Kfz-Kurs', 'Курс Kfz-Mechatroniker', 'Курс Kfz') : lstr('Alle Themen', 'Все темы', 'Усі теми')}</button>` : ''}
     <div class="au-block au-result"><div class="br-score"><b>${pct}%</b> · ${ok} / ${R.tasks.length} · ${verdict}</div>
-      ${isTest ? `<div class="br-note">⏱ ${Math.floor(R.secs / 60)}:${String(R.secs % 60).padStart(2, '0')} · ${lstr('bestes Ergebnis', 'лучший результат', 'найкращий результат')}: ${auBest('au__test')}%</div>` : `<div class="br-note">${lstr('bestes Ergebnis', 'лучший результат', 'найкращий результат')}: ${auBest('au_' + R.topic)}%</div>`}
+      ${isTest ? `<div class="br-note">⏱ ${Math.floor(R.secs / 60)}:${String(R.secs % 60).padStart(2, '0')} · ${lstr('bestes Ergebnis', 'лучший результат', 'найкращий результат')}: ${auBest(auRunKey(R))}%${kt ? ` · ${lstr('Ziel', 'цель', 'ціль')}: ${AU_KT_PASS}%` : ''}</div>` : `<div class="br-note">${lstr('bestes Ergebnis', 'лучший результат', 'найкращий результат')}: ${auBest(auRunKey(R))}%</div>`}
       <div class="au-btnrow"><button class="btn-primary" id="au-again">↻ ${isTest ? lstr('Neuer Test', 'Новый тест', 'Новий тест') : lstr('Neue Aufgaben', 'Новые задачи', 'Нові задачі')}</button>
-        ${isTest && !auItemDone({ test: 70 }, loadProg()) ? `<button class="btn-secondary" id="au-testok">✓ ${lstr('Probetest als geschafft markieren', 'Отметить финальный тест пройденным', 'Позначити тест пройденим')}</button>` : ''}</div></div>
+        ${isTest && !auItemDone(doneIt, loadProg()) ? `<button class="btn-secondary" id="au-testok">✓ ${kt ? lstr('Probeprüfung als geschafft markieren', 'Отметить экзамен пройденным', 'Позначити іспит пройденим') : lstr('Probetest als geschafft markieren', 'Отметить финальный тест пройденным', 'Позначити тест пройденим')}</button>` : ''}</div></div>
     ${byTopic}
     <div class="au-block"><h4>🔍 ${lstr('Alle Aufgaben', 'Разбор задач', 'Розбір задач')}</h4>${R.tasks.map((t, i) => { const a = R.answers[i];
       const yours = t.type === 'mc' ? (t.optSvg ? AU_SYMN[t.opts[a.raw]][0] : t.opts[a.raw]) : a.raw;
@@ -1045,9 +1125,9 @@ function auRunResult(host) {
         ${t.svg ? `<div class="au-fig au-fig-sm">${t.svg}</div>` : ''}${t.code ? `<div class="au-code">${escapeHtml(t.code)}</div>` : ''}<div class="au-q-ru">${escapeHtml(t.qr)}</div>
         <div>${lstr('Deine Antwort', 'Твой ответ', 'Твоя відповідь')}: <b>${escapeHtml(String(yours))}</b> · ${lstr('richtig', 'правильно', 'правильно')}: <b>${escapeHtml(auAnsText(t))}</b></div>
         <ol>${t.steps.map(s => `<li>${escapeHtml(s)}</li>`).join('')}</ol></details>`; }).join('')}</div>`;
-  $('au-home')?.addEventListener('click', () => { AU.run = null; auGo('home'); });
-  $('au-testok')?.addEventListener('click', () => { const pr = loadProg(); pr['au__testok'] = { on: true, updatedAt: Date.now() }; saveProg(pr); AU.run = null; auGo('path'); });
-  $('au-again').addEventListener('click', () => { if (isTest) auStartRun('test'); else { auStartRun('train', R.topic, true); auRunView(host); window.scrollTo({ top: 0 }); } });
+  $('au-home')?.addEventListener('click', () => { AU.run = null; auGo(kt ? 'kfz' : 'home'); });
+  $('au-testok')?.addEventListener('click', () => { const pr = loadProg(); pr[kt ? 'au__kt' + R.kt + 'ok' : 'au__testok'] = { on: true, updatedAt: Date.now() }; saveProg(pr); AU.run = null; auGo(kt ? 'kfz' : 'path'); });
+  $('au-again').addEventListener('click', () => { if (isTest) auStartRun(R.mode, R.kt); else { auStartRun('train', R.topic, true); auRunView(host); window.scrollTo({ top: 0 }); } });
   host.querySelectorAll('.au-bt').forEach(x => x.addEventListener('click', () => { AU.run = null; AU.deck = null; auGo('topic', { topic: x.dataset.id, tab: 'theory' }); }));
 }
 
@@ -1083,14 +1163,14 @@ function auPathView(b) {
 /* ── вид: задание — задачи одного типа без конца, «✓ Я выучил» ставишь сам ── */
 function auDrillTask(d) { const x = AU_GEN[d.gen](d.subs.length ? auP(d.subs) : undefined); x.topic = d.gen; return x; }
 function auDrillView(b) {
-  const d = auDrill(AU.drill), no = auDrillNo(d.id), stg = (window.AU_PATH || [])[d.st], t = auTopic(d.gen), p = loadProg(), st = auDrillStat(d.id, p);
+  const d = auDrill(AU.drill), tr = auTrack(d), kfz = tr === 'kfz', no = auDrillNo(d.id), stg = auPathOf(tr)[d.st], t = auTopic(d.gen), p = loadProg(), st = auDrillStat(d.id, p);
   if (!AU.dtask || AU.dtask.drill !== d.id) AU.dtask = { drill: d.id, task: auDrillTask(d), checked: false, hint: false };
-    b.innerHTML = `<button class="au-back" id="au-topath">← ${lstr('Zum Plan', 'К плану', 'До плану')}</button>
+    b.innerHTML = `<button class="au-back" id="au-topath">← ${kfz ? lstr('Zum Kfz-Kurs', 'К курсу Kfz', 'До курсу Kfz') : lstr('Zum Plan', 'К плану', 'До плану')}</button>
     <div class="au-head au-dhead"><span class="au-dno">${no}</span><div>
-      <div class="au-st-goal">${stg ? `${stg.emoji} ${lstr('Etappe', 'Этап', 'Етап')} ${d.st}. ${escapeHtml(lstr(stg.de, stg.ru, stg.ru))}` : ''} · ${lstr('Aufgabe', 'задание', 'завдання')} ${no} / ${auDrills().length}</div>
+      <div class="au-st-goal">${stg ? `${stg.emoji} ${kfz ? 'LF ' + stg.lf : lstr('Etappe', 'Этап', 'Етап') + ' ' + d.st}. ${escapeHtml(lstr(stg.de, stg.ru, stg.ru))}` : ''} · ${lstr('Aufgabe', 'задание', 'завдання')} ${no} / ${auDrills(tr).length}</div>
       <h2 class="au-h2">${lstr('Aufgabe', 'Задание', 'Завдання')} ${no}. ${escapeHtml(lstr(d.de, d.ru, d.ru))}</h2><div class="au-head-ru">${escapeHtml(d.de)}</div></div></div>
     <div class="au-box au-rule">📌 <b>${lstr('So geht’s', 'Как решать', 'Як розв’язувати')}:</b> ${auTx(d.how)}
-      ${t ? `<div><button class="au-link" id="au-dtheory">📖 ${lstr('Ausführliche Theorie', 'Подробная теория с примерами', 'Детальна теорія')}: ${escapeHtml(lstr(t.de, t.ru, t.ru))}</button></div>` : ''}</div>
+      ${t ? `<div><button class="au-link" id="au-dtheory">📖 ${kfz ? lstr('Vorlesung', 'Лекция', 'Лекція') : lstr('Ausführliche Theorie', 'Подробная теория с примерами', 'Детальна теорія')}: ${escapeHtml(lstr(t.de, t.ru, t.ru))}</button></div>` : ''}</div>
     <div class="au-dstats" id="au-dstats"></div>
     <div id="au-dtask"></div>
     <div class="au-dfoot">${st.done
@@ -1101,13 +1181,13 @@ function auDrillView(b) {
     $('au-dstats').innerHTML = `<span>${lstr('Gelöst', 'Решено', 'Розв’язано')}: <b>${s2.n}</b></span><span>${lstr('richtig', 'верно', 'правильно')}: <b>${s2.ok}</b>${s2.n ? ` (${a2}%)` : ''}</span><span>${lstr('in Folge', 'подряд', 'підряд')}: <b>${s2.streak}</b>${s2.best ? ` · ${lstr('Rekord', 'рекорд', 'рекорд')} ${s2.best}` : ''}</span>`; };
   stats();
     auDrillTaskView($('au-dtask'), d, stats);
-  $('au-topath').addEventListener('click', () => auGo('path'));
+  $('au-topath').addEventListener('click', () => auGo(kfz ? 'kfz' : 'path'));
   $('au-dtheory')?.addEventListener('click', () => { AU.deck = null; AU.run = null; auGo('topic', { topic: d.gen, tab: 'theory' }); });
   $('au-undone')?.addEventListener('click', () => { const pr = loadProg(), s2 = auDrillStat(d.id, pr); pr['aud_' + d.id] = { ...s2, done: false, updatedAt: Date.now() }; saveProg(pr); auDrillView(b); });
   $('au-learned').addEventListener('click', () => {
     const pr = loadProg(), s2 = auDrillStat(d.id, pr); pr['aud_' + d.id] = { ...s2, done: true, updatedAt: Date.now() }; saveProg(pr);
-    const nx = auNextItem(pr); AU.dtask = null;
-    if (nx) auOpenItem(nx); else auGo('path');
+    const nx = auNextItem(pr, tr); AU.dtask = null;
+    if (nx) auOpenItem(nx); else auGo(kfz ? 'kfz' : 'path');
   });
 }
 function auDrillTaskView(host, d, onStats) {
@@ -1135,8 +1215,8 @@ function auDrillTaskView(host, d, onStats) {
     const hint = res.ok && ns.streak % 10 === 0 && !ns.done;
     $('au-fb').innerHTML = `<div class="au-fb ${res.ok ? 'ok' : 'bad'}">${res.ok ? '✅ ' + lstr('Richtig!', 'Правильно!', 'Правильно!') : '❌ ' + lstr('Falsch.', 'Неверно.', 'Неправильно.') + ` ${lstr('Richtig ist', 'Правильный ответ', 'Правильна відповідь')}: <b>${escapeHtml(auAnsText(task))}</b>`}${res.note ? `<div>${escapeHtml(res.note)}</div>` : ''}</div>
       ${hint ? `<div class="au-box au-tip">🎉 ${lstr('10 richtig hintereinander! Wenn du dich sicher fühlst, drücke unten „✓ Ich kann das“.', '10 подряд без ошибок! Если чувствуешь, что выучил, — нажми внизу «✓ Я выучил».', '10 підряд! Якщо впевнений — натисни «✓ Я вивчив».')}</div>` : ''}
-      ${res.ok ? `<details class="au-steps-d"><summary>${lstr('Lösungsweg', 'Решение', 'Розв’язок')}</summary><ol>${task.steps.map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ol></details>`
-        : `<div class="au-steps"><b>${lstr('Lösungsweg', 'Решение', 'Розв’язок')}:</b><ol>${task.steps.map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ol></div>`}
+      ${res.ok ? `<details class="au-steps-d"><summary>${auStepsLbl(task)}</summary><ol>${task.steps.map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ol></details>`
+        : `<div class="au-steps"><b>${auStepsLbl(task)}:</b><ol>${task.steps.map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ol></div>`}
       <div class="au-btnrow"><button class="btn-primary" id="au-next">${lstr('Nächste Aufgabe', 'Следующая задача', 'Наступна задача')} →</button></div>`;
     const nb = $('au-next'); nb.addEventListener('click', next); nb.focus();
   };

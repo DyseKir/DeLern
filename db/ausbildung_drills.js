@@ -79,27 +79,27 @@ window.AU_DRILLS = [
 
   /* ── Этап 7: электричество с нуля ── */
   ['groessen_e', 6, 'groessen', [0, 1, 2], 'Величины и их единицы', 'Größen und Einheiten', 'U — Spannung, Volt; I — Strom, Ampere; R — Widerstand, Ohm; P — Leistung, Watt; f — Frequenz, Hertz.'],
-  ['messen', 6, 'groessen', [3], 'Как измеряют, типичные значения', 'Messen und typische Werte', 'Вольтметр — параллельно, амперметр — последовательно. Розетка 230 В, машина 12 В.'],
+  ['messen', 6, 'groessen', [3], 'Как измеряют, типичные значения', 'Messen und typische Werte', 'Вольтметр — параллельно, амперметр — последовательно. Легковая машина 12 В (мотор работает ≈ 14 В), грузовик 24 В, электромобиль 400–800 В.'],
   ['leiter_iso', 6, 'leiter', [0, 1, 2, 3], 'Проводник или изолятор', 'Leiter oder Isolator', 'Металлы проводят (медь — для кабелей). Резина, пластик, стекло, фарфор — нет. Кремний — полупроводник.'],
   ['kreis_v', 6, 'stromkreis', [4], 'Как работает цепь', 'Den Stromkreis verstehen', 'Ток идёт только по замкнутому кругу. Последовательно ток везде одинаковый, параллельно — напряжение.'],
   ['sz_erkennen', 6, 'schaltzeichen', [0], 'Значок → деталь', 'Schaltzeichen erkennen', 'Лампа — круг с крестом, мотор — круг с M, резистор — прямоугольник, диод — треугольник с чертой.'],
   ['sz_zuordnen', 6, 'schaltzeichen', [1], 'Деталь → значок', 'Schaltzeichen zuordnen', 'Наоборот: по названию найди значок. Батарея — длинная (+) и короткая черта, предохранитель — прямоугольник с линией насквозь.'],
-  ['acdc_d', 6, 'acdc', [], 'Постоянный и переменный ток', 'Gleich- und Wechselstrom', 'Батарейка — постоянный ток (DC, =), розетка — переменный (AC, ~) 230 В, 50 Гц.'],
+  ['acdc_d', 6, 'acdc', [], 'Постоянный и переменный ток', 'Gleich- und Wechselstrom', 'Батарея и бортовая сеть — постоянный ток (DC, =). Генератор и электромотор — переменный (AC, ~); выпрямитель делает AC → DC, инвертор — DC → AC. Сеть — 50 Гц.'],
 
-  /* ── Этап 8: расчёты по электрике и безопасность ── */
-  ['ohm_i', 7, 'ohm', [0], 'Закон Ома: найти ток', 'Strom berechnen', 'I = U / R: 230 В / 46 Ом = 5 А.'],
+  /* ── Этап 8: расчёты по автоэлектрике и безопасность ── */
+  ['ohm_i', 7, 'ohm', [0], 'Закон Ома: найти ток', 'Strom berechnen', 'I = U / R: 12 В / 4 Ом = 3 А.'],
   ['ohm_u', 7, 'ohm', [1], 'Закон Ома: найти напряжение', 'Spannung berechnen', 'U = R · I: 6 Ом · 2 А = 12 В.'],
   ['ohm_r', 7, 'ohm', [2], 'Закон Ома: найти сопротивление', 'Widerstand berechnen', 'R = U / I: 12 В / 0,5 А = 24 Ом.'],
   ['ohm_ma', 7, 'ohm', [3], 'Ток в миллиамперах', 'Strom in mA', 'Вольты / килоомы = миллиамперы: 9 В / 3 кОм = 3 мА.'],
   ['reihe', 7, 'stromkreis', [0, 2], 'Последовательное соединение', 'Reihenschaltung', 'R = R₁ + R₂, потом I = U / R.'],
   ['parallel', 7, 'stromkreis', [1, 3], 'Параллельное соединение', 'Parallelschaltung', 'R = R₁ · R₂ / (R₁ + R₂) — меньше самого маленького; токи складываются.'],
-  ['leist_i', 7, 'leistung', [0, 3], 'Ток по мощности', 'Strom aus der Leistung', 'I = P / U: 2300 Вт / 230 В = 10 А. Киловатты сначала переведи в ватты.'],
+  ['leist_i', 7, 'leistung', [0, 3], 'Ток по мощности', 'Strom aus der Leistung', 'I = P / U: 300 Вт / 12 В = 25 А. Киловатты сначала переведи в ватты.'],
   ['leist_p', 7, 'leistung', [1], 'Мощность', 'Leistung berechnen', 'P = U · I: 12 В · 2 А = 24 Вт.'],
-  ['absicherung', 7, 'leistung', [2], 'Сколько выдержит предохранитель', 'Absicherung', 'P max = 230 В · ток предохранителя: 16 А → 3680 Вт.'],
+  ['absicherung', 7, 'leistung', [2], 'Сколько выдержит предохранитель', 'Absicherung', 'P max = напряжение · ток предохранителя: 12 В · 15 А = 180 Вт.'],
   ['kwh', 7, 'arbeit', [0, 2, 3], 'Энергия в кВт·ч', 'Energie in kWh', 'W = P (кВт) · t (ч). Вт·ч : 1000 = кВт·ч; минуты переведи в часы.'],
-  ['stromkosten', 7, 'arbeit', [1], 'Стоимость электричества', 'Stromkosten', 'Стоимость = кВт·ч · цена за кВт·ч: 6 · 0,35 € = 2,10 €.'],
-  ['regeln5', 7, 'sicherheit', [0, 1], '5 правил безопасности', 'Die fünf Sicherheitsregeln', 'Freischalten → gegen Wiedereinschalten sichern → Spannungsfreiheit feststellen → erden und kurzschließen → abdecken/abschranken.'],
-  ['schutz', 7, 'sicherheit', [2, 3], 'Цвета проводов и защита', 'Aderfarben und Schutz', 'PE — зелёно-жёлтый, N — синий, L — коричневый. УЗО срабатывает при 30 мА; около 50 мА через тело опасно для жизни.'],
+  ['stromkosten', 7, 'arbeit', [1], 'Стоимость зарядки', 'Ladekosten', 'Стоимость = кВт·ч · цена за кВт·ч: 11 кВт · 3 ч = 33 кВт·ч · 0,35 € = 11,55 €.'],
+  ['regeln5', 7, 'sicherheit', [0, 1], '5 правил безопасности', 'Die fünf Sicherheitsregeln', 'Freischalten → gegen Wiedereinschalten sichern → Spannungsfreiheit feststellen → erden und kurzschließen → abdecken/abschranken. У электромобиля — по инструкции и только с HV-допуском.'],
+  ['schutz', 7, 'sicherheit', [2, 3], 'Батарея и высокое напряжение', 'Batterie und Hochvolt', 'Батарею отключают с минуса, подключают с плюса. При зарядке — водород, без искр. Оранжевые провода — Hochvolt (выше 60 В DC). Около 50 мА через тело опасно для жизни.'],
   ['sensor_aktor', 7, 'sensor', [0, 1, 2, 3], 'Sensor или Aktor', 'Sensor oder Aktor', 'Измеряет, замечает → Sensor. Двигает, включает, светит → Aktor. EVA: Eingabe — Verarbeitung — Ausgabe.'],
 
   /* ── Этап 9: логика, внимательность, немецкий, общие знания ── */

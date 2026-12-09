@@ -2976,6 +2976,39 @@ table.rt.au-tbl td, table.rt.au-tbl th { white-space: normal; text-align: left; 
 .au-learned { align-self: stretch; padding: 14px; font-size: 16px; }
 .au-si.next { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(108,99,255,.25); }
 .au-si-c { min-width: 22px; font-size: 12.5px; }
+/* Ausbildung: курс Kfz-Mechatroniker */
+.au-kfzcard { background: linear-gradient(135deg, rgba(245,165,36,.2), rgba(108,99,255,.14)); border-color: rgba(245,165,36,.55); }
+.au-kfzcard:hover { border-color: #f5a524; }
+.au-kfzcard .au-pc-go { color: #f5a524; }
+.au-lfb { display: inline-block; font-size: 11.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px; vertical-align: middle; color: #fff; background: #d98a0b; letter-spacing: .3px; }
+.au-buch { font-size: 14px; line-height: 1.55; background: rgba(245,165,36,.07); border-color: rgba(245,165,36,.35); }
+.au-buch .br-note { display: block; margin-top: 4px; }
+.au-lfs { display: flex; flex-direction: column; gap: 8px; }
+.au-lfsec { border-radius: 14px; background: var(--card); border: 1px solid var(--border); }
+.au-lfsec.cur { border-color: rgba(108,99,255,.55); }
+.au-lfsec.done { border-color: rgba(78,203,113,.45); }
+.au-lfsec > summary { display: flex; align-items: center; gap: 12px; padding: 12px 14px; cursor: pointer; list-style: none; }
+.au-lfsec > summary::-webkit-details-marker { display: none; }
+.au-lfsec > summary::after { content: '▾'; color: var(--text-muted); font-size: 14px; transition: transform .15s; }
+.au-lfsec:not([open]) > summary::after { transform: rotate(-90deg); }
+.au-lfno { flex: 0 0 auto; min-width: 46px; text-align: center; font-weight: 800; font-size: 13px; padding: 6px 8px; border-radius: 10px; background: var(--bg3); border: 1px solid var(--border); }
+.au-lfsec.cur .au-lfno { color: #fff; background: var(--accent); border-color: var(--accent); }
+.au-lfsec.done .au-lfno { color: var(--correct); background: rgba(78,203,113,.15); border-color: var(--correct); }
+.au-lf-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.au-lf-t b { font-size: 14.5px; line-height: 1.35; }
+.au-lf-t small { font-size: 12px; color: var(--text-muted); line-height: 1.35; }
+.au-lf-m { font-size: 12.5px; color: var(--text-muted); white-space: nowrap; display: flex; align-items: center; gap: 6px; }
+.au-lf-m .au-here { margin-left: 0; }
+.au-lfsec > .au-st-goal { margin: 0 14px 8px; }
+.au-lfsec > .au-st-items { padding: 0 14px 14px; }
+.au-si-lesson { background: rgba(108,99,255,.07); }
+@media (max-width: 600px) {
+  .au-lfsec > summary { gap: 8px; padding: 10px; flex-wrap: wrap; }
+  .au-lf-t { flex-basis: calc(100% - 90px); }
+  .au-lf-m { width: 100%; justify-content: flex-end; }
+  .au-lfsec > .au-st-goal { margin: 0 10px 8px; }
+  .au-lfsec > .au-st-items { padding: 0 10px 10px; }
+}
 
 /* ══ Кроссворды (Kreuzworträtsel) ══ */
 .kw-wrap { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
