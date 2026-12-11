@@ -2184,6 +2184,7 @@ function getAvailableWords(cat) {
   const p = loadProg();
   const isDeferredCat = cat.category === 'deferred';
   return (cat.words||[]).filter(w => {
+    if (cat.mode === 'conjugation' && !w.conj) return false;   // спряжение: только глаголы с таблицей форм
     if (p[w.id] && p[w.id].status === 'learned') return false;
     if (!isDeferredCat && isDeferred(w.id)) return false; // отложенные не показываем в обычных категориях
     return true;
@@ -2193,8 +2194,6 @@ function getAvailableWords(cat) {
 /* Модалка выбора количества слов перед началом занятия —
    открывается вместо прямого старта на всех точках входа в категорию */
 function openSessionSizeModal(cat) {
-  // Спряжение глаголов — отдельный фиксированный режим, выбор размера тут не нужен
-  if (cat.mode === 'conjugation') { startSession(cat); return; }
   const total = getAvailableWords(cat).length;
   if (total <= 1) { startSession(cat); return; } // выбирать не из чего — сразу начинаем
 
@@ -2230,7 +2229,8 @@ function renderSessionPicker(cat) {
   $('session-pick-list').innerHTML = words.map(w => {
     const tr = cardTr(w);
     const art = w.article && w.article !== '-' ? `<span class="art-${w.article}">${w.article}</span> ` : '';
-    const forms = w.forms ? ` <span class="ssm-pick-forms">· ${escapeHtml(w.forms.praes)} · ${escapeHtml(w.forms.perf)}</span>` : '';
+    const forms = w.forms ? ` <span class="ssm-pick-forms">· ${escapeHtml(w.forms.praes)} · ${escapeHtml(w.forms.perf)}</span>`
+      : cat.mode === 'conjugation' && w.conj ? ` <span class="ssm-pick-forms">· du ${escapeHtml(w.conj.du)} · er ${escapeHtml(w.conj.er)}</span>` : '';
     return `<label class="ssm-pick-item" data-search="${escapeHtml(normAnswer(w.word + ' ' + tr))}">
       <input type="checkbox" value="${w.id}">
       <span class="ssm-pick-word">${art}<b>${escapeHtml(w.word)}</b>${forms}</span>
@@ -2265,7 +2265,7 @@ function startSession(cat, overrideLimit) {
   if (S.screen !== 'cards') S.cardsReturnTo = S.screen;
 
   // Режим спряжения глаголов — сразу печатный тест по всем формам
-  if (cat.mode === 'conjugation') { startConjugation(cat); return; }
+  if (cat.mode === 'conjugation') { startConjugation(cat, overrideLimit); return; }
 
   let active = getAvailableWords(cat);
   if (Array.isArray(overrideLimit)) {
@@ -2640,7 +2640,7 @@ const CONJ_PRONOUNS = [
 ];
 const CONJ = { verbs: [], idx: 0 };
 
-function startConjugation(cat) {
+function startConjugation(cat, overrideLimit) {
   const p = loadProg();
   S.catMode = 'conjugation'; S.catKey = cat.category; S.catRuleId = cat.ruleId || null;
   S.currentCatEmoji = cat.emoji || '🔑';
@@ -2650,8 +2650,17 @@ function startConjugation(cat) {
   $('cards-category-title').textContent = cat.name_ru ? `${cat.name} (${cat.name_ru})` : cat.name;
   $('cards-level-badge').textContent = S.level;
 
-  CONJ.verbs = shuffle((cat.words||[]).filter(w => w.conj && (!p[w.id] || p[w.id].status !== 'learned')));
-  CONJ.idx = 0;
+  let verbs = (cat.words||[]).filter(w => w.conj && (!p[w.id] || p[w.id].status !== 'learned'));
+  if (Array.isArray(overrideLimit)) {             // выбраны конкретные глаголы вручную
+    const picked = new Set(overrideLimit);
+    verbs = verbs.filter(w => picked.has(w.id));
+  }
+  verbs = shuffle(verbs);
+  const limit = Array.isArray(overrideLimit) ? null : overrideLimit != null ? overrideLimit : cat.sessionLimit;
+  if (limit && verbs.length > limit) verbs = verbs.slice(0, limit);
+  CONJ.verbs = verbs; CONJ.idx = 0; CONJ.requeued = new Set();
+  // подсказка «когда какой модальный глагол» — только в карточке модальных глаголов
+  $('conj-legend')?.classList.toggle('hidden', cat.category !== 'modalverben');
 
   show('cards');
   $('session-complete').classList.add('hidden');
