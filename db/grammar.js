@@ -2193,6 +2193,97 @@ sich freuen auf / über · sich interessieren für · sich erinnern an · sich k
     tip_uk: "Учи дієслово одразу з прийменником і відмінком: warten auf + Akk., träumen von + Dat. Питаєш про річ — wo(r) + прийменник (worauf?), про людину — прийменник + wen/wem (auf wen?).",
   },
 
+  {
+    id: "a2_gr_004", level: "A2",
+    title_de: "Konjunktionen: Hauptsatz oder Nebensatz? (weil, dass, obwohl …)",
+    title_ru: "Союзы: куда идёт глагол? (weil, dass, obwohl…)",
+    title_uk: "Сполучники: куди йде дієслово? (weil, dass, obwohl…)",
+    explanation_de: `Konjunktionen verbinden zwei Sätze. Wichtig ist, <b>wo das konjugierte Verb steht</b>.
+• <b>und, oder, aber, denn, sondern</b> verbinden zwei Hauptsätze. Sie stehen auf Position 0 und zählen nicht: das Verb bleibt auf <span style="color:#4ade80"><b>Position 2</b></span>. <em>Ich bleibe zu Hause, denn es <b>ist</b> kalt.</em>
+• <b>weil, dass, wenn, ob, als, obwohl, damit, bevor, nachdem, während, sobald, seit, falls</b> leiten einen Nebensatz ein: das konjugierte Verb steht <span style="color:#fbbf24"><b>am Ende</b></span>. <em>Ich bleibe zu Hause, weil es kalt <b>ist</b>.</em>
+• Steht der Nebensatz vorn, beginnt der Hauptsatz mit dem Verb (Verb, Verb): <em>Weil es kalt <b>ist</b>, <b>bleibe</b> ich zu Hause.</em>
+• Vor dem Nebensatz steht immer ein Komma.`,
+    explanation_ru: `Союз соединяет два предложения. Главное в немецком — <b>куда при этом уходит спрягаемый глагол</b>. Союзы бывают двух видов.
+
+<strong>━━━ 1. und, oder, aber, denn, sondern — глагол на 2-м месте ━━━</strong>
+Эти пять союзов стоят «на нулевом месте» — <b>не считаются</b>. После них обычное предложение, глагол на <span style="color:#4ade80"><b>2-м месте</b></span>:
+<em>Ich bleibe zu Hause, <b>denn</b> es <b>ist</b> so kalt.</em>
+<em>Ich möchte kommen, <b>aber</b> ich <b>habe</b> keine Zeit.</em>
+Запомнить: <b>ADUSO</b> — <b>a</b>ber, <b>d</b>enn, <b>u</b>nd, <b>s</b>ondern, <b>o</b>der.
+
+<strong>━━━ 2. weil, dass, wenn, ob… — глагол в конце ━━━</strong>
+Остальные союзы начинают <b>придаточное предложение</b> (Nebensatz). Спрягаемый глагол уходит <span style="color:#fbbf24"><b>в самый конец</b></span>:
+<table style="border-collapse:collapse;width:100%;text-align:left;font-size:15px;margin:6px 0">
+<tr><td style="padding:6px;border:1px solid #2a2f4a;font-weight:800">главное предложение</td><td style="padding:6px;border:1px solid #2a2f4a;font-weight:800">союз … <b style="color:#fbbf24">глагол</b></td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">Ich bleibe zu Hause,</td><td style="padding:6px;border:1px solid #2a2f4a"><b>weil</b> ich müde <b style="color:#fbbf24">bin</b>.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">Ich lerne Deutsch,</td><td style="padding:6px;border:1px solid #2a2f4a"><b>damit</b> ich arbeiten <b style="color:#fbbf24">kann</b>.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">Ich mache Hausaufgaben,</td><td style="padding:6px;border:1px solid #2a2f4a"><b>nachdem</b> ich gegessen <b style="color:#fbbf24">habe</b>.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">Ich rufe dich an,</td><td style="padding:6px;border:1px solid #2a2f4a"><b>wenn</b> ich nach Hause <b style="color:#fbbf24">komme</b>.</td></tr>
+</table>
+• С модальным глаголом и в Perfekt в конце стоит именно спрягаемая часть: …, weil ich arbeiten <b>muss</b> · …, weil ich krank gewesen <b>bin</b>.
+• Отделяемая приставка в придаточном <b>не отделяется</b>: …, weil er früh <b>aufsteht</b>.
+• Перед придаточным <b>всегда запятая</b>.
+
+<strong>━━━ Придаточное впереди: «глагол, глагол» ━━━</strong>
+Если предложение начинается с придаточного, оно занимает 1-е место. Главное предложение тогда начинается <b>сразу с глагола</b>:
+<em>Weil ich müde <b>bin</b>, <b>bleibe</b> ich zu Hause.</em>
+<em>Falls du Hilfe <b>brauchst</b>, <b>ruf</b> mich an.</em>
+
+<strong>━━━ Похожие пары ━━━</strong>
+• <b>weil</b> и <b>denn</b> — оба «потому что», но после weil глагол в конце, после denn — на 2-м месте.
+• <b>als</b> — «когда» <u>один раз в прошлом</u> (Als ich ein Kind war…), <b>wenn</b> — «когда» <u>каждый раз</u> или в будущем, а ещё «если».
+• <b>wenn</b> — «если» вообще, <b>falls</b> — «если вдруг, на случай если».
+• <b>dass</b> — «что» (Ich hoffe, dass…), <b>ob</b> — «ли» (Ich weiß nicht, ob…).
+• <b>sondern</b> — «а» только после отрицания (nicht / kein): Ich trinke keinen Tee, sondern Kaffee. В остальных случаях «а, но» — <b>aber</b>.
+• <b>seit</b> — «с тех пор как» (союз), <b>seitdem</b> — «с тех пор» (наречие, глагол сразу после него: Seitdem <b>sind</b> wir Freunde).
+• <b>deshalb, trotzdem, dann</b> — не союзы, а наречия: они сами занимают 1-е место, глагол сразу за ними: Es regnet, deshalb <b>bleibe</b> ich zu Hause.`,
+    explanation_uk: `Сполучник з'єднує два речення. Головне в німецькій — <b>куди при цьому йде відмінюване дієслово</b>. Сполучники бувають двох видів.
+
+<strong>━━━ 1. und, oder, aber, denn, sondern — дієслово на 2-му місці ━━━</strong>
+Ці п'ять сполучників стоять «на нульовому місці» — <b>не рахуються</b>. Після них звичайне речення, дієслово на <span style="color:#4ade80"><b>2-му місці</b></span>:
+<em>Ich bleibe zu Hause, <b>denn</b> es <b>ist</b> so kalt.</em>
+<em>Ich möchte kommen, <b>aber</b> ich <b>habe</b> keine Zeit.</em>
+Запам'ятати: <b>ADUSO</b> — <b>a</b>ber, <b>d</b>enn, <b>u</b>nd, <b>s</b>ondern, <b>o</b>der.
+
+<strong>━━━ 2. weil, dass, wenn, ob… — дієслово в кінці ━━━</strong>
+Решта сполучників починають <b>підрядне речення</b> (Nebensatz). Відмінюване дієслово йде <span style="color:#fbbf24"><b>в самий кінець</b></span>:
+<table style="border-collapse:collapse;width:100%;text-align:left;font-size:15px;margin:6px 0">
+<tr><td style="padding:6px;border:1px solid #2a2f4a;font-weight:800">головне речення</td><td style="padding:6px;border:1px solid #2a2f4a;font-weight:800">сполучник … <b style="color:#fbbf24">дієслово</b></td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">Ich bleibe zu Hause,</td><td style="padding:6px;border:1px solid #2a2f4a"><b>weil</b> ich müde <b style="color:#fbbf24">bin</b>.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">Ich lerne Deutsch,</td><td style="padding:6px;border:1px solid #2a2f4a"><b>damit</b> ich arbeiten <b style="color:#fbbf24">kann</b>.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">Ich mache Hausaufgaben,</td><td style="padding:6px;border:1px solid #2a2f4a"><b>nachdem</b> ich gegessen <b style="color:#fbbf24">habe</b>.</td></tr>
+<tr><td style="padding:6px;border:1px solid #2a2f4a">Ich rufe dich an,</td><td style="padding:6px;border:1px solid #2a2f4a"><b>wenn</b> ich nach Hause <b style="color:#fbbf24">komme</b>.</td></tr>
+</table>
+• З модальним дієсловом і в Perfekt у кінці стоїть саме відмінювана частина: …, weil ich arbeiten <b>muss</b> · …, weil ich krank gewesen <b>bin</b>.
+• Відокремлюваний префікс у підрядному <b>не відокремлюється</b>: …, weil er früh <b>aufsteht</b>.
+• Перед підрядним <b>завжди кома</b>.
+
+<strong>━━━ Підрядне спереду: «дієслово, дієслово» ━━━</strong>
+Якщо речення починається з підрядного, воно займає 1-ше місце. Головне речення тоді починається <b>одразу з дієслова</b>:
+<em>Weil ich müde <b>bin</b>, <b>bleibe</b> ich zu Hause.</em>
+<em>Falls du Hilfe <b>brauchst</b>, <b>ruf</b> mich an.</em>
+
+<strong>━━━ Схожі пари ━━━</strong>
+• <b>weil</b> і <b>denn</b> — обидва «бо, тому що», але після weil дієслово в кінці, після denn — на 2-му місці.
+• <b>als</b> — «коли» <u>один раз у минулому</u> (Als ich ein Kind war…), <b>wenn</b> — «коли» <u>щоразу</u> або в майбутньому, а ще «якщо».
+• <b>wenn</b> — «якщо» взагалі, <b>falls</b> — «якщо раптом, на випадок якщо».
+• <b>dass</b> — «що» (Ich hoffe, dass…), <b>ob</b> — «чи» (Ich weiß nicht, ob…).
+• <b>sondern</b> — «а» тільки після заперечення (nicht / kein): Ich trinke keinen Tee, sondern Kaffee. В інших випадках «а, але» — <b>aber</b>.
+• <b>seit</b> — «відтоді як» (сполучник), <b>seitdem</b> — «відтоді» (прислівник, дієслово одразу після нього: Seitdem <b>sind</b> wir Freunde).
+• <b>deshalb, trotzdem, dann</b> — не сполучники, а прислівники: вони самі займають 1-ше місце, дієслово одразу за ними: Es regnet, deshalb <b>bleibe</b> ich zu Hause.`,
+    examples: [
+      { de: "Ich bleibe zu Hause, weil ich müde bin.",          ru: "weil → глагол в конце." },
+      { de: "Ich bleibe zu Hause, denn ich bin müde.",          ru: "denn → глагол на 2-м месте." },
+      { de: "Weil ich müde bin, bleibe ich zu Hause.",          ru: "придаточное впереди → «глагол, глагол»." },
+      { de: "Ich weiß nicht, ob er Zeit hat.",                  ru: "ob = «ли»." },
+      { de: "Als ich ein Kind war, spielte ich viel draußen.",  ru: "als — один раз в прошлом." },
+      { de: "Ich trinke keinen Tee, sondern Kaffee.",           ru: "sondern — после отрицания." },
+    ],
+    tip_de: "aber, denn, und, sondern, oder (ADUSO) → Verb auf Position 2. Alle anderen (weil, dass, wenn, ob, obwohl …) → Verb am Ende. Nebensatz vorn → Verb, Verb.",
+    tip_ru: "aber, denn, und, sondern, oder (ADUSO) — глагол на 2-м месте. Все остальные (weil, dass, wenn, ob, obwohl…) — глагол в конце. Придаточное впереди — «глагол, глагол».",
+    tip_uk: "aber, denn, und, sondern, oder (ADUSO) — дієслово на 2-му місці. Усі інші (weil, dass, wenn, ob, obwohl…) — дієслово в кінці. Підрядне спереду — «дієслово, дієслово».",
+  },
+
   // ════════════════════════════════════════
   //  СЮДА ДОБАВЛЯЙ СВОИ ПРАВИЛА:
   // ════════════════════════════════════════

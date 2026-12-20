@@ -24,3 +24,12 @@ nz_163 | [S Ich] [V möchte] [Z nach Italien] [V fahren]. [A Was] [V meinst] [S 
 nz_166 | [V Kennst] [S du] [A dieses Sprichwort]?
 nz_168 | „Komm her!“ [V ist] [E ein Befehl].
 nz_169 | [E Was] [V ist] [S der Unterschied]?
+nz_971 | Als [S ich] [E ein Kind] [V war], [V spielte] [S ich] [Z viel draußen].
+konjunktionen:nz_971 | Als [S ich] [E ein Kind] [V war], [V spielte] [S ich] [Z viel draußen].
+nz_977 | [S Ich] [V rufe] [A dich] [V an], sobald [S ich] [Z zu Hause] [V bin].
+konjunktionen:nz_977 | [S Ich] [V rufe] [A dich] [V an], sobald [S ich] [Z zu Hause] [V bin].
+konjunktionen:tb3_290 | [S Ich] [V rufe] [A dich] [V an], wenn [S ich] [E fertig] [V bin].
+konjunktionen:tb_016 | [S Ich] [V trinke] [A Kaffee] und [V esse] [A ein Sandwich].
+konjunktionen:a1_kj_010 | [V Trinkst] [S du] [A Kaffee] oder [V möchtest] [S du] [Z lieber] [A Tee]?
+konjunktionen:a1_kj_013 | [S Ich] [V möchte kommen], aber [S ich] [V habe] [A keine Zeit].
+konjunktionen:nz_150 | [S Ich] [V bleibe] [Z zu Hause], denn [S es] [V ist] [E so kalt].

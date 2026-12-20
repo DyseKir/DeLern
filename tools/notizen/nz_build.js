@@ -150,18 +150,18 @@ const ROLES = {}, CROLES = {};
 const POSN = { n: ['Substantive', 'существительные', 'іменники'], v: ['Verben', 'глаголы', 'дієслова'],
                a: ['Adjektive', 'прилагательные', 'прикметники'], o: ['Sonstiges', 'другое', 'інше'] };
 const THEMES = {
-  notizen: { emoji: '📝', de: 'Meine Notizen', ru: 'Мои записи', uk: 'Мої записи', after: ['schritte', 'schritte3', 'buecher', 'gramkarten'],
+  notizen: { emoji: '📝', de: 'Meine Notizen', ru: 'Мои записи', uk: 'Мої записи', after: ['schritte', 'schritte3', 'schritte4', 'buecher', 'gramkarten'],
     note: ['Wörter aus deinen Notizen, Kursblättern und dem Wörterbuch, nach Themen sortiert.',
            'Слова из твоей тетради, листов с курса, словаря и картинок, разложены по темам.',
            'Слова з твого зошита, аркушів з курсу, словника і картинок, розкладені за темами.'] },
-  buecher: { emoji: '📖', de: 'Mehr Wörter aus den Büchern', ru: 'Ещё слова из учебников', uk: 'Ще слова з підручників', after: ['schritte', 'schritte3'],
+  buecher: { emoji: '📖', de: 'Mehr Wörter aus den Büchern', ru: 'Ещё слова из учебников', uk: 'Ще слова з підручників', after: ['schritte', 'schritte3', 'schritte4'],
     note: ['Wörter aus Texten, Übungen und Beispielsätzen von „Schritte“ und „Aber Hallo“, die nicht im Lernwortschatz stehen — nach Buch und Thema.',
            'Слова из текстов, упражнений и примеров «Schritte» и «Aber Hallo», которых нет в списках слов уроков, — по книгам и темам.',
            'Слова з текстів, вправ і прикладів «Schritte» та «Aber Hallo», яких немає у списках слів уроків, — за книгами й темами.'] },
-  gramkarten: { emoji: '🧠', de: 'Grammatik in Karten', ru: 'Грамматика в карточках', uk: 'Граматика в картках', after: ['schritte', 'schritte3', 'buecher'], keepAll: true,
-    note: ['Wörter zu einem Grammatikthema: reflexive Verben mit mich oder mir, liegen oder legen, Verben mit Präposition. Auf jeder Karte stehen die Formen, und die Taste 📘 öffnet die Regel.',
-           'Слова по одной грамматической теме: возвратные глаголы с mich или mir, liegen или legen, глаголы с предлогами. На каждой карточке есть формы, а кнопка 📘 открывает правило.',
-           'Слова з однієї граматичної теми: зворотні дієслова з mich або mir, liegen або legen, дієслова з прийменниками. На кожній картці є форми, а кнопка 📘 відкриває правило.'] },
+  gramkarten: { emoji: '🧠', de: 'Grammatik in Karten', ru: 'Грамматика в карточках', uk: 'Граматика в картках', after: ['schritte', 'schritte3', 'schritte4', 'buecher'], keepAll: true,
+    note: ['Wörter zu einem Grammatikthema: reflexive Verben mit mich oder mir, liegen oder legen, Verben mit Präposition, Konjunktionen. Auf jeder Karte stehen die Formen, und die Taste 📘 öffnet die Regel.',
+           'Слова по одной грамматической теме: возвратные глаголы с mich или mir, liegen или legen, глаголы с предлогами, союзы. На каждой карточке есть формы, а кнопка 📘 открывает правило.',
+           'Слова з однієї граматичної теми: зворотні дієслова з mich або mir, liegen або legen, дієслова з прийменниками, сполучники. На кожній картці є форми, а кнопка 📘 відкриває правило.'] },
 };
 const TOPIC_DATA = topics.map(T => {
   const o = { id: T.id, de: T.de, ru: T.ru, uk: T.uk, emoji: T.emoji };

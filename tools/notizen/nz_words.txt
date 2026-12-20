@@ -1139,6 +1139,26 @@ v||passen zu
 v||riechen nach
 v||schmecken nach
 
+@konjunktionen|🔀|Konjunktionen: weil, dass, obwohl …|Союзы: weil, dass, obwohl…|Сполучники: weil, dass, obwohl…|full theme=gramkarten level=A2 rule=a2_gr_004 cols=Satz,Andere_Reihenfolge
+o||weil
+o||dass
+o||wenn
+o||ob
+o||als#k
+o||obwohl
+o||damit#k
+o||bevor
+o||nachdem
+o||während
+o||sobald
+o||seit#k
+o||falls
+o||und
+o||oder
+o||aber
+o||denn
+o||sondern
+
 @indefinit|🔎|Jemand, nichts, irgendwo …|Кто-то, ничего, где-то, никогда|Хтось, нічого, десь, ніколи
 o||niemand
 o||etwas

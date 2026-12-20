@@ -1,0 +1,94 @@
+tb4_004 | Kräuterwanderung: [A Gesunde Kräuter] [V finden] [S Sie] [Z in der Natur].
+tb4_009 | [S Man] [V kann] [D dem Radiosender] [V schreiben] und [A Eintrittskarten] [V gewinnen].
+tb4_010 | [S Meine Freunde] [V unternehmen] [A viele schöne Dinge] und [S ich] [V kann] [Z nie] [V mit].
+tb4_012 | [S Meine Freunde] [V unternehmen] [A viele schöne Dinge] und [S ich] [V kann] [Z nie] [V mit].
+tb4_013 | [S Niki] [V kommt] [Z auch] und [V spielt mit].
+tb4_014 | [V Machen] [S Sie] [A Vorschläge] und [V reagieren] [S Sie] [Z positiv] oder [Z negativ].
+tb4_017 | [V Machen] [S Sie] [A Vorschläge] und [V reagieren] [S Sie] [Z positiv].
+tb4_018 | [V Machen] [S Sie] [A Vorschläge] und [V reagieren] [S Sie] [Z negativ].
+tb4_019 | Aber [S du] [V bist] [Z doch] [E erkältet]!
+tb4_021 | [S Ich] [V interessiere] [A mich] [E für Kultur].
+tb4_022 | [S Ein perfektes Wochenende] [V ist] [Z für mich] [E ein Wochenende in der Natur].
+tb4_023 | Ein Besuch in einem Museum oder in der Oper – [Z dafür] [V nehme] [S ich] [D mir] [Z oft] [A Zeit].
+tb4_024 | [S Die Teilnahme] [V ist] [E kostenlos] und [S man] [V muss] [A sich] nicht [V anmelden].
+tb4_025 | [Z Von Soul über Jazz bis hin zu Rock und Pop] [V ist] [Z für alle] [S etwas] [Z dabei].
+tb4_026 | [S Das Ticket] [V gilt] [E als Fahrkarte für alle Busse und Bahnen].
+tb4_028 | [S Sie] [V interessieren] [A sich] [E für Politik, Fotografie oder Sprachen]?
+tb4_030 | [S 30 Straßenkünstlerinnen und -künstler] [V zeigen] [A ihr Können].
+tb4_032 | [S 30 Straßenkünstlerinnen und -künstler aus ganz Europa] [V zeigen] [A ihr Können].
+tb4_036 | [S Mehr als 100 Musikerinnen und Musiker] [V treten] [Z in über 20 Bars, Clubs und Restaurants] [V auf].
+tb4_041 | [A Was] [V soll] [S ich] [D Peter] [Z denn] [Z zum Geburtstag] [V schenken]? [A Einen Liebesroman] vielleicht?
+tb4_043 | [Z Am liebsten] [V mag] [S sie] [A Pudding].
+tb4_045 | [S Mein erster Gedanke] [V war]: Oje, [V ist] [S die] [E hässlich]!
+tb4_049 | Also, [S ich] [V finde] [A einen Rucksack] [E praktischer als einen Koffer].
+tb4_051 | [S Manche] [V erinnern] [A uns] [E an etwas], [S sie] [V erzählen] [A eine Geschichte].
+tb4_052 | 13–14 Uhr Holz & Hammer: Mini-Kurs „Holzarbeiten“.
+tb4_053 | 13–14 Uhr Holz & Hammer: Mini-Kurs „Holzarbeiten“.
+tb4_059 | [S Die Lampe] [V ist] [E fünf Jahre alt], aber [Z in einem guten Zustand].
+tb4_064 | [A Was für einen Briefumschlag] [V soll] [S ich] [V nehmen]?
+tb4_065 | [A Briefmarken für Briefe, Postkarten und Pakete] [V können] [S Sie] [Z in Deutschland] [Z bei der Post] [V kaufen].
+tb4_069 | [A Was für eine Möglichkeit] [V gibt] [S es] [Z denn da]?
+tb4_079 | [A Was für eine Möglichkeit] [V gibt] [S es] [Z denn da]?
+tb4_080 | [A Was für eine Möglichkeit] [V gibt] [S es] [Z denn da]?
+tb4_072 | Guten Tag, [S ich] [V muss] [A einen wichtigen Brief] [V verschicken].
+tb4_073 | [S Wir] [V müssen] [A es] [Z als „Maxibrief International“] [V versenden].
+tb4_075 | [Z Anschließend] [V wird] [S sie] [V gewogen] und [Z in einen Karton] [V verpackt].
+tb4_076 | [S Was] [V ist] [Z in dem Paket] und [A was] [V ist] [S es] [E wert]?
+tb4_083 | [S Ich] [V habe] [D dir] [A eine Sprachnachricht] [Z auf der Mailbox] [V hinterlassen].
+tb4_085 | [V Testen] [S Sie] [A Ihr Wissen] [Z mit unserem kleinen Quiz].
+tb4_086 | [V Testen] [S Sie] [A Ihr Wissen] [Z mit unserem kleinen Quiz].
+tb4_090 | [V Testen] [S Sie] [A Ihr Wissen] [Z mit unserem kleinen Quiz].
+tb4_088 | [S Es] [V tut] [D mir] [Z sehr leid], dass [S ich] nicht [Z zum Elternbeirat] [V kommen kann].
+tb4_093 | [V Sammeln] [S Sie] [A Enten]?
+tb4_096 | [Z Dort] [V ist] [S es] [E kinderfreundlich] und [S es] [V gibt] [A viele Tiere]: Kühe, Pferde, Schafe, Hunde und Katzen.
+tb4_098 | [A Die griechische Münze] [V findet] [S sie] [E am schönsten].
+tb4_100 | [S Sie] [V hat] [Z immer] [A Sorge], dass [S ich] [V friere].
+tb4_105 | Mama, [S ich] [V bin] [Z auf dem Bürgersteig] [V gestürzt].
+tb4_106 | [V Kleb] [Z gleich] [A ein Pflaster] [Z darauf].
+tb4_113 | [S Die Fußgängerin] [V geht] [Z über die Straße].
+tb4_114 | [D Mir] [V ist aufgefallen], dass [S viele] [A einen Strafzettel] [Z für zu schnelles Fahren] [V riskieren].
+tb4_118 | [V Gibt] [S es] [A Unterschiede] [Z zwischen Stadt und Land]?
+tb4_124 | [Z In der Nacht] [V war] [S die Autobahn A72] [Z zwischen Wildenfels und Hartenstein] [Z komplett] [V gesperrt].
+tb4_125 | [S Die Autofahrer] [V mussten] [Z stundenlang] [Z in ihren Wagen] [V warten].
+tb4_128 | [Z Wegen Bauarbeiten] [V gibt] [S es] [A Stau] [Z auf der A3].
+tb4_129 | [S Sturm] und [S Eis] [V haben] [Z gestern] [E für Chaos] [Z auf Deutschlands Straßen] [V gesorgt].
+tb4_131 | [S Sturm] und [S Eis] [V haben] [Z gestern] [E für Chaos] [Z auf Deutschlands Straßen] [V gesorgt].
+tb4_137 | [S Dichter Nebel] [V verhindert] [A Starts und Landungen] [Z am Flughafen].
+tb4_138 | [S Dichter Nebel] [V verhindert] [A Starts und Landungen] [Z am Flughafen].
+tb4_142 | [S Dichter Nebel] [V verhindert] [A Starts und Landungen] [Z am Flughafen].
+tb4_148 | [S Dichter Nebel] [V verhindert] [A Starts und Landungen] [Z am Flughafen].
+tb4_139 | [S Es] [V kommt] [E zu Verspätungen] [Z bei Abflügen und Landungen].
+tb4_143 | [Z Zurzeit] [V können] [S keine Maschinen] [V starten] oder [V landen].
+tb4_144 | [Z Zurzeit] [V können] [S keine Maschinen] [V starten] oder [V landen].
+tb4_145 | [Z In Luzern] [V ist] [S es] [Z zurzeit] [Z jeden Morgen] [E so neblig], dass [S man] [A die Hand] [Z vor den Augen] nicht [V sieht]!
+tb4_153 | [V Erleben] [S Sie] [A schöne Wandertouren] [Z in Berg und Tal].
+tb4_161 | [V Erleben] [S Sie] [A schöne Wandertouren] [Z in Berg und Tal].
+tb4_154 | [S Sie] [V baden] und [V spielen] [Z den ganzen Tag] [Z im Sand].
+tb4_156 | [S Wir] [V leben] [Z in Luxemburg] und [V fahren] [Z jedes Jahr] [Z in den Süden].
+tb4_163 | [S Wir] [V könnten] [Z aber natürlich auch] [A Kanufahren oder Surfen].
+tb4_168 | Aber [Z für mich] [V ist] [S das] [E kein „echtes“ Meer], weil [S das Wetter] [Z dort] [E sehr schlecht] [V ist].
+tb4_177 | [V Informieren] [S Sie] [A sich] [Z in einem Reisebüro] und [V buchen] [S Sie] [A eine Busfahrt].
+tb4_181 | [E Worauf] [V einigen] [A sich] [S die beiden]?
+tb4_183 | [S Ich] [V bin] [E dafür].
+tb4_184 | [S Ich] [V bin] [E dagegen].
+tb4_186 | [A Was] [V kostet] [S ein Girokonto] [Z bei deiner Bank]?
+tb4_196 | [S Er] [V gibt] [Z am meisten] [Z für Miete, Auto, Gas, Versicherung] [V aus].
+tb4_197 | [V Tippen] [S Sie] [A Ihre Geheimzahl] [V ein].
+tb4_199 | [A Was] [S du] [Z heute] [V kannst besorgen], [A das] [V verschiebe] nicht [Z auf morgen].
+tb4_200 | [Z Zum Schluss] [V wird] [Z sogar] [S Frau Sicinskis Frage zu der Abbuchung] [V beantwortet].
+tb4_202 | [S Sie] [V bringen] [A ihr Auto] [Z vor dem Urlaub] [Z zur Kontrolle] [Z in eine Werkstatt].
+tb4_203 | [S Manche Hersteller] [V empfehlen] [A eine Inspektion] [Z nach 20.000 gefahrenen Kilometern].
+tb4_204 | [Z Bei einer Inspektion] [V wird] [Z zum Beispiel] [S das Öl] [V kontrolliert] und [V gewechselt].
+tb4_205 | [S Sie] [V lassen] [D sich] [Z von mir] [A ein ganzes Menü] [V bringen] und [V haben] [A kein Geld] [Z dabei]?
+tb4_206 | [S Der Ober] [V will] [A die Polizei] [V rufen].
+tb4_210 | [S Meine beste Freundin Katrin und ich] [V kennen] [A uns] [Z schon seit der Kindheit].
+tb4_211 | [S Das] [V ist] [E schön]! Mal sehen, [A was] [D uns] [S die Zukunft] [V bringt].
+tb4_213 | Unsere Umfrage der Woche: [A Welches Foto] [V haben] [S Sie] [Z immer] [Z dabei]?
+tb4_215 | [Z Vor vier Jahren] [V haben] [S wir] [A uns] [Z zufällig] [Z in einem Lokal] [V getroffen].
+tb4_216 | [Z Mit niemandem] [V konnte] [S ich] [Z so viel] [V lachen] [Z wie mit Katrin]. [S Wir] [V haben] [A viel Quatsch] [Z zusammen] [V gemacht].
+tb4_219 | [S Ich] [V hatte] [Z mit meinem ersten Ehemann] [Z oft] [A Streit].
+tb4_220 | Im Gegenteil. [A Dich] [V ruft] [Z alle fünf Minuten] [S jemand] [V an].
+tb4_221 | Ein Ratschlag: [S Sie] [V sollten] [A sich] [Z mehr] [V bewegen].
+tb4_224 | [E Beliebt] [V sind] [Z außerdem] [S Begriffe aus den Bereichen Märchen und Essen].
+tb4_225 | [S Viele Frauen und Männer] [V möchten], dass [S man] [A sie] [Z eher] nicht [Z mit Kosenamen] [V anspricht].
+tb4_226 | [D Dir] [V ist] [S es] [E egal], dass [S ich] [A das] nicht [V machen kann]?

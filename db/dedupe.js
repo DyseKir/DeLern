@@ -3,7 +3,7 @@
    Учебники и «Мои записи» используют те же id, что и основные карточки
    (прогресс общий). Здесь слово остаётся только в карточке с наивысшим
    приоритетом и убирается из остальных:
-     учебник A1 → учебник A2.1 → основные карточки → «Мои записи».
+     учебник A1 → учебник A2.1 → учебник A2.2 → основные карточки → «Мои записи».
    Не трогаем особые карточки-упражнения: спряжение, притяжательные,
    «Неправильные глаголы» (там важны формы, это справочный список)
    и «Грамматику в карточках» (keepAll: sich + Akk/Dat, liegen/legen …) —
@@ -15,7 +15,7 @@
   // полный (нечищеный) набор — для справочных таблиц, генератора и игр, которые берут слова по названию карточки
   window.VOCAB_FULL = V.map(c => ({ ...c, words: c.words.slice() }));
   const exempt = c => c.mode === 'conjugation' || c.mode === 'possessive' || c.category === 'unreg_verben_v' || c.keepAll;
-  const rank = c => c.category.startsWith('schritte_') ? 0 : c.category.startsWith('schritte3_') ? 1
+  const rank = c => c.category.startsWith('schritte_') ? 0 : c.category.startsWith('schritte3_') ? 1 : c.category.startsWith('schritte4_') ? 1.5
                   : c.category.startsWith('notiz_') ? 3 : 2;
   const owner = {};
   V.filter(c => !exempt(c))

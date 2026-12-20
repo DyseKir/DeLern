@@ -1,0 +1,432 @@
+# Учебник «Schritte international Neu 4» (A2.2), Lernwortschatz уроков 8–14, по темам (по смыслу).
+# @тема|эмодзи|DE|RU|UK, затем pos|артикль|слово|пример (pos: n/v/a/o)
+
+@wochenende|🎉|Am Wochenende & Freizeit|Выходные и досуг|Вихідні та дозвілля
+n|die|Disko|Sie wäre gern in der Disko.
+n|die|Diskothek|Am Samstag gehen wir in die Diskothek.
+n|die|Bar|Wir könnten am Freitag in eine Bar gehen.
+n|die|Kneipe|Sie konnten mit ihren Freunden nicht in die Kneipe gehen.
+n|der|See|Da wäre ich viel lieber im Schwimmbad oder an einem See.
+n|die|Radtour|Was machst du denn heute? – Eine Radtour.
+n|der|Flohmarkt|Ich gehe auf den Flohmarkt.
+n|die|Wanderung|Kräuterwanderung: Gesunde Kräuter finden Sie in der Natur.
+n|die|Rundfahrt|Am Sonntag mache ich eine Rundfahrt.
+n|der|Vorschlag|Welche Vorschläge machen Tim und Paul?
+n|der|Treffpunkt|Treffpunkt: Rathaus.
+n|das|Programm|Ich suche eine Zeitung mit dem Freizeitprogramm für Sonntag.
+n|der|Fan|Endlich wieder Kino für alle Filmfans.
+n|das|Spielzeug|Auf dem Flohmarkt finden Sie Kleidung, Spielzeug und CDs.
+n|die|CD|Auf dem Flohmarkt finden Sie Kleidung, Spielzeug und CDs.
+n|die|Eintrittskarte|Man kann dem Radiosender schreiben und Eintrittskarten gewinnen.
+n|der|Sender|Man kann dem Radiosender schreiben und Eintrittskarten gewinnen.
+n|das|Ding|Meine Freunde unternehmen viele schöne Dinge und ich kann nie mit.
+n|die|Wäsche|Ich muss einkaufen, sauber machen und Wäsche waschen.
+v||ausgehen|Ich würde gern mal wieder abends mit Freunden ausgehen.
+v||verbringen|Ich würde viel Zeit mit meiner Tochter verbringen.
+v||unternehmen|Meine Freunde unternehmen viele schöne Dinge und ich kann nie mit.
+v||mitspielen|Niki kommt auch und spielt mit.
+v||vorschlagen|Also, ich schlage vor, wir kaufen eine Karte fürs Kino.
+v||reagieren|Machen Sie Vorschläge und reagieren Sie positiv oder negativ.
+v||faulenzen|Ich möchte am Wochenende faulenzen.
+a||einverstanden|Einverstanden. Das machen wir.
+a||positiv|Machen Sie Vorschläge und reagieren Sie positiv.
+a||negativ|Machen Sie Vorschläge und reagieren Sie negativ.
+a||erkältet sein|Aber du bist doch erkältet!
+a||ständig|Trotzdem chattet er ständig mit Freunden.
+o||trotzdem|Tim muss lernen. Trotzdem spielt er mit Betty und Paul.
+o||wochentags|Wochentags gibt es ein Programm für Kinder.
+
+@kultur|🎭|Kultur, Kurse & Veranstaltungen|Культура, курсы и мероприятия|Культура, курси й заходи
+n|die|Kultur|Ich interessiere mich für Kultur.
+n|die|Natur|Ein perfektes Wochenende ist für mich ein Wochenende in der Natur.
+n|die|Oper|Ein Besuch in einem Museum oder in der Oper – dafür nehme ich mir oft Zeit.
+n|das|Rathaus|Treffpunkt: Rathaus.
+n|die|Teilnahme|Die Teilnahme ist kostenlos und man muss sich nicht anmelden.
+n|der|Jazz|Von Soul über Jazz bis hin zu Rock und Pop ist für alle etwas dabei.
+n|die|Bahn|Das Ticket gilt als Fahrkarte für alle Busse und Bahnen.
+n|die|Volkshochschule|Lukas geht zu einem Politikkurs an der Volkshochschule.
+n|die|Politik|Sie interessieren sich für Politik, Fotografie oder Sprachen?
+n|die|Fotografie|Sie interessieren sich für Politik, Fotografie oder Sprachen?
+n|das|Semester|Jetzt einschreiben fürs Herbstsemester!
+n|der|Künstler|30 Straßenkünstlerinnen und -künstler zeigen ihr Können.
+n|die|Künstlerin|Die Künstlerin malt ein Bild.
+n||Europa|30 Straßenkünstlerinnen und -künstler aus ganz Europa zeigen ihr Können.
+n|das|Festival|Ich möchte dort ein Festival besuchen.
+n|die|Ausstellung|Wir können aber auch eine Ausstellung ansehen.
+n|die|Führung|Oder hast du eher Lust auf eine Stadtführung?
+n|das|Stadion|Am liebsten geht sie ins Fußballstadion.
+v||auftreten|Mehr als 100 Musikerinnen und Musiker treten in über 20 Bars, Clubs und Restaurants auf.
+a||offen|Am Samstag bietet die Volkshochschule einen Tag der offenen Tür an.
+a||erforderlich|Eintritt frei, keine Anmeldung erforderlich.
+
+@sachen|🎁|Meine Sachen & Geschenke|Мои вещи и подарки|Мої речі та подарунки
+n|das|Poster|Das ist aber ein tolles Poster.
+n|die|Kerze|Die Kerze ist ganz schön.
+n|die|Brieftasche|Das ist ja eine teure Brieftasche!
+n|das|Feuerzeug|Das ist ja ein tolles Feuerzeug!
+n|die|Kamera|Das ist ja eine tolle Kamera!
+n|der|Bikini|Das ist ja ein schöner Bikini!
+n|der|Rucksack|Also, ich finde einen Rucksack praktischer als einen Koffer.
+n|der|Hut|Also, ich finde einen Hut moderner als eine Mütze.
+n|die|Liebe|Was soll ich Peter denn zum Geburtstag schenken? Einen Liebesroman vielleicht?
+n|der|Roman|Was soll ich Peter denn zum Geburtstag schenken? Einen Liebesroman?
+n|der|PC|Musik für dein Handy, Tablet oder deinen PC.
+n|der|Pudding|Am liebsten mag sie Pudding.
+n|das|Schaufenster|Wählen Sie drei verschiedene Dinge aus dem Schaufenster.
+n|das|Souvenir|Der Mann bringt aus jedem Urlaub ein Souvenir mit.
+n|die|Erinnerung|Es können ganz unterschiedliche Erinnerungen sein, lustige, traurige oder schöne.
+n|der|Gedanke|Mein erster Gedanke war: Oje, ist die hässlich!
+v||einrichten|Wer möchte die Wohnung neu einrichten?
+v||gucken|Guck mal hier: Das sind ja tolle Saftgläser!
+a||scheußlich|Ich finde es scheußlich.
+a||bunt|Ein toller Kerzenständer vielleicht, ein paar bunte Kerzen …
+a||praktisch|Das ist ja eine praktische Brieftasche!
+a||hübsch|Das ist ja ein hübscher Bikini!
+a||spannend|Also, ich finde einen Krimi spannender als einen Liebesroman.
+a||wertvoll|Die Kamera ist besonders wertvoll für mich, weil ich so viele schöne Erinnerungen damit habe.
+a||lieb|Diesen Kugelschreiber habe ich von einer lieben Freundin bekommen.
+a||entfernt|Wer wohnt am weitesten entfernt?
+o||als|Also, ich finde einen Rucksack praktischer als einen Koffer.
+o||damals|Damals ist es mir ziemlich schlecht gegangen.
+o||deshalb|Er ist ganz lieb zu dir und deshalb musst du jetzt mal wieder lachen.
+o||drin|Ich habe den Zettel wieder reingesteckt. Er ist heute noch drin.
+o||manche|Manche erinnern uns an etwas, sie erzählen eine Geschichte.
+
+@material|🪵|Materialien & Eigenschaften|Материалы и свойства|Матеріали та властивості
+n|das|Holz|13–14 Uhr Holz & Hammer: Mini-Kurs „Holzarbeiten“.
+n|der|Hammer|13–14 Uhr Holz & Hammer: Mini-Kurs „Holzarbeiten“.
+n|das|Werkzeug|Mein Mann hätte gern mehr Werkzeug.
+n|das|Metall|Das Metallregal ist 2,20 Meter hoch.
+n|der|Stoff|Hobbyschneiderin sucht bunte Stoffe und eine alte Nähmaschine.
+n|das|Plastik|Die Schüssel ist aus Plastik.
+n|das|Glas|Ich sammle Tiere aus Glas: exotische Vögel.
+n|das|Papier|Die Eintrittskarte ist aus Papier.
+n|die|Lampe|Die Lampe ist fünf Jahre alt, aber in einem guten Zustand.
+n|die|Schüssel|Verkaufe eine neue Salatschüssel mit einem passenden Salatbesteck.
+n|das|Besteck|Verkaufe eine neue Salatschüssel mit einem passenden Salatbesteck.
+n|die|Platte|Der Tisch hat eine ca. 3,5 cm dicke Platte.
+n|die|Höhe|Höhe: 30 cm.
+n|der|Zustand|Die Lampe ist fünf Jahre alt, aber in einem guten Zustand.
+n|die|Qualität|Top-Qualität!
+a||dick|Der Tisch hat eine ca. 3,5 cm dicke Platte.
+a||hart|Dort wird die Banane geerntet, wenn sie noch grün und hart ist.
+a||weich|Dann sind die Bananen „reif“, also gelb und weicher.
+a||reif|Dann sind sie „reif“, also gelb und weicher.
+
+@post|📦|Post, Pakete & Transport|Почта, посылки и перевозка|Пошта, посилки та перевезення
+n|das|Paket|Ich muss noch ein Paket zur Post bringen.
+n|das|Päckchen|Ich möchte ein Päckchen abholen.
+n|der|Brief|Guten Tag, ich muss einen wichtigen Brief verschicken.
+n|der|Briefumschlag|Was für einen Briefumschlag soll ich nehmen?
+n|die|Postkarte|Briefmarken für Briefe, Postkarten und Pakete können Sie in Deutschland bei der Post kaufen.
+n|der|Briefkasten|Der Briefkasten ist an der Ecke.
+n|die|Schere|Die Schere liegt auf dem Tisch.
+n|das|Einschreiben|Dann müssen Sie diesen Brief als Einschreiben senden.
+n|die|Sendung|Diese Sendung soll in fünf Tagen in Kanada sein.
+n|der|Zoll|Da müssen Sie diese Zollinhaltserklärung ausfüllen.
+n|die|Möglichkeit|Was für eine Möglichkeit gibt es denn da?
+n|das|Schiff|Die Bananenkartons werden auf ein Kühlschiff geladen.
+n|die|Ernte|Bis jetzt sind die Bananen seit der Ernte maximal 24 Stunden unterwegs.
+n|die|Fantasie|Machen Sie Fantasiesätze.
+v||verschicken|Guten Tag, ich muss einen wichtigen Brief verschicken.
+v||versenden|Wir müssen es als „Maxibrief International“ versenden.
+v||senden|Sie müssen diesen Brief als Einschreiben senden.
+v||transportieren|Mit dem Flugzeug wird die Post nach Kanada transportiert.
+v||wiegen|Anschließend wird sie gewogen und in einen Karton verpackt.
+v||verpacken|Anschließend wird sie gewogen und in einen Karton verpackt.
+a||wert|Was ist in dem Paket und was ist es wert?
+a||ordentlich|Nie weiß Sandra, wo ihre Sachen sind! Sie ist so unordentlich.
+o||unbedingt|Sie haben einen wichtigen Brief. Er muss unbedingt ankommen.
+o||her|Geben Sie mal her.
+o||was für ein|Was für eine Möglichkeit gibt es denn da?
+o||denn|Was für eine Möglichkeit gibt es denn da?
+
+@medien|📱|Kommunikation & Medien|Общение и медиа|Спілкування та медіа
+n|das|Mobiltelefon|Wie viele Nachrichten werden per Mobiltelefon pro Tag im Durchschnitt verschickt?
+n|das|Handy|Musik für dein Handy, Tablet oder deinen PC.
+n|die|Mail|Wie viele Mails werden weltweit jährlich verschickt?
+n|die|E-Mail|Ich schreibe dir heute Abend eine E-Mail.
+n|der|Chat|Wir schreiben uns jeden Tag im Chat.
+n|die|Mailbox|Ich habe dir eine Sprachnachricht auf der Mailbox hinterlassen.
+n|das|Netzwerk|Wie viele Menschen sind täglich in sozialen Netzwerken unterwegs?
+n|das|Wissen|Testen Sie Ihr Wissen mit unserem kleinen Quiz.
+n|das|Quiz|Testen Sie Ihr Wissen mit unserem kleinen Quiz.
+n|die|Statistik|Ergänzen Sie die Statistik.
+n|der|Erfolg|Ich wünsche dir viel Erfolg bei der Präsentation.
+n|der|Elternbeirat|Es tut mir sehr leid, dass ich nicht zum Elternbeirat kommen kann.
+n|die|Grippe|Ich habe morgen um 15.30 Uhr einen Termin zur Grippeimpfung.
+n|die|Impfung|Ich wollte morgen zur Grippeimpfung kommen.
+n|das|Konsulat|Ich kann nicht kommen, weil ich dringend zum Konsulat muss.
+v||testen|Testen Sie Ihr Wissen mit unserem kleinen Quiz.
+v||sich melden|Ich melde mich wieder.
+a||weltweit|Wie viele Mails werden weltweit jährlich verschickt?
+a||allgemein|Für allgemeine Fragen wählen Sie bitte die Null.
+
+@tiere|🧸|Sammeln, Tiere & Natur|Коллекции, животные и природа|Колекції, тварини та природа
+n|das|Tier|Ich sammle Tiere aus Glas: exotische Vögel.
+n|das|Haustier|Wenn ich noch einmal zwanzig wäre, hätte ich ein Haustier.
+n|der|Vogel|Ich sammle Tiere aus Glas: exotische Vögel.
+n|die|Ente|Sammeln Sie Enten?
+n|der|Bär|Sammeln Sie Teddybären?
+n|der|Elefant|In Thailand ist der Elefant ein Symbol für Glück, Kraft und Energie.
+n|der|Zoo|Ich gehe gern in den Zoo.
+n|der|Tiger|Tommy mag Tiger. Deshalb möchte er in den Zoo gehen.
+n|das|Zebra|Tiger und Zebras sind meine Lieblingstiere.
+n|die|Kuh|Dort ist es kinderfreundlich und es gibt viele Tiere: Kühe, Pferde, Schafe, Hunde und Katzen.
+n|das|Pferd|Dort ist es kinderfreundlich und es gibt viele Tiere: Kühe, Pferde, Schafe, Hunde und Katzen.
+n|das|Schaf|Dort ist es kinderfreundlich und es gibt viele Tiere: Kühe, Pferde, Schafe, Hunde und Katzen.
+n|die|Maus|Viele sagen Maus oder Mausi zu ihrer Partnerin / ihrem Partner.
+n|die|Rose|Kauf rote Rosen für Oma. Die mag sie so gern.
+n|das|Blatt|Kinder werden zu kleinen Sammlern, z. B. von Stofftieren, schönen Steinen oder Blättern.
+n|der|Stern|Mir gefällt die Dose mit den Sternen.
+n|der|Himmel|Mit 16 Jahren war ich auf meinem ersten Festival: drei Tage bei blauem Himmel und Sonne.
+n|der|Punkt|Wie heißt denn dieser Vogel mit den kleinen weißen Punkten?
+n|die|Münze|Die griechische Münze findet sie am schönsten.
+n|die|Eisenbahn|Der Mann kauft die Eisenbahnen nur online.
+n|die|Sorge|Sie hat immer Sorge, dass ich friere.
+v||frieren|Mit dem warmen Pulli frierst du bestimmt nicht mehr.
+a||orange|Mir gefällt die orange Dose.
+o||un-|Ich sammle nichts. Sammeln finde ich uninteressant.
+
+@weg|🧭|Weg beschreiben & kleine Unfälle|Как пройти и мелкие происшествия|Як пройти та дрібні пригоди
+n|die|Richtung|Mein Navi hat mich in die falsche Richtung geschickt.
+n|der|Fluss|Dann fährst du den Fluss entlang.
+n|die|Kreuzung|Immer geradeaus bis zur Kreuzung.
+n|die|Ausfahrt|Fahr um den Kreisverkehr herum und nimm die dritte Ausfahrt.
+n|der|Kopierer|Wo ist der Kopierer?
+n|die|Cafeteria|Wo ist die Cafeteria?
+n|der|Bürgersteig|Mama, ich bin auf dem Bürgersteig gestürzt.
+n|der|Radfahrer|Ich bin auf dem Bürgersteig gestürzt, weil so ein blöder Radfahrer nicht aufgepasst hat.
+n|das|Rad|Ein super Rad!
+n|das|Knie|Mein Knie blutet.
+n|das|Pflaster|Kleb gleich ein Pflaster darauf.
+v||abbiegen|Dort musst du nach links abbiegen.
+v||anschauen|Was kann ich in der Stadt anschauen?
+v||wegfahren|Jemand fährt von der Tankstelle weg.
+v||springen|Ein Hund springt ins Auto.
+v||stürzen|Mama, ich bin auf dem Bürgersteig gestürzt.
+v||kleben|Kleb gleich ein Pflaster darauf.
+v||stehen bleiben|Das Auto ist plötzlich stehen geblieben.
+o||entlang|Geht rechts die Straße entlang bis zum Opernplatz.
+o||an … vorbei|Da kommen Sie an dem kleinen See vorbei.
+o||gegenüber|Der Eingang zum Zoo ist genau gegenüber der S-Bahn-Station.
+
+@verkehr|🚗|Auto & Straßenverkehr|Машина и дорожное движение|Авто та дорожній рух
+n|der|Verkehr|In Deutschland gibt es viel weniger Verkehr.
+n|das|Verkehrsmittel|In meiner Heimat ist das Moped ein sehr wichtiges Verkehrsmittel.
+n|der|Wagen|Die Autofahrer mussten stundenlang in ihren Wagen warten.
+n|das|Moped|In meiner Heimat ist das Moped ein sehr wichtiges Verkehrsmittel.
+n|die|Autobahn|Auf der Autobahn ist eine Baustelle.
+n|die|Baustelle|Auf der Autobahn ist eine Baustelle.
+n|der|Stau|Ich stehe im Stau. Deshalb schaffe ich es nicht zur Teambesprechung.
+n|die|Spur|Deshalb müssen die Autos auf der linken Spur fahren.
+n|die|Fahrbahn|Tiere sind auf der Fahrbahn.
+n|das|Tempo|Ein Freund musste 100 Franken wegen zu hohem Tempo zahlen.
+n|der|Fußgänger|Bei uns bremst kein Autofahrer für einen Fußgänger.
+n|die|Fußgängerin|Die Fußgängerin geht über die Straße.
+n|der|Strafzettel|Mir ist aufgefallen, dass viele einen Strafzettel für zu schnelles Fahren riskieren.
+n|die|Strafe|Weil die Strafen so niedrig sind.
+n|das|Benzin|Zuerst habe ich gedacht: kein Benzin mehr.
+n|die|Batterie|Der Mann vom Pannendienst sagt, dass die Autobatterie leer ist.
+n|der|Unterschied|Gibt es Unterschiede zwischen Stadt und Land?
+n|das|Land|Gibt es Unterschiede zwischen Stadt und Land?
+v||tanken|Ein Mann tankt an der Tankstelle.
+v||überholen|Deshalb müssen die Autos auf der linken Spur fahren und können nicht überholen.
+v||hupen|Immer hupt jemand.
+v||bremsen|Bei uns bremst kein Autofahrer für einen Fußgänger.
+v||auffallen|Was fällt Ihnen am Straßenverkehr in Deutschland auf?
+v||reden|Die Leute reden nicht so viel.
+a||leer|Der Mann vom Pannendienst sagt, dass die Autobatterie leer ist.
+a||rechtzeitig|Stefan kommt nicht rechtzeitig, weil er im Stau steht.
+a||vorsichtig|Deshalb soll man vorsichtig fahren.
+a||komplett|In der Nacht war die Autobahn A72 zwischen Wildenfels und Hartenstein komplett gesperrt.
+a||stundenlang|Die Autofahrer mussten stundenlang in ihren Wagen warten.
+a||anstrengend|Das Autofahren in Deutschland finde ich sehr anstrengend.
+a||furchtbar|Das finde ich furchtbar.
+a||öffentlich|Ich fahre lieber mit den öffentlichen Verkehrsmitteln.
+o||wegen|Wegen Bauarbeiten gibt es Stau auf der A3.
+
+@wetter|⛈️|Wetter & Nachrichten|Погода и новости|Погода та новини
+n|das|Eis|Sturm und Eis haben gestern für Chaos auf Deutschlands Straßen gesorgt.
+n|der|Sturm|Sturm und Eis haben gestern für Chaos auf Deutschlands Straßen gesorgt.
+n|der|Nebel|Dichter Nebel verhindert Starts und Landungen am Flughafen.
+n|das|Gewitter|In der Nacht gibt es dann Gewitter und Starkregen.
+n|die|Hitze|Nach der Hitze kommen von Westen immer mehr Wolken.
+n|das|Chaos|Sturm und Eis haben gestern für Chaos auf Deutschlands Straßen gesorgt.
+n|die|Situation|Besonders schlimm war die Situation in Sachsen.
+n|die|Region|Ab Wochenbeginn steigen die Temperaturen in der Region um Hamburg.
+n|das|Teil|Schon heute Abend gibt es zum Teil kräftigen Wind.
+n|die|Gefahr|Es besteht Gefahr vor umstürzenden Bäumen.
+n|der|Bürger|Am Wochenende sind die Bürger zu einem Fest eingeladen.
+n|die|Bürgerin|Jede Bürgerin und jeder Bürger kann mitmachen.
+n|die|Aussicht|Auch die Wetteraussichten für das Event sind gut.
+n|der|Flughafen|Dichter Nebel verhindert Starts und Landungen am Flughafen.
+n|der|Start|Dichter Nebel verhindert Starts und Landungen am Flughafen.
+n|die|Landung|Dichter Nebel verhindert Starts und Landungen am Flughafen.
+n|der|Abflug|Es kommt zu Verspätungen bei Abflügen und Landungen.
+v||sorgen für|Sturm und Eis haben gestern für Chaos auf Deutschlands Straßen gesorgt.
+v||vermeiden|Vermeiden Sie Autofahrten.
+v||versprechen|Die Meteorologen versprechen Sonnenschein und sommerliche Temperaturen.
+v||verhindern|Dichter Nebel verhindert Starts und Landungen am Flughafen.
+v||starten|Zurzeit können keine Maschinen starten oder landen.
+v||landen|Zurzeit können keine Maschinen starten oder landen.
+a||neblig|In Luzern ist es zurzeit jeden Morgen so neblig, dass man die Hand vor den Augen nicht sieht!
+a||kräftig|Schon heute Abend gibt es zum Teil kräftigen Wind.
+a||sommerlich|Die Meteorologen versprechen Sonnenschein und sommerliche Temperaturen.
+a||dicht|Dichter Nebel verhindert Starts und Landungen am Flughafen.
+a||voraussichtlich|Deshalb kommt es voraussichtlich zu Verspätungen.
+a||gefährlich|Man soll nicht mit dem Auto fahren, weil es zu gefährlich ist.
+a||trocken|Ach, im Süden ist es zu trocken.
+a||kühl|Es ist kühler und ruhiger, das mag ich sehr.
+
+@reiseziele|🏖️|Reiseziele & Urlaub|Куда поехать: отпуск|Куди поїхати: відпустка
+n|das|Reiseziel|Mein liebstes Reiseziel ist die Ostsee.
+n|die|Ostsee|Das ist an der Ostsee.
+n|die|Küste|Es war sehr windig an der Atlantikküste.
+n|die|Insel|Jedes Jahr fahren wir auf die Insel Hiddensee.
+n|das|Gebirge|Am Wochenende fahren wir ins Gebirge.
+n|das|Tal|Erleben Sie schöne Wandertouren in Berg und Tal.
+n|die|Wiese|Entspannen Sie sich auf unserer Badewiese direkt am See!
+n|der|Sand|Sie baden und spielen den ganzen Tag im Sand.
+n|das|Boot|Man kann am See auch Boote mieten.
+n|der|Bauernhof|Wir haben für zwei Wochen eine Ferienwohnung auf einem Bauernhof gemietet.
+n||Luxemburg|Wir leben in Luxemburg und fahren jedes Jahr in den Süden.
+n|die|Sehenswürdigkeit|Ich möchte ein paar Sehenswürdigkeiten anschauen.
+n|die|Altstadt|Die Altstadt hier ist wunderschön.
+n|das|Schloss|Nur fünf Minuten zum Schloss.
+n|der|Dom|Der Dom ist eine bekannte Sehenswürdigkeit in Köln.
+n|die|Tour|Erleben Sie schöne Wandertouren in Berg und Tal.
+n|die|Wahl|Meine Urlaubsidee: Keine Wahl, keine Qual!
+n|der|Traum|Das ist schon lange mein Traum.
+v||besichtigen|Wir könnten nach Österreich fahren und Wien besichtigen.
+v||baden|Sie baden und spielen den ganzen Tag im Sand.
+v||surfen|Wir könnten aber natürlich auch Kanufahren oder Surfen.
+v||einpacken|Ich packe auf jeden Fall die Wanderstiefel ein.
+a||begeistert|Davon ist Lara nicht besonders begeistert.
+a||romantisch|Romantische Berghütte mit schönem Blick ins Tal.
+a||historisch|Nur fünf Minuten ins historische Zentrum.
+a||zahlreich|Nur fünf Minuten ins historische Zentrum mit zahlreichen Sehenswürdigkeiten.
+a||berühmt|Billige Übernachtung direkt neben dem berühmten Dom.
+a||bekannt|Du musst unbedingt die bekannte Nikolaikirche und die Thomaskirche sehen.
+a||echt|Aber für mich ist das kein „echtes“ Meer, weil das Wetter dort sehr schlecht ist.
+o||vor allem|Aber vor allem möchte ich sehen, wie meine Freunde leben.
+o||weiter|Nach drei Wochen fahren wir weiter zur Familie von meinem Mann Milan in die Berge.
+o||natürlich|Wir könnten aber natürlich auch Kanufahren oder Surfen.
+o||nirgends|Nirgends schmeckt es besser als bei uns.
+
+@unterkunft|🏨|Unterkunft & Reisebüro|Жильё в поездке и турагентство|Житло в подорожі та турагенція
+n|die|Unterkunft|Es gibt keine preiswerten Unterkünfte.
+n|die|Pension|Pension Meerblick – familienfreundliche Pension in ruhiger Lage.
+n|die|Lage|Pension Meerblick – familienfreundliche Pension in ruhiger Lage.
+n|der|Blick|Familienfreundliche Pension in ruhiger Lage mit schönem Blick aufs Meer.
+n|das|Einzelzimmer|Alle Einzelzimmer und Doppelzimmer mit Bad, Dusche/WC.
+n|das|Doppelzimmer|Alle Einzelzimmer und Doppelzimmer mit Bad, Dusche/WC.
+n|das|WC|Alle Zimmer mit Bad oder Dusche/WC.
+n|die|Halbpension|Auf Wunsch auch Halbpension!
+n|das|Camping|Almtal Camping: wunderschöner Campingplatz direkt am See im Almtal.
+n|die|Jugendherberge|Moderne Jugendherberge für Jung und Alt.
+n|die|Übernachtung|Billige Übernachtung direkt neben dem Dom.
+n|der|Aufenthalt|Er hat über eine Stunde Aufenthalt in Berlin.
+n|das|Reisebüro|Informieren Sie sich in einem Reisebüro und buchen Sie eine Busfahrt.
+n|der|Spezialist|Bus Müller – Ihr Spezialist für Busreisen.
+n|der|Angestellte|Der Angestellte im Reisebüro hilft uns.
+n|die|Angestellte|Die Angestellte im Reisebüro gibt Auskunft über günstige Busreisen.
+n|die|Auskunft|Am Bahnhof bekommen Sie Auskunft über die Züge.
+n|die|Verbindung|Ist das eine Direktverbindung?
+v||buchen|Frau Joost möchte eine Städtereise für vier Tage buchen.
+v||übernachten|Wo übernachten sie?
+v||sich einigen|Worauf einigen sich die beiden?
+v||annehmen|Ich nehme deinen Vorschlag an.
+v||ablehnen|Lehnen Sie den Vorschlag ab.
+v||dafür sein|Ich bin dafür.
+v||dagegen sein|Ich bin dagegen.
+o||inklusive|Städtereisen ab 189 Euro inklusive Bahn und Hotel.
+
+@bank|🏦|Auf der Bank & Geld|В банке и деньги|У банку та гроші
+n|das|Konto|Sie möchte gern ein Konto eröffnen.
+n|das|Girokonto|Was kostet ein Girokonto bei deiner Bank?
+n|die|EC-Karte|Wie lange muss man auf die EC-Karte warten?
+n|der|Geldautomat|Wo ist der nächste Geldautomat?
+n|das|Bargeld|Am Geldautomaten kann man Bargeld abheben.
+n|der|Kontoauszug|Wo kriege ich Kontoauszüge?
+n|der|Betrag|Man bezahlt nicht die ganze Summe auf einmal, sondern z. B. monatlich einen bestimmten Betrag.
+n|die|Summe|Man bezahlt nicht die ganze Summe auf einmal.
+n|die|Zinsen|Da musst du ganz schön Zinsen zahlen.
+n|der|Kredit|Sie müssen einen Kredit für eine neue Wohnung aufnehmen.
+n|das|Taschengeld|Hast du als Kind Taschengeld bekommen?
+n|das|Gehalt|Der Kunde möchte das Gehalt überweisen lassen.
+n|der|Gehaltsnachweis|Er zeigt dem Bankangestellten seinen Gehaltsnachweis.
+n|die|Erhöhung|Er hat heute eine Gehaltserhöhung bekommen.
+n|die|Broschüre|Per Post bekommt er eine Broschüre.
+n|das|Nahrungsmittel|Bei Nahrungsmitteln achte ich immer auf gute Qualität.
+n|das|Gas|Er gibt am meisten für Miete, Auto, Gas, Versicherung aus.
+v||eröffnen|Sie möchte gern ein Konto eröffnen.
+v||abheben|Wo kann man Geld abheben?
+v||einzahlen|Herr Marzouki möchte Geld einzahlen.
+v||überweisen|Bitte überweisen Sie den Betrag von 411,49 € auf unser Konto.
+v||tippen|Tippen Sie Ihre Geheimzahl ein.
+v||akzeptieren|Akzeptieren Sie auch Kreditkarten?
+v||aufnehmen|Sie müssen einen Kredit für eine neue Wohnung aufnehmen.
+v||sparen|Da spare ich (nicht).
+v||kriegen|Wo kriege ich Kontoauszüge?
+v||erledigen|Erledigst du deine Bankgeschäfte online?
+v||besorgen|Was du heute kannst besorgen, das verschiebe nicht auf morgen.
+v||verschieben|Was du heute kannst besorgen, das verschiebe nicht auf morgen.
+v||beantworten|Zum Schluss wird sogar Frau Sicinskis Frage zu der Abbuchung beantwortet.
+a||monatlich|Man bezahlt monatlich einen bestimmten Betrag.
+o||ob|Darf ich fragen, ob Sie Ihren Personalausweis dabeihaben?
+o||sondern|Man bezahlt nicht die ganze Summe auf einmal, sondern monatlich einen bestimmten Betrag.
+
+@service|🔧|Werkstatt, Service & Restaurant|Мастерская, услуги и ресторан|Майстерня, послуги та ресторан
+n|die|Kontrolle|Sie bringen ihr Auto vor dem Urlaub zur Kontrolle in eine Werkstatt.
+n|der|Hersteller|Manche Hersteller empfehlen eine Inspektion nach 20.000 gefahrenen Kilometern.
+n|das|Öl|Bei einer Inspektion wird zum Beispiel das Öl kontrolliert und gewechselt.
+n|die|Bremse|Außerdem werden die Bremsen getestet.
+n|das|Menü|Sie lassen sich von mir ein ganzes Menü bringen und haben kein Geld dabei?
+n|der|Ober|Der Ober will die Polizei rufen.
+n|die|Polizei|Der Ober will die Polizei rufen.
+n|die|Laune|Warum hat der Eisverkäufer gute Laune?
+v||kontrollieren|Was wird bei der Inspektion kontrolliert?
+v||überprüfen|Außerdem werden die Bremsen getestet sowie Batterie und Lichter überprüft.
+v||erkennen|Sie können hohe Reparaturkosten sparen, weil Fehler früh erkannt werden.
+v||kaputtgehen|Schließlich soll es ja unterwegs nicht kaputtgehen.
+v||renovieren|Unsere Nachbarn lassen nächste Woche die Wohnung renovieren.
+v||ändern|Die Hose ist zu weit. Ich muss sie ändern lassen.
+v||schneiden|Morgen gehe ich zum Friseur und lasse mir die Haare schneiden.
+a||böse|Der Autofahrer ist böse, weil er einen Strafzettel bekommt.
+
+@leben|👵|Lebensstationen & Beziehungen|Этапы жизни и отношения|Етапи життя та стосунки
+n|die|Kindheit|Meine beste Freundin Katrin und ich kennen uns schon seit der Kindheit.
+n|die|Zukunft|Das ist schön! Mal sehen, was uns die Zukunft bringt.
+n|die|Entscheidung|Sie sagten immer, dass es eine gute Entscheidung war.
+n|die|Umfrage|Unsere Umfrage der Woche: Welches Foto haben Sie immer dabei?
+n|die|Lehre|Nach dem Abitur hat Katrin eine Lehre als Friseurin gemacht.
+n|das|Lokal|Vor vier Jahren haben wir uns zufällig in einem Lokal getroffen.
+n|der|Quatsch|Mit niemandem konnte ich so viel lachen wie mit Katrin. Wir haben viel Quatsch zusammen gemacht.
+n|das|Paar|Petar und Binka sind ein nettes Paar, finde ich.
+n|der|Liebling|Hallo, Liebling. Ich komme heute später.
+n|der|Streit|Ich hatte mit meinem ersten Ehemann oft Streit.
+n|die|Meinung|Wir haben nicht immer die gleiche Meinung, aber das finde ich nicht schlimm.
+n|das|Gegenteil|Im Gegenteil. Dich ruft alle fünf Minuten jemand an.
+n|die|Erziehung|Darüber streiten Paare in Deutschland: Kindererziehung …
+n|der|Ratschlag|Ein Ratschlag: Sie sollten sich mehr bewegen.
+n|der|Raucher|Er war schon immer ein starker Raucher.
+n|die|Raucherin|Meine Tante ist Raucherin.
+n|das|Märchen|Beliebt sind außerdem Begriffe aus den Bereichen Märchen und Essen.
+n|der|Einfall|Die Deutschen sind bei der Wahl von Kosenamen eher einfallslos.
+n|die|Welt|Rachida würde gern um die ganze Welt reisen.
+v||sterben|Vor fünf Jahren ist Oma gestorben.
+v||sich verlieben|Später haben wir uns in dieselben Jungen verliebt.
+v||ansprechen|Viele Frauen und Männer möchten, dass man sie eher nicht mit Kosenamen anspricht.
+v||danken|Ich danke dir für deine Hilfe.
+a||zufällig|Vor vier Jahren haben wir uns zufällig auf der Straße getroffen.
+a||einzig|Ich bin das einzige Kind von Helga und Gerd.
+a||egal|Dir ist es egal, dass ich das nicht machen kann?
+a||populär|Auch Kosewörter aus der Tierwelt sind sehr populär.
+a||dankbar|Eine Befragung hat gezeigt, dass viele Leute dankbar sind, wenn man sie mit ihrem richtigen Namen anspricht.
+a||ernst|Wenn ich noch einmal zwanzig wäre, würde ich das Leben nicht so ernst nehmen.
+a||bequem|Ich hätte gern ein bequemes Sofa.
+o||kaum|Wir sehen uns also kaum.
+o||nebenan|Katrin hat im Haus nebenan gewohnt.
+o||seitdem|Seitdem sind wir wieder beste Freundinnen.
+o||eher|Die Deutschen sind bei der Wahl von Kosenamen eher einfallslos.

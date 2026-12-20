@@ -190,3 +190,23 @@ gehören zu|относиться к, входить в|належати до, в
 passen zu|подходить к|пасувати до|Die Krawatte passt gut zum Hemd.|Галстук хорошо подходит к рубашке.|zu + Dat.|Wozu? · Zu wem?
 riechen nach|пахнуть (чем-то)|пахнути (чимось)|Hier riecht es nach frischem Kaffee.|Здесь пахнет свежим кофе.|nach + Dat.|Wonach?
 schmecken nach|иметь вкус (чего-то)|мати смак (чогось)|Das Eis schmeckt nach Zitrone.|Мороженое со вкусом лимона.|nach + Dat.|Wonach?
+
+# ── Konjunktionen: cols = Satz (Haupt-/Nebensatz), Andere Reihenfolge (Nebensatz vorn → Verb, Verb) ──
+konjunktionen:weil|потому что (глагол в конце)|тому що (дієслово в кінці)|Ich bleibe zu Hause, weil ich müde bin.|Я остаюсь дома, потому что устал.|Nebensatz → Verb am Ende|Weil ich müde bin, bleibe ich zu Hause.
+konjunktionen:dass|что (союз: Ich hoffe, dass …)|що (сполучник: Ich hoffe, dass …)|Ich hoffe, dass du kommst.|Я надеюсь, что ты придёшь.|Nebensatz → Verb am Ende|Dass du kommst, freut mich sehr.
+konjunktionen:wenn|когда (каждый раз / в будущем); если|коли (щоразу / у майбутньому); якщо|Ich rufe dich an, wenn ich fertig bin.|Я позвоню тебе, когда закончу.|Nebensatz → Verb am Ende|Wenn ich fertig bin, rufe ich dich an.
+konjunktionen:ob|ли (Ich weiß nicht, ob …)|чи (Ich weiß nicht, ob …)|Ich weiß nicht, ob er Zeit hat.|Я не знаю, есть ли у него время.|Nebensatz → Verb am Ende|Ob er Zeit hat, weiß ich nicht.
+konjunktionen:als#k|когда (один раз в прошлом)|коли (один раз у минулому)|Als ich ein Kind war, spielte ich viel draußen.|Когда я была ребёнком, я много играла на улице.|Nebensatz → Verb am Ende|Ich spielte viel draußen, als ich ein Kind war.
+konjunktionen:obwohl|хотя|хоча|Er geht spazieren, obwohl es regnet.|Он идёт гулять, хотя идёт дождь.|Nebensatz → Verb am Ende|Obwohl es regnet, geht er spazieren.
+konjunktionen:damit#k|чтобы (цель)|щоб (мета)|Ich lerne Deutsch, damit ich arbeiten kann.|Я учу немецкий, чтобы я мог работать.|Nebensatz → Verb am Ende|Damit ich arbeiten kann, lerne ich Deutsch.
+konjunktionen:bevor|перед тем как, прежде чем|перш ніж, перед тим як|Ich frühstücke, bevor ich zur Arbeit gehe.|Я завтракаю перед тем, как иду на работу.|Nebensatz → Verb am Ende|Bevor ich zur Arbeit gehe, frühstücke ich.
+konjunktionen:nachdem|после того как (обычно Perfekt / Plusquamperfekt)|після того як (зазвичай Perfekt / Plusquamperfekt)|Nachdem ich gegessen habe, mache ich meine Hausaufgaben.|После того как я поем, я делаю домашнее задание.|Nebensatz → Verb am Ende|Ich mache meine Hausaufgaben, nachdem ich gegessen habe.
+konjunktionen:während|пока, в то время как|поки, у той час як|Ich höre Musik, während ich lerne.|Я слушаю музыку, пока учусь.|Nebensatz → Verb am Ende|Während ich lerne, höre ich Musik.
+konjunktionen:sobald|как только|як тільки|Ich rufe dich an, sobald ich zu Hause bin.|Я позвоню тебе, как только буду дома.|Nebensatz → Verb am Ende|Sobald ich zu Hause bin, rufe ich dich an.
+konjunktionen:seit#k|с тех пор как|відтоді як|Ich lerne Deutsch, seit ich nach Berlin gezogen bin.|Я учу немецкий с тех пор, как переехал в Берлин.|Nebensatz → Verb am Ende|Seit ich nach Berlin gezogen bin, lerne ich Deutsch.
+konjunktionen:falls|если вдруг, в случае если|якщо раптом, у разі якщо|Falls du Hilfe brauchst, ruf mich an.|Если тебе понадобится помощь, позвони мне.|Nebensatz → Verb am Ende|Ruf mich an, falls du Hilfe brauchst.
+konjunktionen:und|и|і, та|Ich trinke Kaffee und esse ein Sandwich.|Я пью кофе и ем бутерброд.|Hauptsatz → Verb auf Platz 2 (die Konjunktion zählt nicht)|
+konjunktionen:oder|или|або|Trinkst du Kaffee oder möchtest du lieber Tee?|Ты пьёшь кофе или хочешь лучше чай?|Hauptsatz → Verb auf Platz 2 (die Konjunktion zählt nicht)|
+konjunktionen:aber|но|але|Ich möchte kommen, aber ich habe keine Zeit.|Я хотела бы прийти, но у меня нет времени.|Hauptsatz → Verb auf Platz 2 (die Konjunktion zählt nicht)|
+konjunktionen:denn|потому что, ведь (порядок слов как в обычном предложении)|бо (порядок слів як у звичайному реченні)|Ich bleibe zu Hause, denn es ist so kalt.|Я остаюсь дома, потому что очень холодно.|Hauptsatz → Verb auf Platz 2 (die Konjunktion zählt nicht)|
+konjunktionen:sondern|а (после отрицания: nicht/kein …, sondern …)|а (після заперечення: nicht/kein …, sondern …)|Ich trinke keinen Tee, sondern Kaffee.|Я пью не чай, а кофе.|Hauptsatz → Verb auf Platz 2 (die Konjunktion zählt nicht)|
