@@ -1719,9 +1719,10 @@ function catsOfTheme(th, level) {
 }
 /* Сколько слов в карточке и сколько выучено (отложенные не считаются) */
 function catCounts(cat, p) {
+  const def = new Set(loadDeferred());   // список читаем один раз: функция вызывается для всех карточек сразу
   const words = cat.mode === 'conjugation' ? cat.words.filter(w => w.conj)
               : cat.category === 'deferred' ? cat.words
-              : cat.words.filter(w => !isDeferred(w.id));
+              : cat.words.filter(w => !def.has(w.id));
   return { total: words.length, learned: words.filter(w => p[w.id] && p[w.id].status === 'learned').length };
 }
 
@@ -1740,6 +1741,35 @@ function countsUnique(cats, p, newPrefix = 'tb_') {
     });
   });
   return { total, learned, tbNew };
+}
+
+/* Полностью выученные карточки уходят из общего ряда в свёрнутый блок внизу (там их можно повторить).
+   Сбросил прогресс или вернул слово из «На потом» — карточка сама встаёт обратно в ряд. */
+function isCatDone(cat, p) {
+  if (cat.requiresCategory && !isCatComplete(cat.level, cat.requiresCategory)) return false;   // под замком — остаётся на месте
+  const { total, learned } = catCounts(cat, p);
+  return total > 0 && learned === total;
+}
+function splitDone(list, isDone) {
+  const open = [], done = [];
+  list.forEach(x => (isDone(x) ? done : open).push(x));
+  return { open, done };
+}
+/* key — для какого экрана блок раскрыт: при переходе в другую тему он снова свёрнут */
+function doneBlockHTML(key, label, n, inner) {
+  if (!n) return '';
+  const on = S.kartenDoneOpen === key;
+  return `<button class="karten-done-toggle" data-done="${key}" aria-expanded="${on}">✅ ${label}: ${n}</button>
+    <div class="karten-done-list ${on ? '' : 'hidden'}">${inner}</div>`;
+}
+function attachDoneToggle(wrap) {
+  const btn = wrap.querySelector('.karten-done-toggle');
+  btn?.addEventListener('click', () => {
+    const on = S.kartenDoneOpen !== btn.dataset.done;
+    S.kartenDoneOpen = on ? btn.dataset.done : null;
+    btn.setAttribute('aria-expanded', on);
+    btn.nextElementSibling.classList.toggle('hidden', !on);
+  });
 }
 
 function makeCatCardHTML(cat, total, learned, p, opts = {}) {
@@ -2013,6 +2043,8 @@ function renderVocabScreen() {
   const crumbs = $('karten-crumbs');
   const lvlOk  = c => S.vocabFilter === 'all' || c.level === S.vocabFilter;
   const cards  = list => list.map(c => { const { total, learned } = catCounts(c, p); return makeCatCardHTML(c, total, learned, p, { showLevel: true }); }).join('');
+  const doneLabel = lstr('Gelernte Karten','Выученные карточки','Вивчені картки');
+  const allDone = `<div class="karten-empty">${lstr('🎉 Hier sind alle Karten gelernt! Zum Wiederholen unten öffnen.','🎉 Здесь выучены все карточки! Чтобы повторить, открой их ниже.','🎉 Тут вивчено всі картки! Щоб повторити, відкрий їх нижче.')}</div>`;
   const q = (S.kartenSearch || '').trim();
   $('karten-search-clear').classList.toggle('hidden', !S.kartenSearch);
   wrap.className = 'categories-full-grid';
@@ -2026,10 +2058,11 @@ function renderVocabScreen() {
     const favCat = getFavoritesCategory(p);
     crumbs.innerHTML = `<span>★ ${lstr('Ausgewählte Karten','Выбранные карточки','Вибрані картки')}</span>`
       + (favCat ? ` <button class="btn-primary karten-fav-all" id="karten-fav-all">▶ ${lstr('Alle ausgewählten lernen','Учить всё выбранное','Вчити все вибране')} (${favCat.words.length})</button>` : '');
-    wrap.innerHTML = favs.length ? cards(favs)
+    const { open, done } = splitDone(favs, c => isCatDone(c, p));
+    wrap.innerHTML = favs.length ? (cards(open) || allDone) + doneBlockHTML('fav', doneLabel, done.length, cards(done))
       : `<div class="karten-empty">${lstr('Noch keine Karten markiert. Tippe auf ☆ an einer Karte, um sie hier zu sammeln.','Пока ничего не отмечено. Нажми ☆ на любой карточке — она появится здесь и на главной.','Поки нічого не позначено. Натисни ☆ на будь-якій картці — вона з\'явиться тут і на головній.')}</div>`;
     $('karten-fav-all')?.addEventListener('click', () => { const c = getFavoritesCategory(); if (c) openSessionSizeModal(c); });
-    attachCatEvents(wrap);
+    attachCatEvents(wrap); attachDoneToggle(wrap);
     return;
   }
 
@@ -2040,6 +2073,7 @@ function renderVocabScreen() {
       <span class="karten-theme-h">${th.emoji} ${escapeHtml(themeName(th))}</span>`;
     $('karten-back').addEventListener('click', () => { S.kartenTheme = null; renderVocabScreen(); });
     const list = catsOfTheme(th, S.vocabFilter);
+    const { open, done } = splitDone(list, c => isCatDone(c, p));
     if (th.textbook) {
       // учебник: заголовок темы, под ним карточки по частям речи
       const tbS = countsUnique(list, p, th.idPrefix || 'tb_');
@@ -2054,23 +2088,25 @@ function renderVocabScreen() {
         `${tbS.total} Wörter. Jedes Wort steht nur in einer Karte (das Lehrbuch hat Vorrang).`,
         `${tbS.total} слов. Каждое слово лежит только в одной карточке (учебник в приоритете).`,
         `${tbS.total} слів. Кожне слово лежить лише в одній картці (підручник у пріоритеті).`)}</div>`;
+      const tbCard = c => { const { total, learned } = catCounts(c, p); return makeCatCardHTML(c, total, learned, p, { showLevel: false }); };
       let cur = null;
-      list.forEach(c => {
+      open.forEach(c => {
         if (c.group !== cur && !th.keepAll) {   // в «Грамматике в карточках» одна карточка на тему — заголовок не нужен
           cur = c.group;
           html += `<h3 class="tb-lesson-h">${c.emoji} ${escapeHtml(lstr(...c.group_title))}</h3>`;
         }
-        const { total, learned } = catCounts(c, p);
-        html += makeCatCardHTML(c, total, learned, p, { showLevel: false });
+        html += tbCard(c);
       });
+      if (!open.length) html += allDone;
+      html += doneBlockHTML(th.id, doneLabel, done.length, done.map(tbCard).join(''));
       wrap.innerHTML = list.length ? html : `<div class="loading-hint">${t('no_cats', S.vocabFilter)}</div>`;
-      attachCatEvents(wrap);
+      attachCatEvents(wrap); attachDoneToggle(wrap);
       return;
     }
     wrap.innerHTML = (th.id === 'verben' ? `<button class="pz-banner" id="pz-banner"><span class="pz-banner-ic">🧩</span><span><b>${lstr('Mini-Spiel: Verb zusammenbauen','Мини-игра: собери отделяемый глагол','Міні-гра: збери відокремлюване дієслово')}</b><small>auf + stehen = aufstehen · ${lstr('Vorsilbe zum Verb ziehen','перетаскивай приставку к глаголу','перетягуй префікс до дієслова')}</small></span></button>` : '')
-      + (list.length ? cards(list) : `<div class="loading-hint">${t('no_cats', S.vocabFilter)}</div>`);
+      + (list.length ? (cards(open) || allDone) + doneBlockHTML(th.id, doneLabel, done.length, cards(done)) : `<div class="loading-hint">${t('no_cats', S.vocabFilter)}</div>`);
     $('pz-banner')?.addEventListener('click', renderPuzzleScreen);
-    attachCatEvents(wrap);
+    attachCatEvents(wrap); attachDoneToggle(wrap);
     return;
   }
 
@@ -2091,9 +2127,8 @@ function renderVocabScreen() {
     const { total, learned } = catCounts(deferredCat, p);
     html += makeCatCardHTML(deferredCat, total, learned, p);
   }
-  html += allThemes().map(th => {
+  const themeTile = th => {
     const list = catsOfTheme(th, S.vocabFilter);
-    if (!list.length) return '';
     const { total, learned, tbNew } = countsUnique(list, p, th.idPrefix || 'tb_');
     const favN = list.filter(c => isFav(c, p)).length;
     const pct = total ? Math.round(learned / total * 100) : 0;
@@ -2105,9 +2140,14 @@ function renderVocabScreen() {
       <div class="cat-bar-wrap"><div class="cat-bar-fill" style="width:${pct}%"></div></div>
       <div class="theme-pct">${pct}% ${lstr('gelernt','выучено','вивчено')}</div>
     </div>`;
-  }).join('');
+  };
+  // тема, где выучены все карточки, тоже уходит из общего ряда
+  const themes = splitDone(allThemes().filter(th => catsOfTheme(th, S.vocabFilter).length),
+    th => catsOfTheme(th, S.vocabFilter).every(c => isCatDone(c, p)));
+  html += themes.open.map(themeTile).join('')
+    + doneBlockHTML('themes', lstr('Gelernte Themen','Выученные темы','Вивчені теми'), themes.done.length, themes.done.map(themeTile).join(''));
   wrap.innerHTML = html;
-  attachCatEvents(wrap);
+  attachCatEvents(wrap); attachDoneToggle(wrap);
   $('ud-new-tile')?.addEventListener('click', () => { const id = udPromptCreate(); if (id) { S.kartenDeck = id; renderVocabScreen(); } });
   wrap.querySelectorAll('.theme-tile').forEach(tile =>
     tile.addEventListener('click', () => { S.kartenTheme = tile.dataset.theme; renderVocabScreen(); window.scrollTo({ top: 0 }); }));
