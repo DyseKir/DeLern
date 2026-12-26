@@ -935,8 +935,9 @@ body {
   flex: 0 0 110px; text-align: right;
   font-size: 14px; font-weight: 600; color: var(--text-muted);
 }
+.conj-pron small { display: block; font-size: 11.5px; font-weight: 500; opacity: .85; line-height: 1.25; }
 .conj-input {
-  flex: 1; background: var(--bg3); border: 2px solid var(--border);
+  flex: 1; min-width: 0; background: var(--bg3); border: 2px solid var(--border);
   border-radius: 8px; color: var(--text); font-size: 16px; font-weight: 600;
   padding: 9px 12px; outline: none; transition: border-color .15s;
 }
@@ -2573,7 +2574,10 @@ table.rt tbody tr:nth-child(even) td { background: rgba(255,255,255,.02); }
 .sg-again { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgba(251,191,36,.2); color: #fbbf24; margin-left: 6px; }
 .sg-sent { font-size: 21px; line-height: 1.9; font-weight: 600; }
 .sg-blank { color: #ffcf5a; }
-.sg-ru { color: var(--text-muted); font-size: 14px; margin-top: 6px; }
+.sg-who { color: #ffcf5a; }
+.sg-ru { color: var(--text); font-size: 16px; margin-top: 6px; }
+.sg-hint { color: var(--text-muted); font-size: 13px; margin: 4px 0 6px; }
+.tr-you { display: block; margin-top: 6px; font-size: 13px; font-weight: 600; color: #ffcf5a; }
 .sg-ru.big { font-size: 19px; color: var(--text); font-weight: 600; margin: 4px 0 14px; }
 .sg-gap { font: inherit; font-size: 18px; width: 9em; max-width: 60vw; padding: 2px 8px; margin: 0 4px; border-radius: 8px; color: inherit;
   background: rgba(255,255,255,.07); border: none; border-bottom: 2px solid rgba(168,139,250,.7); outline: none; }

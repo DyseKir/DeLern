@@ -69,6 +69,7 @@ const TR = {
     streak_txt:    (n) => `🔥 Streak: ${n} / ${LEARNED_THRESHOLD}`,
     streak_done:   (n) => `⭐ Gelernt! (${n}/${n})`,
     already_lrn:   '⭐ Bereits gelernt',
+    p3_tr:         '3. Person',
     tt_phase:      'Prüfung — schreibe das Wort mit Artikel',
     peek_rule:     'Regel',
     defer_later:   'Später',
@@ -132,6 +133,7 @@ const TR = {
     streak_txt:    (n) => `🔥 Подряд: ${n} / ${LEARNED_THRESHOLD}`,
     streak_done:   (n) => `⭐ Выучено! (${n}/${n})`,
     already_lrn:   '⭐ Уже выучено',
+    p3_tr:         'он/она/оно',
     tt_phase:      'Контрольная проверка — напиши слово с артиклем',
     peek_rule:     'Правило',
     defer_later:   'На потом',
@@ -194,6 +196,7 @@ const TR = {
     streak_txt:    (n) => `🔥 Поспіль: ${n} / ${LEARNED_THRESHOLD}`,
     streak_done:   (n) => `⭐ Вивчено! (${n}/${n})`,
     already_lrn:   '⭐ Вже вивчено',
+    p3_tr:         'він/вона/воно',
     tt_phase:      'Контрольна перевірка — напиши слово з артиклем',
     peek_rule:     'Правило',
     defer_later:   'На потім',
@@ -2469,7 +2472,7 @@ function drawCard() {
   const formsEl = $('card-forms');
   if (formsEl) {
     // формы глагола + строки «грамматической» карточки (ich … mich, Perfekt, Wo? / Wohin?, предлог)
-    const rows = card.forms ? [['Infinitiv', card.word], ['Präsens (er/sie/es)', card.forms.praes], ['Perfekt', card.forms.perf]] : [];
+    const rows = card.forms ? [['Infinitiv', card.word], [lstr('Präsens (er/sie/es)', 'Präsens: er/sie (он/она)', 'Präsens: er/sie (він/вона)'), card.forms.praes], ['Perfekt', card.forms.perf]] : [];
     (card.gram || []).forEach(r => rows.push(r));
     formsEl.classList.toggle('hidden', !rows.length);
     formsEl.classList.toggle('cf-2', rows.length === 2 || rows.length === 4);
@@ -2582,8 +2585,8 @@ function showComplete() {
 const POSS_FORMS = {
   ich:   { base:'mein',  baseE:'meine',  label:'🧑 Ich (я)'        },
   du:    { base:'dein',  baseE:'deine',  label:'🫵 Du (ты)'        },
-  leo:   { base:'sein',  baseE:'seine',  label:'👦 Leo (er)'       },
-  lea:   { base:'ihr',   baseE:'ihre',   label:'👧 Lea (sie)'      },
+  leo:   { base:'sein',  baseE:'seine',  label:'👦 Leo (er — он)'  },
+  lea:   { base:'ihr',   baseE:'ihre',   label:'👧 Lea (sie — она)' },
   wir:   { base:'unser', baseE:'unsere', label:'👨‍👩‍👧 Wir (мы)'    },
   ihrpl: { base:'euer',  baseE:'eure',   label:'👥 Ihr (вы)'       },
   siepl: { base:'ihr',   baseE:'ihre',   label:'👨‍👩‍👧‍👦 Sie (они)'  },
@@ -2670,13 +2673,13 @@ function handleDefer() {
 }
 
 /* ── Спряжение глаголов (одна карточка = глагол, 6 полей) ── */
-const CONJ_PRONOUNS = [
-  ['ich', 'ich'],
-  ['du',  'du'],
-  ['er',  'er / sie / es'],
-  ['wir', 'wir'],
-  ['ihr', 'ihr'],
-  ['sie', 'sie / Sie'],
+const CONJ_PRONOUNS = [   // [ключ, лицо, перевод RU, перевод UK]
+  ['ich', 'ich',           'я',              'я'],
+  ['du',  'du',            'ты',             'ти'],
+  ['er',  'er / sie / es', 'он / она / оно', 'він / вона / воно'],
+  ['wir', 'wir',           'мы',             'ми'],
+  ['ihr', 'ihr',           'вы (мн. ч.)',    'ви (мн.)'],
+  ['sie', 'sie / Sie',     'они / Вы',       'вони / Ви'],
 ];
 const CONJ = { verbs: [], idx: 0 };
 
@@ -2729,9 +2732,9 @@ function drawConjCard() {
   $('conj-streak').textContent  = '⭐'.repeat(streak) + '☆'.repeat(LEARNED_THRESHOLD - streak) + ` ${streak}/${LEARNED_THRESHOLD}`;
   $('conj-feedback').textContent = '';
   $('conj-feedback').className = 'conj-feedback';
-  $('conj-fields').innerHTML = CONJ_PRONOUNS.map(([pr,label]) => `
+  $('conj-fields').innerHTML = CONJ_PRONOUNS.map(([pr,label,ru,uk]) => `
     <div class="conj-row">
-      <span class="conj-pron">${label}</span>
+      <span class="conj-pron">${label}${lang === 'de' ? '' : `<small>${lstr('', ru, uk)}</small>`}</span>
       <input class="conj-input" data-pron="${pr}" type="text"
         autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
       <span class="conj-correct" data-for="${pr}"></span>
@@ -3118,31 +3121,13 @@ function sgBuildItems(t, gen, stat, plain) {
 const sgHasGen = t => !!(window.SG_GEN && window.SG_GEN[t.id]);
 const sgItemCount = t => sgHasGen(t) ? 8 + Math.min(4, t.ex.length) : Math.min(10, t.ex.length);
 
-/* Что именно сделать в задании: у сгенерированных — it.task, у заданий из учебника — по подсказке в скобках */
-function sgTaskText(it) {
-  if (it.task) return it.task;
-  if (it.type === 'g') {
-    const m = it.de.match(/\(([^()]+)\)\s*$/);
-    const h = m ? m[1].trim() : '';
-    const gaps = (it.de.match(/___/g) || []).length;
-    const two = gaps > 1 ? ' (несколько пропусков — по слову в каждый)' : '';
-    if (!h) return 'Вставь пропущенное слово' + two;
-    if (/^(der|die|das|ein|kein|mein|dein|sein|ihr|unser|euer|ein-|kein-)(\s|$|\/)/.test(h) || /^der \/ die \/ das$/.test(h))
-      return `Поставь «${h}» в нужную форму: смотри на род и падеж слова рядом` + two;
-    if (/→/.test(h)) return `Подсказка: ${h}. Вставь слово в нужной форме` + two;
-    if (/^[a-zäöüß]+(en|ern|eln|n)$/.test(h) || /^sich [a-zäöüß]+n$/.test(h) || /^[a-zäöüß]+(en|n),/.test(h))
-      return `Поставь глагол «${h.split(',')[0]}» в нужную форму (лицо и время смотри в предложении)` + two;
-    if (/^(ich|du|er|sie|es|wir|ihr|Sie|sich)$/.test(h)) return `Поставь местоимение «${h}» в нужную форму (падеж смотри по глаголу/предлогу)` + two;
-    if (/^\d+\.$/.test(h)) return `Напиши число ${h} словом в нужной форме` + two;
-    if (/^[a-zäöüß]+$/.test(h)) return `Поставь слово «${h}» в нужную форму` + two;
-    return `Вставь подходящее слово. Подсказка: ${h}` + two;
-  }
-  if (it.type === 'c') return 'Выбери вариант, который правильно подходит в пропуск';
-  if (it.type === 'o') return 'Собери предложение: нажимай на слова в правильном порядке';
-  if (it.type === 't') return 'Переведи предложение на немецкий (пиши целиком, с точкой не обязательно)';
-  if (it.type === 'text') return 'Впиши пропущенные слова в текст — по смыслу и по грамматике этого урока';
-  return '';
-}
+/* Что именно сделать в задании: у сгенерированных — it.task, у заданий из учебника — db/sg_tasks.js.
+   Лицо всегда с переводом: «sie» (она, ед. ч.); в тексте оно выделяется. */
+const sgTaskText = it => window.SG_TASK ? window.SG_TASK(it) : it.task || '';
+const sgTaskHTML = it => escapeHtml(sgTaskText(it)).replace(/«[^»]+» \([^()]*\)/g, m => `<b class="sg-who">${m}</b>`);
+/* перевод всего предложения и под ним — короткая подсказка по грамматике */
+const sgRuHTML = it => (it.ru ? `<div class="sg-ru">${escapeHtml(it.ru)}</div>` : '') + sgHintHTML(it);
+const sgHintHTML = it => it.hint ? `<div class="sg-hint">💡 ${escapeHtml(it.hint)}</div>` : '';
 
 const SG_TYPE = { g: ['✍️', 'Lücke füllen', 'Вставь слово'], c: ['🔘', 'Richtige Form wählen', 'Выбери правильный вариант'],
   o: ['🧩', 'Satz bauen', 'Собери предложение'], t: ['🌍', 'Übersetzen', 'Переведи на немецкий'], text: ['📄', 'Text ergänzen', 'Заполни пропуски в тексте'] };
@@ -3155,22 +3140,22 @@ function drawSGItem() {
   const head = `<div class="sg-run-top"><span>${SG.idx + 1} / ${SG.items.length}</span>
       <div class="sg-run-bar"><div style="width:${SG.idx / SG.items.length * 100}%"></div></div>
       <span>✓ ${SG.firstTry}</span></div>
-    <div class="sg-type">${ty[0]} ${escapeHtml(lang === 'de' ? ty[1] : sgTaskText(it))}${SG.fix ? ` <span class="sg-again">${sgL('Fehler korrigieren', 'исправление ошибки')}</span>` : ''}</div>`;
+    <div class="sg-type">${ty[0]} ${lang === 'de' ? escapeHtml(ty[1]) : sgTaskHTML(it)}${SG.fix ? ` <span class="sg-again">${sgL('Fehler korrigieren', 'исправление ошибки')}</span>` : ''}</div>`;
   let body = '';
   if (it.type === 'g') {
     const parts = it.de.split('___');
     body = `<div class="sg-sent">${parts.map((p, i) => escapeHtml(p) + (i < parts.length - 1 ? `<input class="sg-gap" data-i="${i}" autocomplete="off" spellcheck="false">` : '')).join('')}</div>
-      <div class="sg-ru">${escapeHtml(it.ru || '')}</div>`;
+      ${sgRuHTML(it)}`;
   } else if (it.type === 'c') {
     const opts = shuffle([...it.ans, ...it.wrong]);
     body = `<div class="sg-sent">${escapeHtml(it.de).replace('___', '<span class="sg-blank">___</span>')}</div>
-      <div class="sg-ru">${escapeHtml(it.ru || '')}</div>
+      ${sgRuHTML(it)}
       <div class="sg-opts">${opts.map(o => `<button class="sg-opt" data-v="${escapeHtml(o)}">${escapeHtml(o)}</button>`).join('')}</div>`;
   } else if (it.type === 'o') {
     SG.order = [];
     const toks = it.de.split(/\s+/);
     let sh; do { sh = shuffle(toks.map((w, i) => ({ w, i }))); } while (toks.length > 2 && sh.every((x, i) => x.i === i));
-    body = `<div class="sg-ru big">${escapeHtml(it.ru)}</div>
+    body = `<div class="sg-ru big">${escapeHtml(it.ru)}</div>${sgHintHTML(it)}
       <div class="sg-build" id="sg-build"></div>
       <div class="sg-pool" id="sg-pool">${sh.map(x => `<button class="sg-chip" data-i="${x.i}">${escapeHtml(x.w.replace(/[.,!?;:]+$/, ''))}</button>`).join('')}</div>`;
   } else if (it.type === 't') {
@@ -4778,6 +4763,13 @@ function startTranslate() {
 }
 
 const TENSE_LABEL = { praes: 'Präsens', perf: 'Perfekt', praet: 'Präteritum' };
+/* «Вы» в начале предложения не отличить: несколько человек (ihr) или вежливо (Sie) — подсказываем */
+function whichYou(src, de) {
+  if (!/(^|[^а-яёіїє])[вВ](ы|и)(?![а-яёіїє])/.test(src)) return '';
+  const n = /(^|\s)[iI]hr(\s|[.,?!]|$)/.test(de) ? lstr('ihr — mehrere Personen', '«вы» — несколько человек (ihr)', '«ви» — кілька людей (ihr)')
+    : /(^|\s)Sie(\s|[.,?!]|$)/.test(de) ? lstr('Sie — höflich', '«Вы» — вежливо (Sie)', '«Ви» — ввічливо (Sie)') : '';
+  return n ? `<small class="tr-you">${n}</small>` : '';
+}
 function drawTranslateCard() {
   const item = nextTranslateItem();
   if (!item) { finishTranslate(); return; }
@@ -4799,7 +4791,8 @@ function drawTranslateCard() {
     TRP.answered = true;
     return;
   }
-  $('translate-ru').textContent = (lang==='uk' && item.uk) ? item.uk : item.ru;
+  const src = (lang==='uk' && item.uk) ? item.uk : item.ru;
+  $('translate-ru').innerHTML = escapeHtml(src) + whichYou(src, item.de[0]);
   $('translate-feedback').textContent = '';
   $('translate-feedback').className    = 'exam-feedback';
   setTimeout(()=>{ try{$('translate-input').focus();}catch(e){} }, 80);
